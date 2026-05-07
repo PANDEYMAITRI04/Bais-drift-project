@@ -1,0 +1,1001 @@
+Resume_ID,Name,Skills,Experience (Years),Education,Certifications,Job Role,Recruiter Decision,Salary Expectation ($),Projects Count,AI Score (0-100),Gender,Region,Timestamp,AI_Score_Original,Recruiter_Decision_Original,Month,Drift_Fraction
+739,Danny Brown,"Ethical Hacking, Linux, Networking",5,B.Tech,Deep Learning Specialization,Cybersecurity Analyst,Hire,87063,5,100.0,Male,West,2024-01-02,100,Hire,1,0.0
+554,Barbara Turner,"React, C++, Java, SQL",7,M.Tech,Deep Learning Specialization,Software Engineer,Hire,58910,7,100.0,Male,East,2024-01-02,100,Hire,1,0.0
+855,Michelle Baker,"SQL, Java",7,M.Tech,AWS Certified,Software Engineer,Hire,48252,4,100.0,Male,West,2024-01-03,100,Hire,1,0.0
+871,Kenneth Lee,"SQL, Machine Learning, Python",3,PhD,Google ML,Data Scientist,Hire,45975,10,100.0,Female,North,2024-01-03,100,Hire,1,0.0
+978,Sherry White,"React, C++, SQL, Java",7,M.Tech,Google ML,Software Engineer,Hire,67871,10,100.0,Female,West,2024-01-03,100,Hire,1,0.0
+558,Jessica Campbell,"Machine Learning, Deep Learning, Python",7,B.Tech,Deep Learning Specialization,Data Scientist,Hire,99741,0,95.0,Male,West,2024-01-03,95,Hire,1,0.0
+877,James Pruitt,"Machine Learning, Deep Learning, Python",3,PhD,,Data Scientist,Hire,107521,10,95.0,Female,West,2024-01-03,95,Hire,1,0.0
+595,Katelyn Durham,"Pytorch, Python, TensorFlow",7,B.Sc,,AI Researcher,Hire,53796,3,100.0,Male,South,2024-01-03,100,Hire,1,0.0
+178,Terry Kaufman,"SQL, Deep Learning, Python, Machine Learning",8,B.Sc,Google ML,Data Scientist,Hire,118651,5,100.0,Female,West,2024-01-04,100,Hire,1,0.0
+263,Bryan Scott,"TensorFlow, NLP",10,B.Sc,AWS Certified,AI Researcher,Hire,86663,2,100.0,Female,South,2024-01-04,100,Hire,1,0.0
+26,Roy Huang,"Python, NLP",7,B.Tech,Deep Learning Specialization,AI Researcher,Hire,68447,10,100.0,Male,North,2024-01-05,100,Hire,1,0.0
+662,Monica Williams,"Linux, Cybersecurity",2,PhD,,Cybersecurity Analyst,Reject,41824,7,65.0,Female,East,2024-01-05,65,Hire,1,0.0
+450,Nicholas Hutchinson,"SQL, React, Java",0,M.Tech,,Software Engineer,Reject,81417,0,15.0,Male,West,2024-01-05,15,Reject,1,0.0
+620,Mr. Bryan Hernandez,"Deep Learning, SQL, Machine Learning",6,MBA,Deep Learning Specialization,Data Scientist,Hire,79795,8,100.0,Male,North,2024-01-06,100,Hire,1,0.0
+534,Peter Mcmahon,"Python, Deep Learning, SQL, Machine Learning",5,MBA,Google ML,Data Scientist,Hire,69257,0,80.0,Female,South,2024-01-06,80,Hire,1,0.0
+737,Matthew Reed,"Ethical Hacking, Linux, Networking",3,M.Tech,,Cybersecurity Analyst,Hire,95288,3,60.0,Male,West,2024-01-06,60,Reject,1,0.0
+413,Alex Valdez,"C++, Java, React",4,MBA,Google ML,Software Engineer,Reject,53412,0,65.0,Male,North,2024-01-07,65,Hire,1,0.0
+207,Jenny Weaver,"Ethical Hacking, Linux, Cybersecurity, Networking",7,MBA,,Cybersecurity Analyst,Hire,116460,10,100.0,Male,North,2024-01-07,100,Hire,1,0.0
+913,Krystal Cole,"Pytorch, Python, NLP",10,M.Tech,,AI Researcher,Hire,89696,3,100.0,Female,South,2024-01-08,100,Hire,1,0.0
+467,Monica Armstrong,"Pytorch, Python, TensorFlow, NLP",5,B.Sc,Google ML,AI Researcher,Hire,75037,10,100.0,Male,West,2024-01-08,100,Hire,1,0.0
+198,Audrey Haynes,"C++, SQL, Java",1,PhD,Deep Learning Specialization,Software Engineer,Hire,68682,7,70.0,Male,South,2024-01-09,70,Hire,1,0.0
+638,Austin Johnson,"TensorFlow, NLP, Pytorch",3,B.Sc,Deep Learning Specialization,AI Researcher,Hire,65916,9,100.0,Female,South,2024-01-10,100,Hire,1,0.0
+790,Yvonne Maynard,"Linux, Cybersecurity",9,B.Sc,Deep Learning Specialization,Cybersecurity Analyst,Hire,78574,7,100.0,Male,West,2024-01-11,100,Hire,1,0.0
+47,Terry Burns,"SQL, Java, C++, React",4,MBA,AWS Certified,Software Engineer,Hire,50602,9,100.0,Male,East,2024-01-11,100,Hire,1,0.0
+368,Mike Miller,"Python, NLP",5,B.Tech,,AI Researcher,Hire,55494,8,100.0,Female,North,2024-01-11,100,Hire,1,0.0
+998,Michelle Molina,"TensorFlow, NLP",0,B.Tech,Google ML,AI Researcher,Reject,113855,9,65.0,Female,North,2024-01-12,65,Hire,1,0.0
+208,Shawn Carson,"C++, React",2,B.Sc,AWS Certified,Software Engineer,Reject,96027,5,65.0,Female,North,2024-01-12,65,Hire,1,0.0
+311,Richard Kelly,"Cybersecurity, Ethical Hacking, Networking",0,B.Tech,,Cybersecurity Analyst,Reject,82635,7,50.0,Female,West,2024-01-12,50,Reject,1,0.0
+511,Roger Lewis,"Networking, Ethical Hacking, Linux, Cybersecurity",9,B.Tech,Deep Learning Specialization,Cybersecurity Analyst,Hire,80779,5,100.0,Male,West,2024-01-12,100,Hire,1,0.0
+175,Lisa Jones,"Machine Learning, Deep Learning, Python, SQL",6,MBA,,Data Scientist,Hire,76085,4,100.0,Male,East,2024-01-13,100,Hire,1,0.0
+847,Curtis Wood,"Deep Learning, Machine Learning",4,B.Tech,Google ML,Data Scientist,Reject,88986,2,70.0,Female,East,2024-01-13,70,Hire,1,0.0
+604,Kimberly Miles,"React, SQL",10,MBA,AWS Certified,Software Engineer,Hire,113587,0,100.0,Female,North,2024-01-14,100,Hire,1,0.0
+497,Darrell Morris,"Linux, Ethical Hacking, Cybersecurity, Networking",7,B.Tech,AWS Certified,Cybersecurity Analyst,Hire,61624,1,100.0,Female,East,2024-01-14,100,Hire,1,0.0
+789,Christina Sanchez,"TensorFlow, NLP",3,B.Tech,Google ML,AI Researcher,Hire,74914,10,100.0,Male,South,2024-01-14,100,Hire,1,0.0
+937,Samuel Arnold,"Ethical Hacking, Linux",9,MBA,AWS Certified,Cybersecurity Analyst,Hire,46896,8,100.0,Female,South,2024-01-14,100,Hire,1,0.0
+285,Tara Williams,"Python, Deep Learning",7,B.Tech,,Data Scientist,Hire,104891,2,90.0,Male,North,2024-01-14,90,Hire,1,0.0
+509,Lisa Doyle,"Pytorch, TensorFlow",9,PhD,Google ML,AI Researcher,Hire,59856,2,100.0,Male,East,2024-01-14,100,Hire,1,0.0
+955,Megan Meadows,"SQL, Python, Machine Learning, Deep Learning",7,B.Sc,AWS Certified,Data Scientist,Hire,55431,2,100.0,Male,West,2024-01-14,100,Hire,1,0.0
+415,James Reyes,"React, C++",5,B.Sc,Deep Learning Specialization,Software Engineer,Hire,85526,1,75.0,Male,East,2024-01-15,75,Hire,1,0.0
+339,Jose Kirk,"Networking, Linux, Ethical Hacking, Cybersecurity",4,B.Tech,,Cybersecurity Analyst,Reject,75555,0,60.0,Male,South,2024-01-15,60,Reject,1,0.0
+936,Eddie May,"Machine Learning, SQL",2,MBA,Deep Learning Specialization,Data Scientist,Hire,90929,7,75.0,Male,South,2024-01-15,75,Hire,1,0.0
+981,Juan Le,"Python, SQL, Machine Learning",3,B.Tech,AWS Certified,Data Scientist,Reject,71142,4,75.0,Male,West,2024-01-15,75,Hire,1,0.0
+830,Deborah Hughes,"Cybersecurity, Ethical Hacking, Networking, Linux",3,MBA,,Cybersecurity Analyst,Hire,53096,7,85.0,Male,East,2024-01-16,85,Hire,1,0.0
+103,Jonathan Hernandez,"Ethical Hacking, Networking",2,MBA,Deep Learning Specialization,Cybersecurity Analyst,Reject,49346,3,55.0,Female,North,2024-01-16,55,Reject,1,0.0
+460,Brandon Reyes,"TensorFlow, Python, NLP",6,B.Tech,Google ML,AI Researcher,Hire,88432,4,100.0,Female,North,2024-01-16,100,Hire,1,0.0
+163,Katie Wall,"Linux, Cybersecurity",5,M.Tech,,Cybersecurity Analyst,Hire,115234,10,100.0,Female,West,2024-01-17,100,Hire,1,0.0
+563,Dr. Thomas Hernandez,"NLP, Pytorch, Python",0,MBA,,AI Researcher,Reject,40400,0,15.0,Male,North,2024-01-17,15,Reject,1,0.0
+139,Tyler Henderson,"Deep Learning, SQL, Python, Machine Learning",4,M.Tech,,Data Scientist,Hire,60868,7,95.0,Male,South,2024-01-17,95,Hire,1,0.0
+688,Kenneth Johnson,"Linux, Cybersecurity, Ethical Hacking",7,B.Tech,,Cybersecurity Analyst,Hire,41678,8,100.0,Male,East,2024-01-18,100,Hire,1,0.0
+989,Christina Ball,"Python, NLP",5,B.Sc,Google ML,AI Researcher,Hire,54525,8,100.0,Male,North,2024-01-18,100,Hire,1,0.0
+82,Melissa Clark,"React, C++",1,PhD,Deep Learning Specialization,Software Engineer,Hire,107085,10,80.0,Male,East,2024-01-20,80,Hire,1,0.0
+131,Jonathan Howard,"NLP, Python, Pytorch, TensorFlow",1,B.Sc,AWS Certified,AI Researcher,Hire,113470,4,60.0,Male,West,2024-01-20,60,Reject,1,0.0
+452,William Parker V,"Python, Machine Learning, Deep Learning",8,B.Sc,Deep Learning Specialization,Data Scientist,Hire,100425,0,100.0,Female,East,2024-01-20,100,Hire,1,0.0
+570,Gabriel Torres,"C++, SQL",2,M.Tech,AWS Certified,Software Engineer,Reject,83223,4,60.0,Male,South,2024-01-21,60,Reject,1,0.0
+826,Kelly Mejia,"Linux, Cybersecurity, Ethical Hacking",4,MBA,AWS Certified,Cybersecurity Analyst,Reject,67535,1,70.0,Male,East,2024-01-21,70,Hire,1,0.0
+297,Robert Cook,"Networking, Linux, Ethical Hacking, Cybersecurity",2,B.Sc,Deep Learning Specialization,Cybersecurity Analyst,Reject,108144,2,60.0,Male,West,2024-01-22,60,Reject,1,0.0
+436,Maria Manning,"Python, Deep Learning, SQL",7,M.Tech,Deep Learning Specialization,Data Scientist,Hire,104836,5,100.0,Male,North,2024-01-22,100,Hire,1,0.0
+539,Jessica Doyle,"Java, C++, SQL",9,M.Tech,Deep Learning Specialization,Software Engineer,Hire,82288,0,100.0,Female,East,2024-01-22,100,Hire,1,0.0
+730,Andrea Beard,"React, C++",7,M.Tech,AWS Certified,Software Engineer,Hire,98988,10,100.0,Male,West,2024-01-22,100,Hire,1,0.0
+606,Kelly Porter,"Cybersecurity, Networking, Ethical Hacking, Linux",5,B.Tech,AWS Certified,Cybersecurity Analyst,Hire,74090,3,95.0,Male,North,2024-01-22,95,Hire,1,0.0
+48,Christopher Stevenson,"Python, Machine Learning",8,PhD,Google ML,Data Scientist,Hire,103477,9,100.0,Female,South,2024-01-22,100,Hire,1,0.0
+320,Scott Richardson,"SQL, Java, C++, React",0,B.Tech,AWS Certified,Software Engineer,Reject,53699,8,70.0,Female,West,2024-01-23,70,Hire,1,0.0
+374,Amanda Thomas,"Java, SQL, C++, React",10,M.Tech,Google ML,Software Engineer,Hire,51113,0,100.0,Male,East,2024-01-23,100,Hire,1,0.0
+600,Jessica Robinson,"NLP, Pytorch, TensorFlow",7,B.Tech,Deep Learning Specialization,AI Researcher,Hire,66221,4,100.0,Female,North,2024-01-24,100,Hire,1,0.0
+275,Jon Hall,"Networking, Linux",3,M.Tech,Deep Learning Specialization,Cybersecurity Analyst,Hire,102962,7,85.0,Male,North,2024-01-24,85,Hire,1,0.0
+545,Jeffrey Smith,"Machine Learning, Deep Learning",7,B.Tech,AWS Certified,Data Scientist,Hire,43930,8,100.0,Female,North,2024-01-24,100,Hire,1,0.0
+771,Dr. Bradley Rogers,"Networking, Linux, Cybersecurity, Ethical Hacking",6,PhD,Google ML,Cybersecurity Analyst,Hire,58947,8,100.0,Male,North,2024-01-24,100,Hire,1,0.0
+324,Brandon Monroe,"Ethical Hacking, Linux",8,B.Tech,Deep Learning Specialization,Cybersecurity Analyst,Hire,93214,2,100.0,Female,South,2024-01-24,100,Hire,1,0.0
+45,Tanya West,"SQL, Python, Machine Learning",4,M.Tech,AWS Certified,Data Scientist,Hire,95486,6,95.0,Male,West,2024-01-24,95,Hire,1,0.0
+202,Thomas Hill,"TensorFlow, NLP",6,PhD,Google ML,AI Researcher,Hire,87988,1,85.0,Female,West,2024-01-24,85,Hire,1,0.0
+246,Christine Reyes,"Deep Learning, Python, SQL",2,B.Sc,Deep Learning Specialization,Data Scientist,Hire,119054,8,85.0,Male,North,2024-01-25,85,Hire,1,0.0
+848,Nicole Martinez,"Python, SQL, Deep Learning",2,PhD,AWS Certified,Data Scientist,Hire,82119,8,85.0,Female,West,2024-01-25,85,Hire,1,0.0
+874,Matthew Ward,"Machine Learning, Python, Deep Learning, SQL",9,B.Tech,Google ML,Data Scientist,Hire,107697,5,100.0,Male,South,2024-01-25,100,Hire,1,0.0
+721,Jessica Woods,"SQL, Deep Learning",4,PhD,,Data Scientist,Hire,97719,8,90.0,Female,South,2024-01-25,90,Hire,1,0.0
+240,Sheila Gonzalez,"Deep Learning, SQL",1,M.Tech,Google ML,Data Scientist,Reject,64383,4,50.0,Male,East,2024-01-26,50,Reject,1,0.0
+788,Jacob Duncan,"Networking, Linux, Ethical Hacking, Cybersecurity",7,PhD,,Cybersecurity Analyst,Hire,92893,7,100.0,Male,South,2024-01-26,100,Hire,1,0.0
+443,Jason Cummings,"Machine Learning, SQL, Deep Learning",7,MBA,Google ML,Data Scientist,Hire,79303,6,100.0,Male,South,2024-01-26,100,Hire,1,0.0
+586,Bridget Williams,"TensorFlow, Python",1,M.Tech,Deep Learning Specialization,AI Researcher,Reject,108308,4,50.0,Male,South,2024-01-26,50,Reject,1,0.0
+290,Martin Dean,"Ethical Hacking, Networking",6,MBA,Deep Learning Specialization,Cybersecurity Analyst,Hire,61633,4,100.0,Female,North,2024-01-27,100,Hire,1,0.0
+288,Rebecca Lewis,"Python, SQL, Deep Learning",10,B.Tech,,Data Scientist,Hire,92689,8,100.0,Female,West,2024-01-27,100,Hire,1,0.0
+983,Kristin Ferguson,"SQL, C++, Java",6,MBA,,Software Engineer,Hire,49261,1,80.0,Male,West,2024-01-27,80,Hire,1,0.0
+30,Steven Thomas,"SQL, Python",10,B.Tech,AWS Certified,Data Scientist,Hire,59926,4,100.0,Male,North,2024-01-28,100,Hire,1,0.0
+726,Nicholas Stephens,"Python, Deep Learning, Machine Learning",8,B.Tech,Deep Learning Specialization,Data Scientist,Hire,110499,9,100.0,Female,North,2024-01-28,100,Hire,1,0.0
+338,Stacie Pitts,"C++, SQL",7,MBA,AWS Certified,Software Engineer,Hire,45278,8,100.0,Male,East,2024-01-29,100,Hire,1,0.0
+244,Rodney Diaz,"Linux, Networking",0,B.Tech,AWS Certified,Cybersecurity Analyst,Reject,64620,6,50.0,Female,North,2024-01-29,50,Reject,1,0.0
+454,Jordan Cook,"Java, React, C++, SQL",3,B.Sc,Google ML,Software Engineer,Hire,63179,9,100.0,Male,South,2024-01-29,100,Hire,1,0.0
+196,Kimberly Anderson,"Pytorch, Python",7,B.Tech,,AI Researcher,Hire,42236,6,100.0,Male,North,2024-01-30,100,Hire,1,0.0
+329,William Casey,"SQL, React, C++",7,B.Tech,AWS Certified,Software Engineer,Hire,65733,0,95.0,Male,South,2024-01-30,95,Hire,1,0.0
+589,Katherine Perry,"C++, React",10,M.Tech,Deep Learning Specialization,Software Engineer,Hire,49673,5,100.0,Female,West,2024-01-31,100,Hire,1,0.0
+153,Dale Williams,"Python, Machine Learning, SQL, Deep Learning",7,PhD,AWS Certified,Data Scientist,Hire,62092,2,100.0,Female,South,2024-01-31,100,Hire,1,0.0
+25,Lori Johnson,"Pytorch, TensorFlow, NLP, Python",0,B.Tech,Deep Learning Specialization,AI Researcher,Hire,91064,10,80.0,Male,North,2024-02-01,80,Hire,2,0.09090909090909091
+971,Chloe Blake,"C++, React, SQL",0,MBA,,Software Engineer,Reject,45815,7,49.09,Male,South,2024-02-01,50,Reject,2,0.09090909090909091
+532,Eddie Hutchinson,"Python, Machine Learning",7,B.Sc,AWS Certified,Data Scientist,Hire,55994,2,97.55,Female,East,2024-02-01,100,Hire,2,0.09090909090909091
+118,Mariah Randolph,"React, C++, Java",5,PhD,AWS Certified,Software Engineer,Hire,72099,10,99.09,Male,South,2024-02-02,100,Hire,2,0.09090909090909091
+236,Elizabeth Graham,"React, SQL",7,B.Tech,AWS Certified,Software Engineer,Hire,75572,0,88.91,Female,North,2024-02-02,90,Hire,2,0.09090909090909091
+14,Caitlin Myers,"SQL, C++, Java",4,B.Sc,Deep Learning Specialization,Software Engineer,Hire,50410,10,98.64,Male,East,2024-02-02,100,Hire,2,0.09090909090909091
+645,Gregory Martin,"Cybersecurity, Networking, Ethical Hacking, Linux",9,PhD,AWS Certified,Cybersecurity Analyst,Hire,41733,0,99.09,Male,South,2024-02-03,100,Hire,2,0.09090909090909091
+734,Kevin Baker,"C++, Java, React",5,MBA,AWS Certified,Software Engineer,Hire,76625,10,98.91,Female,East,2024-02-03,100,Hire,2,0.09090909090909091
+90,Christina Johnson,"Linux, Ethical Hacking, Cybersecurity, Networking",10,M.Tech,,Cybersecurity Analyst,Hire,60343,8,98.91,Female,East,2024-02-03,100,Hire,2,0.09090909090909091
+980,Pamela Santos,"TensorFlow, NLP, Python",9,MBA,Google ML,AI Researcher,Hire,57419,7,98.91,Female,East,2024-02-04,100,Hire,2,0.09090909090909091
+612,Melissa Griffin,"Java, SQL",3,PhD,Google ML,Software Engineer,Hire,112396,10,98.91,Female,North,2024-02-04,100,Hire,2,0.09090909090909091
+9,Nancy Jenkins,"Networking, Ethical Hacking",7,MBA,Deep Learning Specialization,Cybersecurity Analyst,Hire,92270,3,98.0,Female,South,2024-02-04,100,Hire,2,0.09090909090909091
+997,Colleen Hicks,"Deep Learning, Machine Learning",0,MBA,Deep Learning Specialization,Data Scientist,Reject,103294,5,43.91,Female,East,2024-02-05,45,Reject,2,0.09090909090909091
+257,Paul Williams,"Java, C++, React",9,M.Tech,,Software Engineer,Hire,54990,1,99.09,Male,South,2024-02-05,100,Hire,2,0.09090909090909091
+8,Anthony Harrison,"TensorFlow, Pytorch, NLP",3,M.Tech,AWS Certified,AI Researcher,Hire,103006,7,88.0,Female,South,2024-02-05,90,Hire,2,0.09090909090909091
+125,Jaime Wilson,"Java, C++, React",6,MBA,AWS Certified,Software Engineer,Hire,64025,10,98.91,Female,East,2024-02-05,100,Hire,2,0.09090909090909091
+787,Amy Campbell,"Python, Deep Learning",9,B.Tech,AWS Certified,Data Scientist,Hire,108567,1,98.91,Female,East,2024-02-05,100,Hire,2,0.09090909090909091
+401,Christopher Chandler DVM,"Cybersecurity, Linux, Ethical Hacking",5,MBA,AWS Certified,Cybersecurity Analyst,Hire,59821,5,98.0,Female,South,2024-02-05,100,Hire,2,0.09090909090909091
+770,Danielle York,"SQL, Python",8,MBA,AWS Certified,Data Scientist,Hire,104379,6,100.0,Male,East,2024-02-06,100,Hire,2,0.09090909090909091
+824,Colleen Bates,"Java, C++, React, SQL",10,PhD,Deep Learning Specialization,Software Engineer,Hire,77427,10,99.09,Male,South,2024-02-07,100,Hire,2,0.09090909090909091
+691,Victor Garza,"C++, Java",4,MBA,Deep Learning Specialization,Software Engineer,Reject,43297,2,68.91,Female,North,2024-02-07,70,Hire,2,0.09090909090909091
+878,Margaret Martin,"TensorFlow, NLP, Python",0,M.Tech,AWS Certified,AI Researcher,Reject,40085,2,33.91,Female,North,2024-02-07,35,Reject,2,0.09090909090909091
+77,Timothy Kirby,"Python, Machine Learning",0,M.Tech,Deep Learning Specialization,Data Scientist,Reject,61332,0,20.0,Male,North,2024-02-07,20,Reject,2,0.09090909090909091
+868,Samuel Mckinney,"Pytorch, Python, TensorFlow, NLP",5,MBA,Google ML,AI Researcher,Hire,109244,5,100.0,Male,North,2024-02-08,100,Hire,2,0.09090909090909091
+470,Samuel Lawson,"Pytorch, Python",4,B.Sc,AWS Certified,AI Researcher,Hire,72233,9,97.55,Female,North,2024-02-09,100,Hire,2,0.09090909090909091
+504,Alex Morgan,"Linux, Networking",4,M.Tech,,Cybersecurity Analyst,Reject,116278,0,48.0,Female,South,2024-02-09,50,Reject,2,0.09090909090909091
+388,Linda Hardy,"C++, SQL, Java",10,M.Tech,Deep Learning Specialization,Software Engineer,Hire,95050,2,98.91,Female,East,2024-02-09,100,Hire,2,0.09090909090909091
+660,Robin Erickson,"Pytorch, NLP, Python",2,B.Tech,,AI Researcher,Reject,85775,5,60.0,Male,West,2024-02-09,60,Reject,2,0.09090909090909091
+80,Wesley Rodriguez,"Deep Learning, Python, Machine Learning, SQL",6,B.Sc,Deep Learning Specialization,Data Scientist,Hire,82300,4,98.64,Male,North,2024-02-09,100,Hire,2,0.09090909090909091
+594,Brittany Nelson,"Pytorch, TensorFlow, NLP",6,MBA,Deep Learning Specialization,AI Researcher,Hire,88511,4,98.91,Female,West,2024-02-09,100,Hire,2,0.09090909090909091
+461,Jamie Smith,"NLP, Pytorch, TensorFlow",9,MBA,Deep Learning Specialization,AI Researcher,Hire,67341,8,98.0,Female,South,2024-02-09,100,Hire,2,0.09090909090909091
+809,Mary Hodge,"SQL, Machine Learning, Python, Deep Learning",6,B.Tech,Deep Learning Specialization,Data Scientist,Hire,77388,4,99.09,Male,South,2024-02-10,100,Hire,2,0.09090909090909091
+457,Paul Wallace,"Cybersecurity, Ethical Hacking, Linux, Networking",6,MBA,Deep Learning Specialization,Cybersecurity Analyst,Hire,80085,10,98.0,Female,South,2024-02-10,100,Hire,2,0.09090909090909091
+281,Rachael Hayes,"C++, SQL, React",10,M.Tech,Deep Learning Specialization,Software Engineer,Hire,48829,5,98.91,Female,East,2024-02-11,100,Hire,2,0.09090909090909091
+927,John Walker,"Machine Learning, SQL",5,B.Sc,Deep Learning Specialization,Data Scientist,Hire,108012,7,97.55,Female,East,2024-02-12,100,Hire,2,0.09090909090909091
+929,Melinda Lambert,"SQL, C++, Java",1,M.Tech,,Software Engineer,Reject,48157,5,48.0,Female,South,2024-02-12,50,Reject,2,0.09090909090909091
+83,Ryan Moore,"C++, Java",9,M.Tech,Deep Learning Specialization,Software Engineer,Hire,51284,4,98.91,Female,North,2024-02-12,100,Hire,2,0.09090909090909091
+267,Gregory Rogers,"Networking, Ethical Hacking",0,M.Tech,AWS Certified,Cybersecurity Analyst,Reject,74792,5,43.91,Female,East,2024-02-12,45,Reject,2,0.09090909090909091
+1,Ashley Ali,"TensorFlow, NLP, Pytorch",10,B.Sc,,AI Researcher,Hire,104895,8,97.55,Female,North,2024-02-12,100,Hire,2,0.09090909090909091
+386,Wendy Ferguson,"Linux, Ethical Hacking, Networking",10,B.Sc,Deep Learning Specialization,Cybersecurity Analyst,Hire,108070,1,98.64,Male,East,2024-02-13,100,Hire,2,0.09090909090909091
+268,Nathaniel Yoder,"SQL, React",10,B.Tech,Deep Learning Specialization,Software Engineer,Hire,89543,5,98.91,Female,West,2024-02-13,100,Hire,2,0.09090909090909091
+184,Caitlin Turner,"SQL, Deep Learning, Python",5,PhD,,Data Scientist,Hire,89654,3,79.09,Male,South,2024-02-13,80,Hire,2,0.09090909090909091
+886,David Tran,"Machine Learning, Deep Learning",9,PhD,,Data Scientist,Hire,51682,8,98.91,Female,East,2024-02-13,100,Hire,2,0.09090909090909091
+920,Kelly Harrell,"Cybersecurity, Networking, Ethical Hacking",4,MBA,,Cybersecurity Analyst,Hire,112115,9,98.91,Female,West,2024-02-13,100,Hire,2,0.09090909090909091
+934,Kristina Evans,"Machine Learning, Deep Learning, Python",10,M.Tech,Google ML,Data Scientist,Hire,47998,10,100.0,Male,North,2024-02-13,100,Hire,2,0.09090909090909091
+502,Samantha Evans,"Pytorch, TensorFlow, NLP, Python",5,MBA,AWS Certified,AI Researcher,Hire,53097,0,80.0,Male,North,2024-02-14,80,Hire,2,0.09090909090909091
+837,Kelly Jones,"Deep Learning, Python",9,B.Tech,Google ML,Data Scientist,Hire,91723,8,100.0,Male,North,2024-02-14,100,Hire,2,0.09090909090909091
+67,Brittney Mccormick,"Java, C++, React, SQL",8,B.Sc,,Software Engineer,Hire,89042,1,98.64,Male,West,2024-02-14,100,Hire,2,0.09090909090909091
+341,Austin Saunders,"C++, Java",0,B.Sc,,Software Engineer,Reject,89148,8,48.64,Male,West,2024-02-14,50,Reject,2,0.09090909090909091
+79,Brooke Charles,"TensorFlow, Python",1,MBA,,AI Researcher,Reject,75420,6,48.0,Female,South,2024-02-15,50,Reject,2,0.09090909090909091
+512,Pamela Foster,"Networking, Ethical Hacking, Cybersecurity, Linux",9,MBA,Deep Learning Specialization,Cybersecurity Analyst,Hire,73181,5,98.91,Female,East,2024-02-15,100,Hire,2,0.09090909090909091
+527,Mary Abbott,"Java, React, SQL",1,PhD,,Software Engineer,Reject,91756,1,30.0,Male,West,2024-02-15,30,Reject,2,0.09090909090909091
+486,Matthew Gregory,"Ethical Hacking, Networking",8,B.Sc,,Cybersecurity Analyst,Hire,69766,1,92.55,Female,East,2024-02-15,95,Hire,2,0.09090909090909091
+256,Kathleen Foster,"NLP, Pytorch, TensorFlow",6,B.Tech,Deep Learning Specialization,AI Researcher,Hire,72164,4,99.09,Male,South,2024-02-15,100,Hire,2,0.09090909090909091
+52,Dalton Smith,"Ethical Hacking, Cybersecurity, Linux",9,M.Tech,,Cybersecurity Analyst,Hire,55058,3,100.0,Male,North,2024-02-17,100,Hire,2,0.09090909090909091
+444,Daniel Cline,"Java, C++, SQL, React",4,B.Tech,,Software Engineer,Hire,46950,7,93.0,Female,South,2024-02-17,95,Hire,2,0.09090909090909091
+909,Amy Anderson,"Python, TensorFlow",5,B.Tech,Google ML,AI Researcher,Reject,88058,0,68.91,Female,North,2024-02-17,70,Hire,2,0.09090909090909091
+602,John Chaney,"NLP, TensorFlow, Pytorch, Python",0,B.Sc,Google ML,AI Researcher,Reject,107278,1,33.64,Male,West,2024-02-17,35,Reject,2,0.09090909090909091
+369,Shelly Mann,"Deep Learning, Python",6,MBA,Deep Learning Specialization,Data Scientist,Hire,53984,7,98.0,Female,South,2024-02-17,100,Hire,2,0.09090909090909091
+549,Heather Lewis,"Networking, Linux, Ethical Hacking, Cybersecurity",3,M.Tech,AWS Certified,Cybersecurity Analyst,Hire,115553,9,98.91,Female,North,2024-02-17,100,Hire,2,0.09090909090909091
+921,Jonathan Myers,"Java, SQL, React, C++",9,B.Sc,Google ML,Software Engineer,Hire,108502,9,98.64,Male,East,2024-02-17,100,Hire,2,0.09090909090909091
+322,Jennifer Padilla,"Networking, Linux, Cybersecurity, Ethical Hacking",5,M.Tech,Deep Learning Specialization,Cybersecurity Analyst,Hire,102150,3,93.91,Female,West,2024-02-17,95,Hire,2,0.09090909090909091
+279,Trevor Freeman,"Cybersecurity, Networking, Ethical Hacking",6,M.Tech,AWS Certified,Cybersecurity Analyst,Hire,53165,8,98.91,Female,East,2024-02-18,100,Hire,2,0.09090909090909091
+351,George Hansen,"Networking, Ethical Hacking",1,M.Tech,AWS Certified,Cybersecurity Analyst,Reject,65217,6,58.91,Female,East,2024-02-19,60,Reject,2,0.09090909090909091
+216,Gloria Miller,"Linux, Ethical Hacking, Cybersecurity, Networking",8,M.Tech,AWS Certified,Cybersecurity Analyst,Hire,45438,3,98.91,Female,North,2024-02-19,100,Hire,2,0.09090909090909091
+24,Taylor Williams,"TensorFlow, Pytorch, NLP, Python",8,MBA,Deep Learning Specialization,AI Researcher,Hire,94384,0,98.91,Female,East,2024-02-19,100,Hire,2,0.09090909090909091
+395,Donald Morales,"Python, Pytorch, TensorFlow, NLP",8,B.Tech,AWS Certified,AI Researcher,Hire,65345,8,98.91,Female,East,2024-02-20,100,Hire,2,0.09090909090909091
+962,Melanie Oliver,"SQL, Deep Learning, Python",9,B.Sc,Google ML,Data Scientist,Hire,96487,0,97.55,Female,North,2024-02-20,100,Hire,2,0.09090909090909091
+892,Sandra Scott,"Pytorch, TensorFlow, Python",8,M.Tech,,AI Researcher,Hire,82202,5,100.0,Male,North,2024-02-20,100,Hire,2,0.09090909090909091
+173,Brenda Crawford,"React, SQL, C++",3,B.Tech,Google ML,Software Engineer,Hire,100722,5,78.0,Female,South,2024-02-20,80,Hire,2,0.09090909090909091
+573,Anna May,"C++, React",4,B.Sc,Deep Learning Specialization,Software Engineer,Hire,54116,10,98.64,Male,East,2024-02-20,100,Hire,2,0.09090909090909091
+220,Christina Sanchez,"Pytorch, TensorFlow, Python, NLP",10,PhD,Google ML,AI Researcher,Hire,99512,2,98.91,Female,West,2024-02-21,100,Hire,2,0.09090909090909091
+635,Edward Johnson,"C++, React",7,PhD,,Software Engineer,Hire,113418,1,84.09,Male,South,2024-02-21,85,Hire,2,0.09090909090909091
+625,Victoria Thompson,"Cybersecurity, Ethical Hacking, Linux, Networking",5,B.Tech,AWS Certified,Cybersecurity Analyst,Hire,109004,7,100.0,Male,North,2024-02-21,100,Hire,2,0.09090909090909091
+10,Courtney Gibson,"Python, TensorFlow, Pytorch, NLP",0,M.Tech,AWS Certified,AI Researcher,Reject,60579,1,33.0,Female,South,2024-02-21,35,Reject,2,0.09090909090909091
+568,Hunter Dalton,"React, Java",3,M.Tech,AWS Certified,Software Engineer,Hire,105280,9,95.0,Male,North,2024-02-21,95,Hire,2,0.09090909090909091
+316,Joseph Rojas,"Cybersecurity, Ethical Hacking, Linux",1,MBA,AWS Certified,Cybersecurity Analyst,Hire,78344,10,85.0,Male,East,2024-02-23,85,Hire,2,0.09090909090909091
+307,Jessica Campbell,"Machine Learning, SQL, Python",4,B.Sc,Google ML,Data Scientist,Hire,114573,8,97.73,Male,South,2024-02-23,100,Hire,2,0.09090909090909091
+699,Laura Little,"Cybersecurity, Networking, Linux",8,M.Tech,Google ML,Cybersecurity Analyst,Hire,68492,4,98.0,Female,South,2024-02-23,100,Hire,2,0.09090909090909091
+419,Valerie Clark,"SQL, Machine Learning, Python, Deep Learning",2,MBA,AWS Certified,Data Scientist,Hire,58438,6,80.0,Male,West,2024-02-23,80,Hire,2,0.09090909090909091
+355,Isabella Long,"Pytorch, TensorFlow",8,B.Sc,Deep Learning Specialization,AI Researcher,Hire,73142,9,97.55,Female,East,2024-02-23,100,Hire,2,0.09090909090909091
+303,Amber Dalton,"NLP, Python, TensorFlow, Pytorch",2,PhD,Deep Learning Specialization,AI Researcher,Hire,72948,10,98.91,Female,North,2024-02-23,100,Hire,2,0.09090909090909091
+567,Julie Thompson,"C++, Java, React, SQL",9,MBA,AWS Certified,Software Engineer,Hire,81897,4,99.09,Male,South,2024-02-24,100,Hire,2,0.09090909090909091
+449,Tracy Dalton,"React, SQL, Java",6,B.Tech,Deep Learning Specialization,Software Engineer,Hire,115386,4,98.0,Female,South,2024-02-24,100,Hire,2,0.09090909090909091
+420,Joseph Richards,"Cybersecurity, Ethical Hacking, Linux",1,B.Tech,Google ML,Cybersecurity Analyst,Reject,65313,7,70.0,Male,North,2024-02-24,70,Hire,2,0.09090909090909091
+396,Elizabeth Hernandez,"Java, SQL",3,B.Tech,Deep Learning Specialization,Software Engineer,Reject,89716,1,53.91,Female,West,2024-02-24,55,Reject,2,0.09090909090909091
+121,Cynthia Espinoza,"Java, React",6,B.Sc,Google ML,Software Engineer,Hire,62463,0,77.55,Female,North,2024-02-24,80,Hire,2,0.09090909090909091
+107,David Richardson,"NLP, Python, TensorFlow",9,B.Tech,AWS Certified,AI Researcher,Hire,105695,0,98.91,Female,East,2024-02-24,100,Hire,2,0.09090909090909091
+27,Christopher Ayers,"Ethical Hacking, Cybersecurity",3,B.Sc,Deep Learning Specialization,Cybersecurity Analyst,Reject,76203,2,57.55,Female,North,2024-02-25,60,Reject,2,0.09090909090909091
+862,Chelsea Weaver,"TensorFlow, Pytorch, Python, NLP",6,PhD,AWS Certified,AI Researcher,Hire,109248,8,98.0,Female,South,2024-02-25,100,Hire,2,0.09090909090909091
+39,Denise Harper,"Linux, Cybersecurity",7,PhD,,Cybersecurity Analyst,Hire,106469,0,80.0,Male,East,2024-02-25,80,Hire,2,0.09090909090909091
+441,Zoe King,"Deep Learning, Python, Machine Learning",9,MBA,Google ML,Data Scientist,Hire,105724,10,99.09,Male,South,2024-02-25,100,Hire,2,0.09090909090909091
+442,Benjamin Ward,"Networking, Cybersecurity",5,MBA,,Cybersecurity Analyst,Hire,40736,6,88.91,Female,East,2024-02-25,90,Hire,2,0.09090909090909091
+682,Sandra Costa,"Python, TensorFlow, Pytorch, NLP",3,PhD,,AI Researcher,Hire,63325,8,88.91,Female,West,2024-02-27,90,Hire,2,0.09090909090909091
+670,Sara Brewer,"Deep Learning, Python, SQL",2,PhD,Deep Learning Specialization,Data Scientist,Reject,70971,3,58.91,Female,North,2024-02-27,60,Reject,2,0.09090909090909091
+42,Frances Salazar,"Networking, Linux",1,M.Tech,AWS Certified,Cybersecurity Analyst,Hire,51200,10,80.0,Male,West,2024-02-27,80,Hire,2,0.09090909090909091
+177,Eric Mendez,"C++, React",1,MBA,,Software Engineer,Reject,55836,3,33.0,Female,South,2024-02-28,35,Reject,2,0.09090909090909091
+459,Scott Fisher,"Java, C++",4,B.Tech,Deep Learning Specialization,Software Engineer,Hire,104969,8,98.0,Female,South,2024-02-29,100,Hire,2,0.09090909090909091
+283,Mrs. Ashley Stanley,"Pytorch, Python, NLP, TensorFlow",0,M.Tech,Deep Learning Specialization,AI Researcher,Hire,67037,9,73.91,Female,North,2024-02-29,75,Hire,2,0.09090909090909091
+187,Valerie Morrison,"Pytorch, Python",0,B.Sc,Deep Learning Specialization,AI Researcher,Reject,44226,7,53.64,Male,East,2024-02-29,55,Reject,2,0.09090909090909091
+675,Alexandra Williams,"SQL, Python",10,PhD,AWS Certified,Data Scientist,Hire,64417,7,96.0,Female,South,2024-03-01,100,Hire,3,0.18181818181818182
+883,Scott Fuller,"Pytorch, TensorFlow, Python, NLP",4,B.Tech,,AI Researcher,Hire,66621,5,82.82,Female,East,2024-03-01,85,Hire,3,0.18181818181818182
+231,Thomas Curtis,"Python, NLP, Pytorch",1,MBA,Google ML,AI Researcher,Reject,113921,1,38.18,Male,South,2024-03-01,40,Reject,3,0.18181818181818182
+148,Joshua Hughes,"Python, Machine Learning",8,PhD,AWS Certified,Data Scientist,Hire,95978,4,100.0,Male,North,2024-03-02,100,Hire,3,0.18181818181818182
+109,Michael Jones,"Python, Machine Learning, SQL",4,B.Tech,,Data Scientist,Hire,85884,6,85.0,Male,North,2024-03-03,85,Hire,3,0.18181818181818182
+755,Jesse Bird,"Python, Pytorch, TensorFlow",9,MBA,AWS Certified,AI Researcher,Hire,97312,1,100.0,Male,East,2024-03-03,100,Hire,3,0.18181818181818182
+782,Dennis Hunt,"Python, SQL",0,B.Tech,Google ML,Data Scientist,Hire,76195,10,70.0,Male,North,2024-03-03,70,Hire,3,0.18181818181818182
+530,Denise Cruz,"TensorFlow, NLP, Pytorch, Python",4,M.Tech,AWS Certified,AI Researcher,Hire,48906,7,98.18,Male,South,2024-03-03,100,Hire,3,0.18181818181818182
+345,Whitney Thompson,"Deep Learning, Machine Learning, SQL, Python",1,M.Tech,Deep Learning Specialization,Data Scientist,Hire,79991,10,90.0,Male,North,2024-03-03,90,Hire,3,0.18181818181818182
+483,Jodi Franklin,"React, C++, Java",10,MBA,Deep Learning Specialization,Software Engineer,Hire,76012,1,100.0,Male,North,2024-03-03,100,Hire,3,0.18181818181818182
+681,Jessica Bradford,"Networking, Ethical Hacking",2,PhD,AWS Certified,Cybersecurity Analyst,Hire,106309,7,75.0,Male,North,2024-03-03,75,Hire,3,0.18181818181818182
+481,Andrew Moore,"Machine Learning, Python, SQL",0,MBA,Google ML,Data Scientist,Reject,116814,5,47.82,Female,East,2024-03-04,50,Reject,3,0.18181818181818182
+716,David Frey,"Python, TensorFlow",6,B.Sc,Google ML,AI Researcher,Hire,116788,2,85.09,Female,North,2024-03-04,90,Hire,3,0.18181818181818182
+455,Michael George,"SQL, Java",8,B.Tech,AWS Certified,Software Engineer,Hire,83833,8,98.18,Male,South,2024-03-04,100,Hire,3,0.18181818181818182
+472,Claire Harris,"SQL, Deep Learning, Machine Learning, Python",1,PhD,,Data Scientist,Reject,84161,6,57.82,Female,East,2024-03-05,60,Reject,3,0.18181818181818182
+943,Leslie Conway,"Machine Learning, Deep Learning, SQL, Python",2,PhD,AWS Certified,Data Scientist,Hire,80720,6,77.82,Female,East,2024-03-05,80,Hire,3,0.18181818181818182
+973,Samuel Bright,"NLP, Python, Pytorch, TensorFlow",3,MBA,AWS Certified,AI Researcher,Hire,68738,6,90.0,Male,North,2024-03-05,90,Hire,3,0.18181818181818182
+508,Eric Bush,"Machine Learning, Python",5,B.Tech,Google ML,Data Scientist,Hire,91581,4,87.82,Female,North,2024-03-05,90,Hire,3,0.18181818181818182
+627,Mitchell Foster,"SQL, C++",0,B.Tech,Google ML,Software Engineer,Reject,46679,5,41.0,Female,South,2024-03-06,45,Reject,3,0.18181818181818182
+299,Scott Coleman,"SQL, Deep Learning",6,B.Tech,Google ML,Data Scientist,Hire,80534,6,97.82,Female,West,2024-03-06,100,Hire,3,0.18181818181818182
+405,Kyle Contreras,"Cybersecurity, Linux, Ethical Hacking",3,MBA,,Cybersecurity Analyst,Hire,103993,9,86.0,Female,South,2024-03-06,90,Hire,3,0.18181818181818182
+137,Mason Jones,"Linux, Cybersecurity, Ethical Hacking",4,M.Tech,,Cybersecurity Analyst,Hire,114988,5,80.0,Male,West,2024-03-06,80,Hire,3,0.18181818181818182
+490,Deborah Ramirez,"SQL, Machine Learning, Deep Learning, Python",3,PhD,,Data Scientist,Hire,104405,9,95.0,Male,West,2024-03-06,95,Hire,3,0.18181818181818182
+475,Morgan Bennett,"Machine Learning, SQL, Python, Deep Learning",2,MBA,Google ML,Data Scientist,Hire,108247,6,80.0,Male,East,2024-03-07,80,Hire,3,0.18181818181818182
+250,James Gibson,"React, Java",2,MBA,AWS Certified,Software Engineer,Hire,113130,8,76.0,Female,South,2024-03-09,80,Hire,3,0.18181818181818182
+984,Lisa Williamson,"Pytorch, NLP, Python, TensorFlow",1,M.Tech,Google ML,AI Researcher,Hire,94795,7,75.0,Male,North,2024-03-09,75,Hire,3,0.18181818181818182
+961,Phillip Morris,"SQL, Machine Learning, Python",3,B.Tech,Google ML,Data Scientist,Reject,77352,3,67.82,Female,North,2024-03-09,70,Hire,3,0.18181818181818182
+28,Shaun Gomez,"Pytorch, NLP",1,M.Tech,,AI Researcher,Reject,41731,5,41.0,Female,South,2024-03-09,45,Reject,3,0.18181818181818182
+17,Megan Brown,"SQL, Python",10,PhD,,Data Scientist,Hire,115364,2,97.82,Female,East,2024-03-09,100,Hire,3,0.18181818181818182
+37,Darrell Wilkinson,"Python, NLP",7,M.Tech,Google ML,AI Researcher,Hire,80936,3,97.82,Female,West,2024-03-09,100,Hire,3,0.18181818181818182
+933,Peter Brown,"SQL, Java, C++",1,M.Tech,Deep Learning Specialization,Software Engineer,Hire,82007,10,82.82,Female,North,2024-03-09,85,Hire,3,0.18181818181818182
+357,Mrs. Debbie Jackson,"Python, NLP",0,PhD,Deep Learning Specialization,AI Researcher,Reject,81970,10,67.82,Female,East,2024-03-10,70,Hire,3,0.18181818181818182
+561,William Hanson,"NLP, Python",5,B.Tech,AWS Certified,AI Researcher,Hire,105979,3,83.18,Male,South,2024-03-10,85,Hire,3,0.18181818181818182
+752,Jacob Brown,"Deep Learning, Python, SQL",4,B.Tech,,Data Scientist,Hire,90584,3,70.0,Male,West,2024-03-10,70,Hire,3,0.18181818181818182
+906,Amber Hunt,"Linux, Ethical Hacking",10,MBA,Google ML,Cybersecurity Analyst,Hire,41917,9,97.82,Female,West,2024-03-10,100,Hire,3,0.18181818181818182
+798,Matthew Sandoval,"Ethical Hacking, Networking, Cybersecurity",1,M.Tech,,Cybersecurity Analyst,Hire,47674,9,70.0,Male,North,2024-03-11,70,Hire,3,0.18181818181818182
+421,Megan Smith,"Linux, Networking, Cybersecurity",6,MBA,,Cybersecurity Analyst,Hire,59504,1,78.18,Male,South,2024-03-11,80,Hire,3,0.18181818181818182
+289,Jonathan Andrews,"Python, Deep Learning, SQL, Machine Learning",2,M.Tech,,Data Scientist,Hire,82012,7,72.82,Female,West,2024-03-11,75,Hire,3,0.18181818181818182
+658,Edward Duncan,"Networking, Linux, Ethical Hacking, Cybersecurity",0,MBA,,Cybersecurity Analyst,Reject,108549,2,30.0,Male,East,2024-03-11,30,Reject,3,0.18181818181818182
+986,Sean Jones,"React, SQL, Java",10,B.Sc,Deep Learning Specialization,Software Engineer,Hire,57933,3,93.27,Female,South,2024-03-11,100,Hire,3,0.18181818181818182
+264,Jessica Burnett,"Python, TensorFlow",0,M.Tech,AWS Certified,AI Researcher,Reject,77225,1,25.0,Male,West,2024-03-12,25,Reject,3,0.18181818181818182
+846,Megan Stephenson,"React, SQL, C++, Java",8,B.Sc,,Software Engineer,Hire,93647,10,93.27,Female,South,2024-03-12,100,Hire,3,0.18181818181818182
+463,Dominic Warren,"Pytorch, Python",8,B.Sc,AWS Certified,AI Researcher,Hire,116934,10,97.27,Male,West,2024-03-13,100,Hire,3,0.18181818181818182
+141,Ronald Thomas,"Deep Learning, Python, SQL",3,B.Sc,Google ML,Data Scientist,Reject,64716,2,58.27,Female,South,2024-03-13,65,Hire,3,0.18181818181818182
+260,Dr. Samantha Hill MD,"TensorFlow, Pytorch, Python",8,B.Tech,AWS Certified,AI Researcher,Hire,78090,6,97.82,Female,North,2024-03-14,100,Hire,3,0.18181818181818182
+334,William Walker,"Linux, Cybersecurity, Networking",2,B.Sc,AWS Certified,Cybersecurity Analyst,Reject,54759,1,45.09,Female,East,2024-03-14,50,Reject,3,0.18181818181818182
+751,Thomas Ramos,"Cybersecurity, Networking, Linux",8,PhD,Deep Learning Specialization,Cybersecurity Analyst,Hire,107124,2,98.18,Male,South,2024-03-14,100,Hire,3,0.18181818181818182
+488,Alyssa Thomas,"TensorFlow, Python, NLP",10,MBA,,AI Researcher,Hire,63362,6,97.82,Female,East,2024-03-14,100,Hire,3,0.18181818181818182
+678,Annette Greene,"SQL, Java, React, C++",5,M.Tech,Deep Learning Specialization,Software Engineer,Hire,60720,7,100.0,Male,West,2024-03-14,100,Hire,3,0.18181818181818182
+439,Willie Castaneda,"Java, React",9,B.Tech,AWS Certified,Software Engineer,Hire,79610,1,100.0,Male,North,2024-03-14,100,Hire,3,0.18181818181818182
+356,Vincent Daniel,"Python, Pytorch, TensorFlow, NLP",7,B.Sc,Google ML,AI Researcher,Hire,75507,7,95.09,Female,West,2024-03-15,100,Hire,3,0.18181818181818182
+16,Courtney Cook,"Cybersecurity, Networking",1,PhD,Google ML,Cybersecurity Analyst,Reject,51388,6,56.0,Female,South,2024-03-15,60,Reject,3,0.18181818181818182
+970,Mark Hughes,"Python, Machine Learning, SQL",9,PhD,Google ML,Data Scientist,Hire,104274,10,96.0,Female,South,2024-03-15,100,Hire,3,0.18181818181818182
+69,Christopher Reed,"Linux, Networking, Ethical Hacking, Cybersecurity",9,M.Tech,Google ML,Cybersecurity Analyst,Hire,81596,3,100.0,Male,West,2024-03-15,100,Hire,3,0.18181818181818182
+900,Barry Mitchell,"Networking, Cybersecurity, Linux",2,PhD,Deep Learning Specialization,Cybersecurity Analyst,Hire,55337,6,75.0,Male,North,2024-03-15,75,Hire,3,0.18181818181818182
+7,Tony Smith,"Networking, Cybersecurity, Ethical Hacking",4,M.Tech,AWS Certified,Cybersecurity Analyst,Hire,66208,9,98.18,Male,South,2024-03-15,100,Hire,3,0.18181818181818182
+643,Michael Chang,"Ethical Hacking, Networking",7,B.Tech,Deep Learning Specialization,Cybersecurity Analyst,Hire,75810,7,100.0,Male,North,2024-03-16,100,Hire,3,0.18181818181818182
+138,Jean Clark,"Machine Learning, Python, SQL",10,M.Tech,Google ML,Data Scientist,Hire,88678,3,100.0,Male,North,2024-03-16,100,Hire,3,0.18181818181818182
+800,James Allen,"Machine Learning, SQL, Python, Deep Learning",7,B.Tech,Google ML,Data Scientist,Hire,71459,0,97.82,Female,North,2024-03-16,100,Hire,3,0.18181818181818182
+804,Jason West,"SQL, C++",1,B.Tech,AWS Certified,Software Engineer,Hire,45422,10,77.82,Female,West,2024-03-16,80,Hire,3,0.18181818181818182
+613,Dennis Wheeler,"NLP, Pytorch",8,B.Sc,AWS Certified,AI Researcher,Hire,41624,4,95.09,Female,West,2024-03-16,100,Hire,3,0.18181818181818182
+29,Claudia Harris,"NLP, Pytorch, Python",10,B.Tech,Google ML,AI Researcher,Hire,119307,2,98.18,Male,South,2024-03-17,100,Hire,3,0.18181818181818182
+703,Michael Mercado,"SQL, Java, C++",9,B.Tech,AWS Certified,Software Engineer,Hire,84959,6,97.82,Female,North,2024-03-17,100,Hire,3,0.18181818181818182
+243,Katherine Chase,"C++, SQL, React",8,B.Tech,Google ML,Software Engineer,Hire,99288,4,100.0,Male,North,2024-03-17,100,Hire,3,0.18181818181818182
+384,Melissa Wheeler,"TensorFlow, Python, NLP, Pytorch",4,B.Tech,,AI Researcher,Hire,94202,4,80.0,Male,North,2024-03-17,80,Hire,3,0.18181818181818182
+41,Lindsey Jackson,"C++, React",10,MBA,AWS Certified,Software Engineer,Hire,101108,9,97.82,Female,West,2024-03-18,100,Hire,3,0.18181818181818182
+952,Joshua Hatfield,"NLP, Pytorch, TensorFlow, Python",0,MBA,Deep Learning Specialization,AI Researcher,Hire,70137,9,75.0,Male,North,2024-03-18,75,Hire,3,0.18181818181818182
+689,Chelsea Friedman,"Pytorch, TensorFlow, Python, NLP",4,B.Sc,Google ML,AI Researcher,Hire,45453,5,90.45,Male,South,2024-03-19,95,Hire,3,0.18181818181818182
+793,Tom Bennett,"SQL, Deep Learning, Python, Machine Learning",6,MBA,Google ML,Data Scientist,Hire,107075,8,97.82,Female,West,2024-03-19,100,Hire,3,0.18181818181818182
+40,Kim Blake,"SQL, Python",1,MBA,AWS Certified,Data Scientist,Reject,52364,8,70.0,Male,West,2024-03-19,70,Hire,3,0.18181818181818182
+308,Andrew Shaw,"Python, SQL",1,MBA,Deep Learning Specialization,Data Scientist,Hire,112556,7,63.18,Male,South,2024-03-19,65,Hire,3,0.18181818181818182
+523,Ronald Griffith,"Linux, Networking, Cybersecurity, Ethical Hacking",8,B.Tech,Deep Learning Specialization,Cybersecurity Analyst,Hire,40945,4,97.82,Female,East,2024-03-19,100,Hire,3,0.18181818181818182
+897,Amber Crosby,"React, SQL, Java, C++",2,M.Tech,Deep Learning Specialization,Software Engineer,Reject,99600,3,65.0,Male,North,2024-03-19,65,Hire,3,0.18181818181818182
+828,Tiffany Cox,"React, SQL",8,M.Tech,AWS Certified,Software Engineer,Hire,46717,6,97.82,Female,West,2024-03-20,100,Hire,3,0.18181818181818182
+706,Stephanie Nguyen,"Pytorch, TensorFlow, NLP",4,M.Tech,Google ML,AI Researcher,Hire,63556,10,100.0,Male,West,2024-03-20,100,Hire,3,0.18181818181818182
+694,Lorraine Jordan,"Ethical Hacking, Linux, Networking, Cybersecurity",6,B.Sc,Google ML,Cybersecurity Analyst,Hire,59129,5,97.27,Male,North,2024-03-20,100,Hire,3,0.18181818181818182
+596,Julia Ferguson,"Pytorch, NLP, Python",10,M.Tech,Deep Learning Specialization,AI Researcher,Hire,106554,2,100.0,Male,East,2024-03-21,100,Hire,3,0.18181818181818182
+21,Nichole Welch,"SQL, Java, C++, React",5,B.Sc,,Software Engineer,Hire,57546,4,85.09,Female,East,2024-03-21,90,Hire,3,0.18181818181818182
+672,John Mooney,"Python, TensorFlow, NLP, Pytorch",5,M.Tech,,AI Researcher,Hire,74282,7,98.18,Male,South,2024-03-21,100,Hire,3,0.18181818181818182
+754,Kevin Carlson,"Machine Learning, Python, Deep Learning",0,B.Tech,Deep Learning Specialization,Data Scientist,Reject,91454,1,30.0,Male,North,2024-03-21,30,Reject,3,0.18181818181818182
+282,Gary Gonzalez,"Python, TensorFlow, Pytorch, NLP",9,MBA,Google ML,AI Researcher,Hire,99238,1,97.82,Female,West,2024-03-22,100,Hire,3,0.18181818181818182
+795,Jason Mayer,"TensorFlow, Python, NLP, Pytorch",10,B.Sc,Deep Learning Specialization,AI Researcher,Hire,82119,2,97.27,Male,North,2024-03-22,100,Hire,3,0.18181818181818182
+378,Jacob White,"Python, Machine Learning, Deep Learning",0,B.Sc,Deep Learning Specialization,Data Scientist,Reject,97987,10,72.27,Male,East,2024-03-22,75,Hire,3,0.18181818181818182
+254,Juan Velez,"SQL, Machine Learning",2,B.Tech,,Data Scientist,Reject,116999,2,38.18,Male,South,2024-03-22,40,Reject,3,0.18181818181818182
+327,Abigail Brock,"Machine Learning, Python, Deep Learning",9,B.Tech,,Data Scientist,Hire,93707,0,100.0,Male,North,2024-03-23,100,Hire,3,0.18181818181818182
+34,Maria Glover,"TensorFlow, Python, Pytorch",9,B.Sc,Deep Learning Specialization,AI Researcher,Hire,99521,4,95.09,Female,West,2024-03-23,100,Hire,3,0.18181818181818182
+784,Tabitha Mcgee,"Ethical Hacking, Cybersecurity",5,PhD,Google ML,Cybersecurity Analyst,Hire,92506,5,95.0,Male,North,2024-03-23,95,Hire,3,0.18181818181818182
+182,Stephen Nichols,"Machine Learning, Deep Learning, SQL, Python",1,PhD,,Data Scientist,Reject,60495,7,61.0,Female,South,2024-03-23,65,Hire,3,0.18181818181818182
+918,Michael Jimenez,"Deep Learning, Machine Learning, Python, SQL",5,B.Tech,,Data Scientist,Hire,92538,1,71.0,Female,South,2024-03-24,75,Hire,3,0.18181818181818182
+258,Jasmine Cole,"Cybersecurity, Linux",8,B.Sc,Google ML,Cybersecurity Analyst,Hire,90950,10,95.09,Female,North,2024-03-24,100,Hire,3,0.18181818181818182
+217,Tammy Phillips,"SQL, Deep Learning, Python, Machine Learning",7,B.Sc,,Data Scientist,Hire,82958,10,95.09,Female,North,2024-03-24,100,Hire,3,0.18181818181818182
+851,Hannah Smith,"Ethical Hacking, Linux, Networking",7,B.Sc,,Cybersecurity Analyst,Hire,63601,10,97.27,Male,North,2024-03-25,100,Hire,3,0.18181818181818182
+165,Rhonda Green,"Networking, Cybersecurity, Linux, Ethical Hacking",7,M.Tech,Google ML,Cybersecurity Analyst,Hire,117704,10,98.18,Male,South,2024-03-25,100,Hire,3,0.18181818181818182
+105,Miguel Dunn,"Java, SQL",5,B.Tech,Google ML,Software Engineer,Reject,81801,1,75.0,Male,East,2024-03-25,75,Hire,3,0.18181818181818182
+761,Reginald Hernandez,"Ethical Hacking, Linux, Cybersecurity, Networking",6,B.Sc,Deep Learning Specialization,Cybersecurity Analyst,Hire,85255,10,97.27,Male,East,2024-03-25,100,Hire,3,0.18181818181818182
+346,Isabel Williams,"Cybersecurity, Ethical Hacking, Networking, Linux",6,MBA,Google ML,Cybersecurity Analyst,Hire,89696,10,98.18,Male,South,2024-03-25,100,Hire,3,0.18181818181818182
+585,Andrew Santiago,"Ethical Hacking, Cybersecurity, Linux",6,MBA,Google ML,Cybersecurity Analyst,Hire,66802,1,87.82,Female,West,2024-03-26,90,Hire,3,0.18181818181818182
+541,Michael Santos,"SQL, Java, C++, React",5,M.Tech,Deep Learning Specialization,Software Engineer,Hire,111578,9,97.82,Female,East,2024-03-26,100,Hire,3,0.18181818181818182
+702,Stacey Bradford,"React, SQL",8,B.Sc,Deep Learning Specialization,Software Engineer,Hire,86416,8,93.27,Female,South,2024-03-27,100,Hire,3,0.18181818181818182
+383,David Wilkerson,"Pytorch, TensorFlow, NLP",8,B.Tech,AWS Certified,AI Researcher,Hire,80736,2,100.0,Male,East,2024-03-27,100,Hire,3,0.18181818181818182
+479,Johnny Arias,"Networking, Ethical Hacking, Linux, Cybersecurity",10,M.Tech,Google ML,Cybersecurity Analyst,Hire,56891,0,96.0,Female,South,2024-03-28,100,Hire,3,0.18181818181818182
+959,Jesus Johnson,"C++, SQL, Java",7,B.Sc,,Software Engineer,Hire,115535,5,95.09,Female,North,2024-03-29,100,Hire,3,0.18181818181818182
+98,Michelle Benton,"TensorFlow, Pytorch, NLP, Python",6,B.Tech,AWS Certified,AI Researcher,Hire,109750,9,100.0,Male,North,2024-03-29,100,Hire,3,0.18181818181818182
+714,Marie Stevens,"NLP, TensorFlow, Python, Pytorch",1,MBA,Google ML,AI Researcher,Reject,61309,2,46.0,Female,South,2024-03-30,50,Reject,3,0.18181818181818182
+880,Elizabeth Smith,"Cybersecurity, Ethical Hacking, Networking, Linux",6,PhD,Google ML,Cybersecurity Analyst,Hire,67810,1,95.0,Male,West,2024-03-30,95,Hire,3,0.18181818181818182
+831,Courtney Ware,"Pytorch, NLP, Python, TensorFlow",1,MBA,,AI Researcher,Hire,84774,9,73.18,Male,South,2024-03-30,75,Hire,3,0.18181818181818182
+145,Tabitha Clark,"TensorFlow, Pytorch, Python",5,B.Tech,Google ML,AI Researcher,Hire,79333,5,100.0,Male,North,2024-03-30,100,Hire,3,0.18181818181818182
+507,Danielle Rollins,"TensorFlow, Python, NLP",7,B.Sc,Deep Learning Specialization,AI Researcher,Hire,74451,9,97.27,Male,North,2024-03-30,100,Hire,3,0.18181818181818182
+445,Debbie Duffy,"Java, React, SQL",4,PhD,AWS Certified,Software Engineer,Reject,92781,0,65.0,Male,West,2024-03-31,65,Hire,3,0.18181818181818182
+659,Frank Hart,"NLP, TensorFlow, Python",3,B.Tech,AWS Certified,AI Researcher,Hire,62695,9,97.82,Female,East,2024-03-31,100,Hire,3,0.18181818181818182
+648,Brittany Lee,"Pytorch, Python, TensorFlow",0,PhD,Google ML,AI Researcher,Reject,110862,6,51.73,Female,East,2024-04-01,55,Reject,4,0.2727272727272727
+328,Maria Perez PhD,"Ethical Hacking, Linux, Cybersecurity",4,MBA,,Cybersecurity Analyst,Hire,52722,9,100.0,Male,North,2024-04-01,100,Hire,4,0.2727272727272727
+223,James Myers,"Python, TensorFlow, Pytorch, NLP",6,B.Sc,,AI Researcher,Hire,78872,4,89.91,Female,South,2024-04-01,100,Hire,4,0.2727272727272727
+194,Nicholas Welch,"Machine Learning, SQL, Python",10,PhD,,Data Scientist,Hire,95170,6,96.73,Female,West,2024-04-01,100,Hire,4,0.2727272727272727
+813,James Williams,"SQL, Python, Machine Learning, Deep Learning",6,M.Tech,Deep Learning Specialization,Data Scientist,Hire,112595,7,96.73,Female,East,2024-04-02,100,Hire,4,0.2727272727272727
+668,Breanna Archer,"Python, Pytorch",5,MBA,Deep Learning Specialization,AI Researcher,Hire,103073,10,96.73,Female,West,2024-04-02,100,Hire,4,0.2727272727272727
+610,Briana Burnett,"Linux, Ethical Hacking, Cybersecurity, Networking",8,M.Tech,,Cybersecurity Analyst,Hire,76830,2,100.0,Male,East,2024-04-03,100,Hire,4,0.2727272727272727
+710,Dawn Bush,"Networking, Cybersecurity",3,PhD,,Cybersecurity Analyst,Reject,93508,4,56.73,Female,West,2024-04-03,60,Reject,4,0.2727272727272727
+888,Debra Williams,"Ethical Hacking, Cybersecurity, Linux",1,B.Sc,Deep Learning Specialization,Cybersecurity Analyst,Reject,117772,2,38.18,Male,South,2024-04-03,45,Reject,4,0.2727272727272727
+879,Rachel Johnson,"Deep Learning, Machine Learning, SQL, Python",2,PhD,,Data Scientist,Reject,50002,1,41.73,Female,East,2024-04-04,45,Reject,4,0.2727272727272727
+766,Nicholas Stevens,"Python, TensorFlow, NLP",1,MBA,AWS Certified,AI Researcher,Reject,52956,8,72.27,Male,South,2024-04-04,75,Hire,4,0.2727272727272727
+154,Victoria Kennedy,"Python, Deep Learning, SQL, Machine Learning",7,B.Tech,Google ML,Data Scientist,Hire,65981,0,100.0,Male,West,2024-04-04,100,Hire,4,0.2727272727272727
+741,Jacob Chang,"Pytorch, Python, TensorFlow",5,MBA,AWS Certified,AI Researcher,Hire,77117,6,97.27,Male,South,2024-04-04,100,Hire,4,0.2727272727272727
+745,Nicole Austin,"Pytorch, NLP, TensorFlow",7,B.Sc,Deep Learning Specialization,AI Researcher,Hire,106421,2,92.64,Female,North,2024-04-04,100,Hire,4,0.2727272727272727
+110,Nicole Hunt,"Ethical Hacking, Linux, Networking, Cybersecurity",7,MBA,,Cybersecurity Analyst,Hire,107237,3,96.73,Female,North,2024-04-05,100,Hire,4,0.2727272727272727
+598,Jessica Stewart,"Machine Learning, Python, Deep Learning",3,M.Tech,,Data Scientist,Hire,81656,7,77.27,Male,South,2024-04-05,80,Hire,4,0.2727272727272727
+482,Douglas Sampson,"Linux, Cybersecurity, Ethical Hacking, Networking",2,B.Tech,AWS Certified,Cybersecurity Analyst,Hire,59397,10,100.0,Male,West,2024-04-05,100,Hire,4,0.2727272727272727
+750,Christopher Smith,"C++, React, Java, SQL",1,M.Tech,,Software Engineer,Reject,58823,3,45.0,Male,North,2024-04-05,45,Reject,4,0.2727272727272727
+498,Matthew Reynolds,"Java, SQL",8,M.Tech,Deep Learning Specialization,Software Engineer,Hire,115051,2,100.0,Male,West,2024-04-05,100,Hire,4,0.2727272727272727
+603,Clifford Andrews,"SQL, Java",5,B.Sc,AWS Certified,Software Engineer,Reject,54536,0,62.64,Female,North,2024-04-06,70,Hire,4,0.2727272727272727
+119,Sandra Freeman,"React, Java, SQL",4,MBA,Google ML,Software Engineer,Hire,99599,9,97.27,Male,South,2024-04-07,100,Hire,4,0.2727272727272727
+705,Sylvia Rogers,"Networking, Cybersecurity, Ethical Hacking, Linux",7,B.Tech,Deep Learning Specialization,Cybersecurity Analyst,Hire,100153,6,100.0,Male,West,2024-04-07,100,Hire,4,0.2727272727272727
+172,Lisa Lawson,"Deep Learning, SQL, Python",3,B.Sc,AWS Certified,Data Scientist,Hire,50781,6,77.64,Female,North,2024-04-07,85,Hire,4,0.2727272727272727
+102,Elaine Ryan,"Ethical Hacking, Cybersecurity",8,B.Tech,Deep Learning Specialization,Cybersecurity Analyst,Hire,58775,3,94.0,Female,South,2024-04-08,100,Hire,4,0.2727272727272727
+340,John Alvarez,"SQL, Machine Learning",0,B.Tech,AWS Certified,Data Scientist,Reject,90362,8,60.0,Male,East,2024-04-08,60,Reject,4,0.2727272727272727
+128,Gary Hanson,"Pytorch, Python",3,MBA,Deep Learning Specialization,AI Researcher,Reject,48726,0,50.0,Male,East,2024-04-08,50,Reject,4,0.2727272727272727
+758,Randy Williams,"Pytorch, Python, TensorFlow",0,B.Tech,,AI Researcher,Reject,88958,4,29.0,Female,South,2024-04-08,35,Reject,4,0.2727272727272727
+183,Caleb Tucker,"Pytorch, NLP",0,B.Sc,,AI Researcher,Reject,42924,7,40.91,Male,North,2024-04-08,45,Reject,4,0.2727272727272727
+242,Mario Savage,"Deep Learning, Machine Learning, Python, SQL",5,B.Tech,AWS Certified,Data Scientist,Hire,78601,7,96.73,Female,West,2024-04-09,100,Hire,4,0.2727272727272727
+923,Michael Padilla,"TensorFlow, Python",7,B.Sc,Deep Learning Specialization,AI Researcher,Hire,98529,1,87.64,Female,East,2024-04-09,95,Hire,4,0.2727272727272727
+381,James Allen,"Pytorch, NLP, Python, TensorFlow",10,M.Tech,AWS Certified,AI Researcher,Hire,77860,1,100.0,Male,North,2024-04-09,100,Hire,4,0.2727272727272727
+221,Keith Ward,"Cybersecurity, Linux",9,PhD,,Cybersecurity Analyst,Hire,77138,0,94.0,Female,South,2024-04-10,100,Hire,4,0.2727272727272727
+406,Jon Craig,"React, SQL, Java",1,B.Sc,Google ML,Software Engineer,Hire,105524,9,75.91,Male,West,2024-04-10,80,Hire,4,0.2727272727272727
+354,Anthony Wheeler,"Python, Machine Learning, Deep Learning",0,B.Tech,Google ML,Data Scientist,Reject,116661,3,37.27,Male,South,2024-04-10,40,Reject,4,0.2727272727272727
+134,Brad Stephens,"C++, Java, React, SQL",1,PhD,,Software Engineer,Reject,116556,0,24.0,Female,South,2024-04-10,30,Reject,4,0.2727272727272727
+773,Trevor Sampson,"SQL, Machine Learning",1,PhD,Deep Learning Specialization,Data Scientist,Reject,95743,4,50.0,Male,North,2024-04-10,50,Reject,4,0.2727272727272727
+655,Steven Haney,"Ethical Hacking, Networking",9,B.Sc,Google ML,Cybersecurity Analyst,Hire,56987,1,95.91,Male,East,2024-04-10,100,Hire,4,0.2727272727272727
+919,Shannon Frazier,"Deep Learning, Python",5,MBA,AWS Certified,Data Scientist,Hire,100800,3,79.0,Female,South,2024-04-11,85,Hire,4,0.2727272727272727
+972,Jennifer Morris,"C++, SQL",8,B.Sc,Google ML,Software Engineer,Hire,112514,8,95.91,Male,North,2024-04-11,100,Hire,4,0.2727272727272727
+259,Bryan Wright,"SQL, Machine Learning, Deep Learning",0,B.Tech,Deep Learning Specialization,Data Scientist,Reject,113435,2,32.27,Male,South,2024-04-12,35,Reject,4,0.2727272727272727
+636,Mr. Jacob Simmons,"React, SQL, Java",0,B.Tech,AWS Certified,Software Engineer,Reject,49006,3,36.73,Female,North,2024-04-12,40,Reject,4,0.2727272727272727
+911,Erin Hull,"Machine Learning, Deep Learning",6,PhD,AWS Certified,Data Scientist,Reject,117600,0,76.73,Female,West,2024-04-12,80,Hire,4,0.2727272727272727
+493,Brian Dodson,"Deep Learning, Machine Learning, SQL",2,PhD,Deep Learning Specialization,Data Scientist,Hire,106032,10,95.0,Male,East,2024-04-13,95,Hire,4,0.2727272727272727
+575,Michelle King,"Ethical Hacking, Networking",6,M.Tech,,Cybersecurity Analyst,Hire,94810,7,100.0,Male,North,2024-04-14,100,Hire,4,0.2727272727272727
+957,Sarah Wood MD,"Ethical Hacking, Linux, Networking, Cybersecurity",6,MBA,,Cybersecurity Analyst,Hire,90173,4,96.73,Female,East,2024-04-14,100,Hire,4,0.2727272727272727
+685,Nicole Mercado,"React, Java",5,MBA,,Software Engineer,Hire,75717,7,95.0,Male,West,2024-04-15,95,Hire,4,0.2727272727272727
+20,Jennifer Collins,"Machine Learning, SQL, Python",10,B.Tech,Deep Learning Specialization,Data Scientist,Hire,53167,9,96.73,Female,West,2024-04-16,100,Hire,4,0.2727272727272727
+185,Justin Myers Jr.,"React, Java, C++, SQL",7,M.Tech,Deep Learning Specialization,Software Engineer,Hire,89830,3,100.0,Male,North,2024-04-16,100,Hire,4,0.2727272727272727
+212,Denise Davenport,"Networking, Linux, Ethical Hacking",7,B.Tech,Google ML,Cybersecurity Analyst,Hire,96689,3,97.27,Male,South,2024-04-16,100,Hire,4,0.2727272727272727
+547,Christy Ramirez,"Pytorch, NLP",1,MBA,,AI Researcher,Reject,105641,2,30.0,Male,West,2024-04-17,30,Reject,4,0.2727272727272727
+982,Dakota Clark,"NLP, Python",10,PhD,Google ML,AI Researcher,Hire,100218,10,100.0,Male,North,2024-04-17,100,Hire,4,0.2727272727272727
+181,Jared Gonzalez,"Java, React",6,PhD,Deep Learning Specialization,Software Engineer,Hire,54170,7,100.0,Male,West,2024-04-17,100,Hire,4,0.2727272727272727
+619,Larry Williams,"TensorFlow, NLP, Python, Pytorch",6,M.Tech,Deep Learning Specialization,AI Researcher,Hire,115539,9,100.0,Male,East,2024-04-17,100,Hire,4,0.2727272727272727
+551,Rebecca Kirby,"Python, Deep Learning, Machine Learning, SQL",9,B.Tech,Google ML,Data Scientist,Hire,64063,9,100.0,Male,North,2024-04-19,100,Hire,4,0.2727272727272727
+894,Nicole Cox,"SQL, Java, React, C++",0,MBA,,Software Engineer,Reject,70344,4,36.73,Female,East,2024-04-19,40,Reject,4,0.2727272727272727
+748,Ryan Arnold,"NLP, Pytorch, Python",2,B.Sc,AWS Certified,AI Researcher,Hire,45134,10,88.18,Male,South,2024-04-20,95,Hire,4,0.2727272727272727
+112,Richard Jones MD,"Machine Learning, SQL, Deep Learning",5,B.Tech,Deep Learning Specialization,Data Scientist,Hire,59033,4,92.27,Male,South,2024-04-20,95,Hire,4,0.2727272727272727
+5,Julie Hill,"SQL, React, Java",4,PhD,,Software Engineer,Hire,87441,9,100.0,Male,East,2024-04-20,100,Hire,4,0.2727272727272727
+50,Christopher Nicholson,"Pytorch, Python",5,B.Tech,Deep Learning Specialization,AI Researcher,Reject,89338,1,71.73,Female,North,2024-04-20,75,Hire,4,0.2727272727272727
+633,Thomas Hutchinson,"Ethical Hacking, Networking, Linux, Cybersecurity",1,B.Sc,Google ML,Cybersecurity Analyst,Hire,97517,9,80.91,Male,West,2024-04-21,85,Hire,4,0.2727272727272727
+372,Donald Lawson,"React, Java, SQL",3,B.Sc,,Software Engineer,Reject,118891,0,37.64,Female,North,2024-04-22,45,Reject,4,0.2727272727272727
+967,Courtney Black,"Ethical Hacking, Linux, Networking, Cybersecurity",6,MBA,,Cybersecurity Analyst,Hire,56426,1,85.0,Male,North,2024-04-22,85,Hire,4,0.2727272727272727
+916,Marcus Edwards,"SQL, Python",7,PhD,,Data Scientist,Hire,72691,1,81.73,Female,East,2024-04-23,85,Hire,4,0.2727272727272727
+904,James Grimes,"Pytorch, Python",9,PhD,Deep Learning Specialization,AI Researcher,Hire,97435,7,96.73,Female,East,2024-04-23,100,Hire,4,0.2727272727272727
+397,Leah Cain,"Machine Learning, Deep Learning, SQL, Python",3,M.Tech,AWS Certified,Data Scientist,Reject,93900,0,56.73,Female,West,2024-04-23,60,Reject,4,0.2727272727272727
+915,John Holland,"Linux, Networking, Cybersecurity, Ethical Hacking",3,MBA,AWS Certified,Cybersecurity Analyst,Hire,114989,9,96.73,Female,West,2024-04-24,100,Hire,4,0.2727272727272727
+692,Chelsea Harris,"NLP, Python, TensorFlow",7,MBA,AWS Certified,AI Researcher,Hire,49447,10,100.0,Male,North,2024-04-24,100,Hire,4,0.2727272727272727
+593,Kathryn Santos,"Deep Learning, SQL, Machine Learning, Python",3,PhD,Google ML,Data Scientist,Reject,75861,1,61.73,Female,West,2024-04-25,65,Hire,4,0.2727272727272727
+214,Peter Patterson,"SQL, Java",1,B.Tech,Google ML,Software Engineer,Hire,45989,7,59.0,Female,South,2024-04-25,65,Hire,4,0.2727272727272727
+108,Michael Lewis,"Python, Deep Learning, Machine Learning",2,B.Tech,Deep Learning Specialization,Data Scientist,Reject,98024,2,55.0,Male,North,2024-04-25,55,Reject,4,0.2727272727272727
+361,James Cline,"Linux, Ethical Hacking",2,M.Tech,AWS Certified,Cybersecurity Analyst,Reject,76342,4,60.0,Male,West,2024-04-25,60,Reject,4,0.2727272727272727
+805,Dylan Bailey,"SQL, C++, Java, React",4,MBA,,Software Engineer,Hire,119370,3,71.73,Female,North,2024-04-26,75,Hire,4,0.2727272727272727
+35,Sandra Juarez,"Networking, Linux, Ethical Hacking",0,M.Tech,Deep Learning Specialization,Cybersecurity Analyst,Hire,47001,10,71.73,Female,North,2024-04-27,75,Hire,4,0.2727272727272727
+765,Carrie Vazquez,"SQL, Deep Learning, Python",0,B.Tech,Google ML,Data Scientist,Reject,93534,5,46.73,Female,East,2024-04-27,50,Reject,4,0.2727272727272727
+387,Xavier Wheeler,"NLP, Pytorch, TensorFlow",1,B.Tech,AWS Certified,AI Researcher,Reject,60718,1,40.0,Male,West,2024-04-27,40,Reject,4,0.2727272727272727
+646,Susan Cobb,"NLP, TensorFlow, Pytorch",3,M.Tech,,AI Researcher,Hire,115568,10,91.73,Female,North,2024-04-27,95,Hire,4,0.2727272727272727
+71,Taylor Wright,"Pytorch, TensorFlow, NLP",8,PhD,Deep Learning Specialization,AI Researcher,Hire,50670,0,100.0,Male,East,2024-04-27,100,Hire,4,0.2727272727272727
+373,Crystal Parker,"NLP, Pytorch, Python",4,PhD,Google ML,AI Researcher,Hire,45733,9,96.73,Female,West,2024-04-27,100,Hire,4,0.2727272727272727
+856,Felicia Gonzalez,"Machine Learning, Python, SQL, Deep Learning",6,M.Tech,AWS Certified,Data Scientist,Hire,116163,2,100.0,Male,West,2024-04-28,100,Hire,4,0.2727272727272727
+701,Sarah Robinson,"Networking, Cybersecurity, Ethical Hacking, Linux",4,B.Tech,,Cybersecurity Analyst,Reject,113477,2,66.73,Female,North,2024-04-28,70,Hire,4,0.2727272727272727
+857,Karen Castillo,"SQL, Deep Learning, Python",5,MBA,Deep Learning Specialization,Data Scientist,Hire,46669,5,100.0,Male,North,2024-04-29,100,Hire,4,0.2727272727272727
+271,Amy Poole,"Machine Learning, SQL, Python",0,PhD,Google ML,Data Scientist,Reject,43642,7,57.27,Male,South,2024-04-29,60,Reject,4,0.2727272727272727
+875,Wayne Hudson,"C++, React, SQL, Java",5,B.Sc,AWS Certified,Software Engineer,Hire,84438,10,95.91,Male,West,2024-04-29,100,Hire,4,0.2727272727272727
+935,Maria Green,"Python, SQL, Machine Learning",3,PhD,Google ML,Data Scientist,Reject,55365,1,56.73,Female,East,2024-04-29,60,Reject,4,0.2727272727272727
+717,Marissa Cook,"C++, SQL, React, Java",8,PhD,Deep Learning Specialization,Software Engineer,Hire,100202,5,96.73,Female,North,2024-04-29,100,Hire,4,0.2727272727272727
+95,Madison Dunn,"Java, SQL, C++",9,B.Tech,Google ML,Software Engineer,Hire,113365,8,100.0,Male,North,2024-04-29,100,Hire,4,0.2727272727272727
+951,Rita Russell,"Deep Learning, Machine Learning",7,M.Tech,AWS Certified,Data Scientist,Hire,87562,9,97.27,Male,South,2024-04-30,100,Hire,4,0.2727272727272727
+371,Timothy Johnson,"Java, C++, React",7,PhD,,Software Engineer,Hire,100195,6,100.0,Male,North,2024-04-30,100,Hire,4,0.2727272727272727
+728,Jennifer Morgan MD,"SQL, Machine Learning, Deep Learning",3,PhD,,Data Scientist,Reject,91090,2,55.0,Male,East,2024-04-30,55,Reject,4,0.2727272727272727
+376,Jennifer Love,"Ethical Hacking, Networking, Linux",1,M.Tech,Google ML,Cybersecurity Analyst,Reject,57375,2,41.73,Female,North,2024-04-30,45,Reject,4,0.2727272727272727
+94,Juan Jimenez,"NLP, Pytorch",0,B.Sc,Deep Learning Specialization,AI Researcher,Reject,87556,10,64.55,Male,North,2024-05-01,70,Hire,5,0.36363636363636365
+296,Jacqueline Frederick,"Deep Learning, Python, Machine Learning, SQL",2,B.Sc,,Data Scientist,Reject,84282,6,64.55,Male,North,2024-05-01,70,Hire,5,0.36363636363636365
+249,Caitlin Shaw,"SQL, Java, React, C++",4,MBA,Deep Learning Specialization,Software Engineer,Hire,101488,5,87.0,Female,South,2024-05-01,95,Hire,5,0.36363636363636365
+626,Erin Davis,"Python, Deep Learning, SQL",4,MBA,AWS Certified,Data Scientist,Hire,95919,6,91.36,Male,South,2024-05-01,95,Hire,5,0.36363636363636365
+157,Paul Wallace,"Linux, Ethical Hacking, Networking, Cybersecurity",6,B.Sc,AWS Certified,Cybersecurity Analyst,Hire,59082,5,94.55,Male,West,2024-05-01,100,Hire,5,0.36363636363636365
+515,John Braun,"Java, React, SQL, C++",1,B.Sc,,Software Engineer,Reject,107509,10,70.18,Female,East,2024-05-01,80,Hire,5,0.36363636363636365
+644,Shannon Nguyen,"Networking, Ethical Hacking",3,B.Sc,Google ML,Cybersecurity Analyst,Reject,45918,0,44.55,Male,North,2024-05-02,50,Reject,5,0.36363636363636365
+286,Joanna Little,"Ethical Hacking, Cybersecurity, Networking",2,PhD,Deep Learning Specialization,Cybersecurity Analyst,Reject,117219,5,65.64,Female,East,2024-05-03,70,Hire,5,0.36363636363636365
+709,Ryan Silva,"NLP, TensorFlow",2,B.Sc,AWS Certified,AI Researcher,Hire,52471,10,80.18,Female,North,2024-05-03,90,Hire,5,0.36363636363636365
+323,Malik Burns,"Python, Deep Learning",5,B.Tech,,Data Scientist,Hire,73559,10,95.64,Female,North,2024-05-04,100,Hire,5,0.36363636363636365
+418,James Bell,"Deep Learning, Machine Learning, Python, SQL",5,B.Tech,,Data Scientist,Reject,112155,0,66.36,Male,South,2024-05-04,70,Hire,5,0.36363636363636365
+742,Julie George,"TensorFlow, Pytorch, Python, NLP",7,B.Sc,AWS Certified,AI Researcher,Hire,55614,4,94.55,Male,West,2024-05-04,100,Hire,5,0.36363636363636365
+653,Mr. Kevin Guzman,"SQL, Java",1,M.Tech,,Software Engineer,Reject,82703,0,20.0,Male,North,2024-05-04,20,Reject,5,0.36363636363636365
+803,Maria Bell,"Deep Learning, Python, SQL, Machine Learning",8,MBA,,Data Scientist,Hire,115812,5,96.36,Male,South,2024-05-05,100,Hire,5,0.36363636363636365
+931,Mark Sanford,"Python, Machine Learning",2,B.Sc,Deep Learning Specialization,Data Scientist,Reject,71635,1,39.55,Male,North,2024-05-05,45,Reject,5,0.36363636363636365
+757,Michelle Nolan,"Python, Pytorch, TensorFlow, NLP",6,PhD,Deep Learning Specialization,AI Researcher,Hire,71832,4,95.64,Female,East,2024-05-05,100,Hire,5,0.36363636363636365
+634,Patrick Gonzalez,"TensorFlow, Pytorch, Python, NLP",10,B.Tech,AWS Certified,AI Researcher,Hire,94952,6,95.64,Female,North,2024-05-05,100,Hire,5,0.36363636363636365
+968,Adriana Johnson,"Deep Learning, Python, Machine Learning, SQL",6,B.Sc,AWS Certified,Data Scientist,Hire,50340,0,80.18,Female,North,2024-05-05,90,Hire,5,0.36363636363636365
+89,Jose Mclaughlin,"React, SQL, Java",5,PhD,Google ML,Software Engineer,Hire,102333,10,95.64,Female,West,2024-05-05,100,Hire,5,0.36363636363636365
+693,Jeanette Garcia MD,"Cybersecurity, Linux",7,B.Tech,Deep Learning Specialization,Cybersecurity Analyst,Hire,92129,3,100.0,Male,East,2024-05-06,100,Hire,5,0.36363636363636365
+882,Cindy Hamilton,"Java, C++",8,M.Tech,AWS Certified,Software Engineer,Hire,71678,0,95.64,Female,East,2024-05-06,100,Hire,5,0.36363636363636365
+402,Sarah Gomez,"Cybersecurity, Networking, Linux, Ethical Hacking",6,B.Sc,,Cybersecurity Analyst,Hire,102518,7,90.18,Female,North,2024-05-06,100,Hire,5,0.36363636363636365
+391,Jordan Matthews,"NLP, TensorFlow",8,MBA,,AI Researcher,Hire,64722,1,87.0,Female,South,2024-05-06,95,Hire,5,0.36363636363636365
+812,Brittany Knight,"Deep Learning, Python, SQL",2,B.Sc,Deep Learning Specialization,Data Scientist,Reject,99578,0,39.55,Male,East,2024-05-07,45,Reject,5,0.36363636363636365
+96,Stephen Watkins,"TensorFlow, Pytorch, Python, NLP",1,B.Sc,AWS Certified,AI Researcher,Reject,97235,4,50.18,Female,East,2024-05-07,60,Reject,5,0.36363636363636365
+506,Robert Aguilar,"Networking, Ethical Hacking",0,PhD,Deep Learning Specialization,Cybersecurity Analyst,Reject,63561,5,45.0,Male,West,2024-05-08,45,Reject,5,0.36363636363636365
+451,Thomas Hood,"Networking, Ethical Hacking, Cybersecurity",10,B.Sc,Google ML,Cybersecurity Analyst,Hire,92197,5,94.55,Male,East,2024-05-09,100,Hire,5,0.36363636363636365
+422,Stephen Mason,"Python, Deep Learning",2,B.Tech,AWS Certified,Data Scientist,Reject,83979,5,60.64,Female,East,2024-05-09,65,Hire,5,0.36363636363636365
+794,Jennifer Hess,"SQL, Deep Learning, Python, Machine Learning",7,M.Tech,,Data Scientist,Hire,71964,7,100.0,Male,North,2024-05-09,100,Hire,5,0.36363636363636365
+363,Stephanie Edwards,"SQL, Java",3,B.Sc,,Software Engineer,Reject,41272,6,60.18,Female,East,2024-05-10,70,Hire,5,0.36363636363636365
+407,Tiffany Rogers,"NLP, Pytorch, TensorFlow",8,MBA,Deep Learning Specialization,AI Researcher,Hire,102267,6,100.0,Male,North,2024-05-10,100,Hire,5,0.36363636363636365
+496,Regina English,"Machine Learning, Deep Learning, Python",3,B.Sc,AWS Certified,Data Scientist,Hire,79930,9,94.55,Male,West,2024-05-10,100,Hire,5,0.36363636363636365
+889,Hannah Rivera,"Cybersecurity, Ethical Hacking, Linux",7,MBA,AWS Certified,Cybersecurity Analyst,Hire,64888,5,95.64,Female,North,2024-05-10,100,Hire,5,0.36363636363636365
+928,Bianca Montoya,"C++, SQL, Java, React",7,B.Sc,,Software Engineer,Hire,117476,10,90.91,Male,South,2024-05-10,100,Hire,5,0.36363636363636365
+310,Megan Cox,"SQL, Java",3,B.Tech,,Software Engineer,Hire,63531,8,80.0,Male,North,2024-05-12,80,Hire,5,0.36363636363636365
+113,Sydney Nelson,"SQL, Python, Machine Learning, Deep Learning",3,MBA,Deep Learning Specialization,Data Scientist,Reject,102054,1,65.0,Male,West,2024-05-13,65,Hire,5,0.36363636363636365
+969,Ashley Rice,"Pytorch, TensorFlow",0,M.Tech,AWS Certified,AI Researcher,Reject,99429,9,61.36,Male,South,2024-05-13,65,Hire,5,0.36363636363636365
+845,Gregory Murray,"Deep Learning, Machine Learning, SQL",10,B.Tech,,Data Scientist,Hire,70494,7,100.0,Male,East,2024-05-13,100,Hire,5,0.36363636363636365
+749,Jessica Porter,"NLP, Pytorch, TensorFlow",2,PhD,Deep Learning Specialization,AI Researcher,Reject,47573,3,52.0,Female,South,2024-05-14,60,Reject,5,0.36363636363636365
+200,Ann Silva,"Python, TensorFlow",1,B.Sc,Deep Learning Specialization,AI Researcher,Reject,89941,4,40.18,Female,East,2024-05-14,50,Reject,5,0.36363636363636365
+75,Michael Chapman,"TensorFlow, NLP",9,B.Sc,Deep Learning Specialization,AI Researcher,Hire,111697,4,94.55,Male,West,2024-05-14,100,Hire,5,0.36363636363636365
+529,Kyle Johnson,"SQL, Machine Learning, Deep Learning, Python",6,M.Tech,Deep Learning Specialization,Data Scientist,Hire,117621,5,95.64,Female,North,2024-05-15,100,Hire,5,0.36363636363636365
+616,Steven Crawford,"Networking, Ethical Hacking, Linux",3,M.Tech,,Cybersecurity Analyst,Hire,101694,8,85.0,Male,East,2024-05-16,85,Hire,5,0.36363636363636365
+174,Phillip Shaw,"SQL, Python",9,PhD,Deep Learning Specialization,Data Scientist,Hire,69101,8,96.36,Male,South,2024-05-16,100,Hire,5,0.36363636363636365
+166,Christopher Fletcher,"Deep Learning, SQL",2,PhD,,Data Scientist,Reject,89120,3,45.0,Male,North,2024-05-16,45,Reject,5,0.36363636363636365
+657,Craig Howard,"Deep Learning, Machine Learning, Python, SQL",10,PhD,,Data Scientist,Hire,116205,7,95.64,Female,North,2024-05-16,100,Hire,5,0.36363636363636365
+336,Sergio Scott,"Java, SQL, React, C++",10,B.Sc,Deep Learning Specialization,Software Engineer,Hire,69145,4,86.55,Female,South,2024-05-16,100,Hire,5,0.36363636363636365
+274,Ricky Morris,"NLP, Pytorch, Python",8,MBA,,AI Researcher,Hire,75898,3,100.0,Male,East,2024-05-16,100,Hire,5,0.36363636363636365
+33,Elizabeth Serrano,"Deep Learning, Machine Learning, SQL, Python",8,M.Tech,AWS Certified,Data Scientist,Hire,51283,4,95.64,Female,North,2024-05-17,100,Hire,5,0.36363636363636365
+423,Zachary Cohen,"NLP, TensorFlow, Pytorch, Python",8,B.Sc,Deep Learning Specialization,AI Researcher,Hire,108667,0,90.18,Female,West,2024-05-18,100,Hire,5,0.36363636363636365
+722,Albert Rivera,"Cybersecurity, Networking",3,PhD,,Cybersecurity Analyst,Hire,42368,9,81.36,Male,South,2024-05-18,85,Hire,5,0.36363636363636365
+192,Lori Porter,"Linux, Ethical Hacking",1,PhD,AWS Certified,Cybersecurity Analyst,Reject,60465,3,40.64,Female,East,2024-05-19,45,Reject,5,0.36363636363636365
+81,Jamie Rose,"NLP, TensorFlow, Pytorch",7,MBA,,AI Researcher,Hire,88358,4,96.36,Male,South,2024-05-19,100,Hire,5,0.36363636363636365
+901,Benjamin Gray,"Networking, Ethical Hacking, Cybersecurity, Linux",2,MBA,,Cybersecurity Analyst,Reject,60745,0,35.64,Female,North,2024-05-19,40,Reject,5,0.36363636363636365
+429,Anna Morrison,"Networking, Linux",5,M.Tech,Google ML,Cybersecurity Analyst,Hire,61038,9,95.64,Female,East,2024-05-19,100,Hire,5,0.36363636363636365
+572,Steven Wagner,"Machine Learning, Python, Deep Learning",7,B.Tech,,Data Scientist,Hire,47698,8,92.0,Female,South,2024-05-20,100,Hire,5,0.36363636363636365
+520,Elizabeth Mcmillan,"C++, React, SQL",9,PhD,Google ML,Software Engineer,Hire,113497,5,92.0,Female,South,2024-05-20,100,Hire,5,0.36363636363636365
+170,Ruth Prince,"Python, Machine Learning",7,M.Tech,,Data Scientist,Hire,98540,0,80.0,Male,North,2024-05-21,80,Hire,5,0.36363636363636365
+664,Edward Williams,"Cybersecurity, Ethical Hacking, Networking",6,M.Tech,Google ML,Cybersecurity Analyst,Hire,108922,10,95.64,Female,West,2024-05-21,100,Hire,5,0.36363636363636365
+353,Morgan Mueller,"Python, Deep Learning, SQL, Machine Learning",9,PhD,,Data Scientist,Hire,45043,5,100.0,Male,East,2024-05-22,100,Hire,5,0.36363636363636365
+577,Clarence Hernandez,"React, Java, SQL, C++",8,B.Sc,AWS Certified,Software Engineer,Hire,73325,2,90.18,Female,West,2024-05-22,100,Hire,5,0.36363636363636365
+513,Monica Allison,"Cybersecurity, Linux, Ethical Hacking",1,B.Tech,AWS Certified,Cybersecurity Analyst,Reject,74376,9,75.64,Female,North,2024-05-23,80,Hire,5,0.36363636363636365
+199,Zachary Harris,"Ethical Hacking, Cybersecurity, Linux",3,M.Tech,Deep Learning Specialization,Cybersecurity Analyst,Reject,113725,0,50.64,Female,North,2024-05-23,55,Reject,5,0.36363636363636365
+190,Scott Salinas,"React, SQL, Java, C++",1,PhD,AWS Certified,Software Engineer,Reject,58162,5,65.0,Male,West,2024-05-23,65,Hire,5,0.36363636363636365
+293,Katelyn Hopkins,"Machine Learning, Python, SQL",6,B.Tech,,Data Scientist,Hire,50393,5,95.64,Female,East,2024-05-23,100,Hire,5,0.36363636363636365
+144,David Krause,"Networking, Linux, Cybersecurity, Ethical Hacking",10,MBA,Deep Learning Specialization,Cybersecurity Analyst,Hire,83474,0,92.0,Female,South,2024-05-23,100,Hire,5,0.36363636363636365
+687,Sarah Adams,"SQL, Java, C++, React",6,B.Sc,Deep Learning Specialization,Software Engineer,Hire,73268,8,86.55,Female,South,2024-05-24,100,Hire,5,0.36363636363636365
+925,Amy Reynolds,"Cybersecurity, Networking, Ethical Hacking",8,PhD,Deep Learning Specialization,Cybersecurity Analyst,Hire,54594,2,96.36,Male,South,2024-05-24,100,Hire,5,0.36363636363636365
+905,Stacy Flores,"Deep Learning, Machine Learning",4,PhD,AWS Certified,Data Scientist,Reject,103828,0,56.36,Male,South,2024-05-24,60,Reject,5,0.36363636363636365
+229,Scott Young,"Python, Pytorch",3,PhD,Deep Learning Specialization,AI Researcher,Hire,43097,8,85.64,Female,East,2024-05-25,90,Hire,5,0.36363636363636365
+713,Jeffrey Olson,"Python, TensorFlow",0,MBA,Google ML,AI Researcher,Reject,61991,1,20.64,Female,East,2024-05-25,25,Reject,5,0.36363636363636365
+785,Sharon Murray,"Linux, Ethical Hacking",5,B.Tech,AWS Certified,Cybersecurity Analyst,Hire,111508,7,92.0,Female,South,2024-05-25,100,Hire,5,0.36363636363636365
+18,Frances Davis MD,"Linux, Networking, Cybersecurity, Ethical Hacking",3,B.Tech,,Cybersecurity Analyst,Hire,66379,6,75.64,Female,East,2024-05-25,80,Hire,5,0.36363636363636365
+58,April Flores,"Networking, Cybersecurity, Ethical Hacking, Linux",1,B.Sc,AWS Certified,Cybersecurity Analyst,Reject,86274,3,49.55,Male,West,2024-05-26,55,Reject,5,0.36363636363636365
+106,Natasha Orr,"Deep Learning, Machine Learning, SQL",7,B.Tech,AWS Certified,Data Scientist,Hire,118152,6,96.36,Male,South,2024-05-27,100,Hire,5,0.36363636363636365
+832,Christina Sosa,"React, C++, Java, SQL",6,B.Tech,Google ML,Software Engineer,Hire,74854,6,95.64,Female,East,2024-05-27,100,Hire,5,0.36363636363636365
+438,George Clark,"Python, Deep Learning, Machine Learning, SQL",3,PhD,Google ML,Data Scientist,Hire,77893,10,95.64,Female,West,2024-05-27,100,Hire,5,0.36363636363636365
+370,Jose Young,"Linux, Networking, Ethical Hacking",10,B.Tech,,Cybersecurity Analyst,Hire,91447,5,95.64,Female,East,2024-05-28,100,Hire,5,0.36363636363636365
+544,Sarah Jones,"Ethical Hacking, Networking",6,B.Sc,AWS Certified,Cybersecurity Analyst,Hire,119478,2,84.55,Male,North,2024-05-29,90,Hire,5,0.36363636363636365
+526,Jenna Burnett,"Networking, Cybersecurity",7,PhD,,Cybersecurity Analyst,Hire,50704,0,75.64,Female,East,2024-05-29,80,Hire,5,0.36363636363636365
+337,Carlos Park,"Pytorch, TensorFlow",2,MBA,AWS Certified,AI Researcher,Reject,65012,6,66.36,Male,South,2024-05-29,70,Hire,5,0.36363636363636365
+661,Brenda Hall,"Java, SQL",8,M.Tech,Google ML,Software Engineer,Hire,50950,8,96.36,Male,South,2024-05-29,100,Hire,5,0.36363636363636365
+462,Daniel Ruiz,"Ethical Hacking, Networking, Linux",1,M.Tech,Google ML,Cybersecurity Analyst,Reject,102085,6,60.64,Female,North,2024-05-29,65,Hire,5,0.36363636363636365
+854,Christian Elliott,"Python, Pytorch, TensorFlow, NLP",9,M.Tech,,AI Researcher,Hire,91064,5,95.64,Female,East,2024-05-30,100,Hire,5,0.36363636363636365
+769,Robin Bradford,"Python, Deep Learning, SQL, Machine Learning",9,MBA,,Data Scientist,Hire,93197,0,95.64,Female,North,2024-05-30,100,Hire,5,0.36363636363636365
+853,Timothy Smith,"Cybersecurity, Ethical Hacking, Networking, Linux",3,MBA,AWS Certified,Cybersecurity Analyst,Hire,97789,5,81.36,Male,South,2024-05-30,85,Hire,5,0.36363636363636365
+797,Deborah Lynch,"Networking, Cybersecurity, Ethical Hacking",7,PhD,,Cybersecurity Analyst,Hire,54150,0,80.64,Female,West,2024-05-31,85,Hire,5,0.36363636363636365
+72,Curtis Townsend,"Ethical Hacking, Networking, Linux",0,MBA,Google ML,Cybersecurity Analyst,Reject,60440,7,55.64,Female,West,2024-05-31,60,Reject,5,0.36363636363636365
+994,Tina Booth,"Cybersecurity, Ethical Hacking, Linux, Networking",1,MBA,Deep Learning Specialization,Cybersecurity Analyst,Reject,60494,0,35.64,Female,North,2024-05-31,40,Reject,5,0.36363636363636365
+411,Jeffrey Cannon,"Deep Learning, SQL",5,MBA,Google ML,Data Scientist,Reject,101471,0,65.64,Female,North,2024-05-31,70,Hire,5,0.36363636363636365
+671,Tammy Chen,"Python, NLP, Pytorch, TensorFlow",0,B.Sc,Google ML,AI Researcher,Reject,106452,3,32.73,Female,North,2024-06-01,45,Reject,6,0.45454545454545453
+922,Gary Fisher,"Ethical Hacking, Networking",6,PhD,AWS Certified,Cybersecurity Analyst,Hire,66054,2,84.55,Female,East,2024-06-02,90,Hire,6,0.45454545454545453
+834,Omar Hill,"Python, SQL, Machine Learning",3,MBA,Deep Learning Specialization,Data Scientist,Reject,59564,2,65.0,Male,North,2024-06-02,65,Hire,6,0.45454545454545453
+362,April West,"Networking, Linux, Cybersecurity, Ethical Hacking",7,B.Tech,AWS Certified,Cybersecurity Analyst,Hire,103102,2,100.0,Male,North,2024-06-02,100,Hire,6,0.45454545454545453
+448,Amber Parker,"Machine Learning, Python",8,B.Sc,,Data Scientist,Hire,40162,7,93.18,Male,North,2024-06-04,100,Hire,6,0.45454545454545453
+557,Jennifer Smith,"Ethical Hacking, Networking, Cybersecurity",10,MBA,Deep Learning Specialization,Cybersecurity Analyst,Hire,51159,8,95.45,Male,South,2024-06-04,100,Hire,6,0.45454545454545453
+592,Peter Thomas,"Machine Learning, Python, SQL, Deep Learning",9,M.Tech,,Data Scientist,Hire,74018,10,100.0,Male,North,2024-06-04,100,Hire,6,0.45454545454545453
+314,Ronald Luna,"C++, SQL",5,M.Tech,Google ML,Software Engineer,Hire,106464,5,89.55,Female,North,2024-06-04,95,Hire,6,0.45454545454545453
+116,Tina Smith,"NLP, TensorFlow, Pytorch",9,PhD,,AI Researcher,Hire,88498,9,94.55,Female,East,2024-06-05,100,Hire,6,0.45454545454545453
+319,Elizabeth Chavez,"TensorFlow, Python, NLP",9,M.Tech,AWS Certified,AI Researcher,Hire,101293,0,94.55,Female,North,2024-06-05,100,Hire,6,0.45454545454545453
+974,Christopher Fernandez,"C++, Java, SQL",6,MBA,AWS Certified,Software Engineer,Hire,40595,1,84.55,Female,West,2024-06-05,90,Hire,6,0.45454545454545453
+366,Tristan Burgess PhD,"TensorFlow, Pytorch",5,M.Tech,Deep Learning Specialization,AI Researcher,Hire,82093,9,100.0,Male,East,2024-06-05,100,Hire,6,0.45454545454545453
+926,Colleen Conner,"C++, React, SQL, Java",5,PhD,Deep Learning Specialization,Software Engineer,Hire,101120,5,100.0,Male,North,2024-06-05,100,Hire,6,0.45454545454545453
+802,James Baker,"Networking, Ethical Hacking",6,B.Sc,Deep Learning Specialization,Cybersecurity Analyst,Hire,107340,7,93.18,Male,North,2024-06-06,100,Hire,6,0.45454545454545453
+315,Robert Thompson,"Networking, Ethical Hacking, Linux, Cybersecurity",10,M.Tech,Google ML,Cybersecurity Analyst,Hire,97006,5,94.55,Female,North,2024-06-06,100,Hire,6,0.45454545454545453
+417,Amanda Burke,"Deep Learning, SQL, Machine Learning, Python",1,MBA,AWS Certified,Data Scientist,Reject,86355,4,54.55,Female,East,2024-06-06,60,Reject,6,0.45454545454545453
+133,Eric Gregory,"Ethical Hacking, Networking, Linux, Cybersecurity",8,B.Sc,Deep Learning Specialization,Cybersecurity Analyst,Hire,114147,4,88.64,Male,South,2024-06-07,100,Hire,6,0.45454545454545453
+617,Brett Bird,"TensorFlow, Python, Pytorch, NLP",2,B.Sc,Deep Learning Specialization,AI Researcher,Reject,97529,4,57.73,Female,East,2024-06-08,70,Hire,6,0.45454545454545453
+262,Eduardo Wilson,"Ethical Hacking, Linux, Networking",1,PhD,AWS Certified,Cybersecurity Analyst,Hire,59652,10,85.0,Male,East,2024-06-08,85,Hire,6,0.45454545454545453
+815,Jose Kane,"Ethical Hacking, Networking",5,M.Tech,Deep Learning Specialization,Cybersecurity Analyst,Hire,75413,4,85.45,Male,South,2024-06-08,90,Hire,6,0.45454545454545453
+348,Jamie Arnold,"SQL, Java, React",3,B.Sc,,Software Engineer,Hire,96280,9,83.18,Male,West,2024-06-09,90,Hire,6,0.45454545454545453
+325,Heather Mcdonald,"C++, Java, SQL",3,PhD,Deep Learning Specialization,Software Engineer,Hire,98746,4,70.45,Male,South,2024-06-09,75,Hire,6,0.45454545454545453
+966,Elizabeth Stevenson,"SQL, Machine Learning, Deep Learning",8,M.Tech,,Data Scientist,Hire,61880,8,94.55,Female,North,2024-06-09,100,Hire,6,0.45454545454545453
+979,Hunter Higgins,"SQL, Deep Learning, Machine Learning",9,B.Sc,Google ML,Data Scientist,Hire,89128,0,87.73,Female,East,2024-06-09,100,Hire,6,0.45454545454545453
+776,Sara Ward,"TensorFlow, Python, Pytorch, NLP",2,PhD,Deep Learning Specialization,AI Researcher,Reject,116970,3,55.0,Female,South,2024-06-09,65,Hire,6,0.45454545454545453
+896,Erin Murphy,"NLP, TensorFlow, Python, Pytorch",6,MBA,AWS Certified,AI Researcher,Hire,102676,0,90.0,Male,North,2024-06-10,90,Hire,6,0.45454545454545453
+535,Alexandra Gilbert,"Networking, Linux",2,B.Sc,,Cybersecurity Analyst,Reject,64118,0,17.73,Female,East,2024-06-10,30,Reject,6,0.45454545454545453
+723,Jennifer Moran,"Python, Machine Learning",8,B.Tech,AWS Certified,Data Scientist,Hire,59833,2,90.0,Female,South,2024-06-10,100,Hire,6,0.45454545454545453
+197,John Mendoza,"Python, Deep Learning",8,PhD,,Data Scientist,Hire,69641,10,90.0,Female,South,2024-06-11,100,Hire,6,0.45454545454545453
+65,Steven Bell II,"Deep Learning, Python, Machine Learning, SQL",10,MBA,Deep Learning Specialization,Data Scientist,Hire,63516,2,94.55,Female,East,2024-06-11,100,Hire,6,0.45454545454545453
+707,Bobby Palmer,"Java, SQL, React",3,MBA,AWS Certified,Software Engineer,Hire,104253,8,89.55,Female,West,2024-06-12,95,Hire,6,0.45454545454545453
+756,Alyssa Rivera,"C++, Java",5,B.Tech,Deep Learning Specialization,Software Engineer,Reject,116922,0,60.0,Female,South,2024-06-12,70,Hire,6,0.45454545454545453
+697,Jessica Griffin,"Machine Learning, Python, Deep Learning",2,M.Tech,Google ML,Data Scientist,Reject,56433,2,49.55,Female,West,2024-06-13,55,Reject,6,0.45454545454545453
+55,James Jones,"Python, SQL, Machine Learning",0,B.Tech,AWS Certified,Data Scientist,Reject,112663,7,50.0,Female,South,2024-06-13,60,Reject,6,0.45454545454545453
+521,Kimberly Carpenter,"Python, NLP, Pytorch",2,PhD,AWS Certified,AI Researcher,Reject,80377,1,50.0,Male,East,2024-06-13,50,Reject,6,0.45454545454545453
+669,Sarah Jones,"Python, Pytorch, NLP, TensorFlow",3,PhD,Deep Learning Specialization,AI Researcher,Hire,82727,9,94.55,Female,North,2024-06-14,100,Hire,6,0.45454545454545453
+111,Austin Hunter,"Java, React",9,B.Tech,Google ML,Software Engineer,Hire,117897,0,95.45,Male,South,2024-06-14,100,Hire,6,0.45454545454545453
+581,Maria Torres,"Python, Machine Learning, SQL",0,B.Tech,AWS Certified,Data Scientist,Reject,71169,4,39.55,Female,West,2024-06-14,45,Reject,6,0.45454545454545453
+313,Laura Stewart,"Deep Learning, SQL, Python, Machine Learning",1,PhD,Deep Learning Specialization,Data Scientist,Reject,52288,1,39.55,Female,East,2024-06-15,45,Reject,6,0.45454545454545453
+232,Anita Vega,"React, C++, Java, SQL",0,M.Tech,AWS Certified,Software Engineer,Reject,80517,8,70.0,Male,West,2024-06-16,70,Hire,6,0.45454545454545453
+434,Kathryn Shea,"SQL, React, C++, Java",3,PhD,Deep Learning Specialization,Software Engineer,Hire,71138,8,94.55,Female,West,2024-06-16,100,Hire,6,0.45454545454545453
+944,Michael Wilson,"Java, React, SQL, C++",3,PhD,,Software Engineer,Reject,78794,4,60.0,Female,South,2024-06-16,70,Hire,6,0.45454545454545453
+426,Molly Brewer,"Python, NLP, Pytorch, TensorFlow",4,B.Sc,,AI Researcher,Hire,61931,8,87.73,Female,North,2024-06-16,100,Hire,6,0.45454545454545453
+736,Justin Clark,"React, Java, C++",5,B.Tech,Google ML,Software Engineer,Hire,115813,0,75.0,Male,West,2024-06-17,75,Hire,6,0.45454545454545453
+230,Christopher Dominguez,"Cybersecurity, Networking, Ethical Hacking",2,M.Tech,AWS Certified,Cybersecurity Analyst,Hire,102929,10,89.55,Female,West,2024-06-18,95,Hire,6,0.45454545454545453
+404,Gregg Barber,"Python, Machine Learning, Deep Learning",0,M.Tech,Deep Learning Specialization,Data Scientist,Reject,114745,6,49.55,Female,East,2024-06-18,55,Reject,6,0.45454545454545453
+211,Cindy Crosby,"Machine Learning, Python, Deep Learning",3,B.Tech,AWS Certified,Data Scientist,Reject,99842,4,65.0,Female,South,2024-06-18,75,Hire,6,0.45454545454545453
+469,Renee West,"C++, Java, SQL",2,MBA,Google ML,Software Engineer,Hire,62255,7,74.55,Female,North,2024-06-18,80,Hire,6,0.45454545454545453
+36,Bradley Cruz,"NLP, Pytorch",7,PhD,AWS Certified,AI Researcher,Hire,92104,6,100.0,Male,West,2024-06-19,100,Hire,6,0.45454545454545453
+531,Crystal Parker,"Deep Learning, Machine Learning, SQL",5,M.Tech,,Data Scientist,Hire,79635,9,95.45,Male,South,2024-06-19,100,Hire,6,0.45454545454545453
+542,Angie Roberts,"Deep Learning, Python, Machine Learning",6,B.Tech,Google ML,Data Scientist,Hire,89840,2,90.45,Male,South,2024-06-20,95,Hire,6,0.45454545454545453
+494,Paula Fletcher,"Machine Learning, Python, SQL",6,B.Tech,Deep Learning Specialization,Data Scientist,Hire,116481,8,94.55,Female,North,2024-06-21,100,Hire,6,0.45454545454545453
+940,Amy Lawson,"Networking, Linux, Cybersecurity",1,PhD,Google ML,Cybersecurity Analyst,Hire,48456,8,70.45,Male,South,2024-06-22,75,Hire,6,0.45454545454545453
+893,Brian Sullivan,"Ethical Hacking, Networking",6,PhD,Google ML,Cybersecurity Analyst,Hire,45959,5,95.45,Male,South,2024-06-23,100,Hire,6,0.45454545454545453
+676,Danielle Lewis,"Ethical Hacking, Networking, Linux, Cybersecurity",0,B.Tech,Google ML,Cybersecurity Analyst,Reject,70943,8,60.0,Female,South,2024-06-23,70,Hire,6,0.45454545454545453
+432,Kent Ward,"Cybersecurity, Ethical Hacking",2,B.Tech,Deep Learning Specialization,Cybersecurity Analyst,Hire,100524,5,65.0,Male,North,2024-06-23,65,Hire,6,0.45454545454545453
+321,Jerome Sampson,"Deep Learning, SQL",5,MBA,Google ML,Data Scientist,Hire,114879,8,94.55,Female,East,2024-06-23,100,Hire,6,0.45454545454545453
+708,Melissa Deleon,"Machine Learning, Python, SQL",2,PhD,AWS Certified,Data Scientist,Reject,43703,5,64.55,Female,West,2024-06-24,70,Hire,6,0.45454545454545453
+390,Miguel Robbins,"Deep Learning, Python, SQL, Machine Learning",1,PhD,AWS Certified,Data Scientist,Reject,84131,3,50.45,Male,South,2024-06-24,55,Reject,6,0.45454545454545453
+686,Nicholas White,"TensorFlow, NLP",2,MBA,,AI Researcher,Hire,99963,10,80.0,Male,West,2024-06-25,80,Hire,6,0.45454545454545453
+453,Michael Krueger,"Java, SQL, React",5,MBA,,Software Engineer,Hire,49176,8,100.0,Male,North,2024-06-25,100,Hire,6,0.45454545454545453
+667,William Gregory,"React, Java",3,B.Sc,,Software Engineer,Reject,44106,0,27.73,Female,North,2024-06-25,40,Reject,6,0.45454545454545453
+910,Colin Morris,"Networking, Linux, Ethical Hacking",3,MBA,AWS Certified,Cybersecurity Analyst,Hire,102914,6,79.55,Female,West,2024-06-25,85,Hire,6,0.45454545454545453
+392,Tyler Fischer,"NLP, Python",9,M.Tech,,AI Researcher,Hire,107875,5,90.0,Female,South,2024-06-25,100,Hire,6,0.45454545454545453
+54,William Hill,"Python, SQL, Machine Learning",9,B.Sc,Google ML,Data Scientist,Hire,82004,2,93.18,Male,West,2024-06-25,100,Hire,6,0.45454545454545453
+960,Evan Rodriguez,"Machine Learning, SQL, Python",3,M.Tech,Google ML,Data Scientist,Hire,119432,9,94.55,Female,North,2024-06-26,100,Hire,6,0.45454545454545453
+215,Nicholas Brown,"TensorFlow, Python, NLP",3,B.Tech,,AI Researcher,Reject,41769,3,54.55,Female,North,2024-06-26,60,Reject,6,0.45454545454545453
+456,Joshua Bennett,"NLP, TensorFlow, Python, Pytorch",0,M.Tech,Google ML,AI Researcher,Hire,119583,8,60.0,Female,South,2024-06-27,70,Hire,6,0.45454545454545453
+611,Kelly Scott,"Java, React, C++, SQL",5,MBA,Google ML,Software Engineer,Hire,87525,1,85.0,Male,West,2024-06-27,85,Hire,6,0.45454545454545453
+326,William Bryant,"Deep Learning, Python",3,MBA,AWS Certified,Data Scientist,Hire,44012,10,95.45,Male,South,2024-06-27,100,Hire,6,0.45454545454545453
+543,Harold Acevedo,"SQL, C++, React",3,B.Tech,,Software Engineer,Reject,112003,7,74.55,Female,East,2024-06-27,80,Hire,6,0.45454545454545453
+533,Sierra Edwards,"C++, SQL",5,M.Tech,Google ML,Software Engineer,Hire,41530,0,70.0,Male,North,2024-06-28,70,Hire,6,0.45454545454545453
+206,Timothy Caldwell,"NLP, Pytorch, Python, TensorFlow",10,B.Sc,,AI Researcher,Hire,43594,4,93.18,Male,North,2024-06-28,100,Hire,6,0.45454545454545453
+62,Laura Howell,"SQL, Deep Learning, Machine Learning, Python",8,B.Sc,,Data Scientist,Hire,72780,9,93.18,Male,North,2024-06-28,100,Hire,6,0.45454545454545453
+819,Misty Bailey,"SQL, Machine Learning, Python, Deep Learning",4,B.Sc,Deep Learning Specialization,Data Scientist,Hire,73783,3,78.18,Male,East,2024-06-28,85,Hire,6,0.45454545454545453
+867,Timothy Buckley,"Python, SQL, Machine Learning",10,MBA,Google ML,Data Scientist,Hire,114118,2,94.55,Female,North,2024-06-28,100,Hire,6,0.45454545454545453
+608,Raymond Roach,"C++, React, SQL, Java",5,M.Tech,,Software Engineer,Hire,48105,6,94.55,Female,East,2024-06-29,100,Hire,6,0.45454545454545453
+941,Donald Cantu,"Linux, Cybersecurity, Networking, Ethical Hacking",6,B.Tech,AWS Certified,Cybersecurity Analyst,Hire,109463,6,94.55,Female,East,2024-06-29,100,Hire,6,0.45454545454545453
+416,Kathryn Carter,"Java, React, C++, SQL",7,PhD,Deep Learning Specialization,Software Engineer,Hire,55916,6,90.0,Female,South,2024-06-30,100,Hire,6,0.45454545454545453
+791,Kimberly Clark,"Java, C++, SQL",10,MBA,,Software Engineer,Hire,53207,1,100.0,Male,East,2024-06-30,100,Hire,6,0.45454545454545453
+729,Nicholas Phillips,"Pytorch, Python, NLP",2,B.Tech,,AI Researcher,Reject,94786,4,48.45,Female,East,2024-07-01,55,Reject,7,0.5454545454545454
+842,Matthew Mckinney,"Python, Pytorch",5,MBA,AWS Certified,AI Researcher,Hire,101270,7,93.45,Female,East,2024-07-02,100,Hire,7,0.5454545454545454
+841,Gerald Greene,"Cybersecurity, Networking, Linux, Ethical Hacking",10,M.Tech,Deep Learning Specialization,Cybersecurity Analyst,Hire,114697,9,100.0,Male,West,2024-07-02,100,Hire,7,0.5454545454545454
+654,Michael Ramirez,"Networking, Cybersecurity, Ethical Hacking, Linux",4,B.Tech,Deep Learning Specialization,Cybersecurity Analyst,Hire,98013,4,90.0,Male,North,2024-07-02,90,Hire,7,0.5454545454545454
+546,Marcus Ramirez,"SQL, Java, React",10,B.Sc,Deep Learning Specialization,Software Engineer,Hire,81778,4,86.36,Male,South,2024-07-02,100,Hire,7,0.5454545454545454
+335,Natalie King,"Ethical Hacking, Linux",7,M.Tech,Deep Learning Specialization,Cybersecurity Analyst,Hire,91922,0,84.55,Male,South,2024-07-03,90,Hire,7,0.5454545454545454
+347,Jessica Ruiz,"Ethical Hacking, Cybersecurity, Linux, Networking",0,MBA,Google ML,Cybersecurity Analyst,Reject,102527,7,58.45,Female,East,2024-07-04,65,Hire,7,0.5454545454545454
+844,Daniel Carter,"Ethical Hacking, Linux",2,MBA,,Cybersecurity Analyst,Reject,116969,7,65.0,Male,East,2024-07-04,65,Hire,7,0.5454545454545454
+273,Cassandra Ford,"Linux, Cybersecurity",2,PhD,AWS Certified,Cybersecurity Analyst,Reject,48427,1,38.45,Female,West,2024-07-04,45,Reject,7,0.5454545454545454
+352,Tanya Lloyd,"React, C++, SQL, Java",0,M.Tech,,Software Engineer,Reject,94099,0,20.0,Male,North,2024-07-05,20,Reject,7,0.5454545454545454
+743,Suzanne Watson,"React, SQL, C++, Java",0,B.Sc,Google ML,Software Engineer,Reject,118032,2,19.82,Female,South,2024-07-05,40,Reject,7,0.5454545454545454
+11,Laura French,"SQL, Java, C++",1,PhD,Deep Learning Specialization,Software Engineer,Reject,88945,7,63.45,Female,North,2024-07-06,70,Hire,7,0.5454545454545454
+468,Margaret Turner,"Cybersecurity, Ethical Hacking, Networking, Linux",3,PhD,,Cybersecurity Analyst,Hire,105166,5,75.0,Male,North,2024-07-06,75,Hire,7,0.5454545454545454
+38,Jason Flores,"C++, SQL, Java",5,B.Tech,Google ML,Software Engineer,Hire,97505,7,100.0,Male,North,2024-07-08,100,Hire,7,0.5454545454545454
+683,Thomas Sanders,"Linux, Cybersecurity",0,MBA,Google ML,Cybersecurity Analyst,Reject,89654,8,53.45,Female,North,2024-07-08,60,Reject,7,0.5454545454545454
+725,Alan Moran,"C++, Java, SQL, React",2,M.Tech,AWS Certified,Software Engineer,Reject,54193,0,43.45,Female,West,2024-07-08,50,Reject,7,0.5454545454545454
+301,Kristen Maynard,"Linux, Ethical Hacking",10,M.Tech,Google ML,Cybersecurity Analyst,Hire,71601,9,100.0,Male,West,2024-07-08,100,Hire,7,0.5454545454545454
+576,James Johnson,"Python, Machine Learning",5,B.Sc,,Data Scientist,Reject,65003,1,50.27,Female,East,2024-07-08,65,Hire,7,0.5454545454545454
+806,Brian Welch,"TensorFlow, Python, NLP, Pytorch",9,M.Tech,Google ML,AI Researcher,Hire,68212,9,93.45,Female,East,2024-07-08,100,Hire,7,0.5454545454545454
+536,Heather Watson,"React, SQL",4,PhD,,Software Engineer,Hire,108770,10,100.0,Male,East,2024-07-09,100,Hire,7,0.5454545454545454
+775,Amy White,"Machine Learning, Deep Learning, Python, SQL",4,B.Sc,,Data Scientist,Hire,51928,8,85.27,Female,North,2024-07-09,100,Hire,7,0.5454545454545454
+76,Carolyn James,"Java, React, SQL, C++",4,B.Tech,Deep Learning Specialization,Software Engineer,Hire,88155,8,93.45,Female,North,2024-07-10,100,Hire,7,0.5454545454545454
+684,Christine Trevino,"Java, C++",3,PhD,Deep Learning Specialization,Software Engineer,Hire,53518,7,73.0,Female,South,2024-07-11,85,Hire,7,0.5454545454545454
+993,Michael Dodson,"React, SQL",10,PhD,Deep Learning Specialization,Software Engineer,Hire,50166,10,100.0,Male,West,2024-07-11,100,Hire,7,0.5454545454545454
+860,Terry Simpson,"Linux, Ethical Hacking, Networking",4,M.Tech,Deep Learning Specialization,Cybersecurity Analyst,Hire,62790,9,93.45,Female,North,2024-07-12,100,Hire,7,0.5454545454545454
+367,Christina Perez,"Linux, Cybersecurity, Ethical Hacking",2,B.Sc,,Cybersecurity Analyst,Reject,60533,2,24.82,Female,South,2024-07-12,45,Reject,7,0.5454545454545454
+162,Patricia Scott,"SQL, Machine Learning",5,M.Tech,AWS Certified,Data Scientist,Hire,99076,8,94.55,Male,South,2024-07-12,100,Hire,7,0.5454545454545454
+823,Patrick Hayes,"SQL, Machine Learning",9,B.Sc,Google ML,Data Scientist,Hire,54846,8,91.82,Male,North,2024-07-12,100,Hire,7,0.5454545454545454
+579,Christopher Mcconnell,"SQL, Java, React, C++",3,M.Tech,Google ML,Software Engineer,Hire,52454,9,100.0,Male,North,2024-07-13,100,Hire,7,0.5454545454545454
+238,April Lewis,"Python, Deep Learning",5,B.Tech,,Data Scientist,Reject,67218,3,68.45,Female,North,2024-07-13,75,Hire,7,0.5454545454545454
+382,Diana Lewis,"NLP, TensorFlow, Pytorch",3,M.Tech,AWS Certified,AI Researcher,Hire,112201,6,85.0,Male,North,2024-07-13,85,Hire,7,0.5454545454545454
+146,Catherine Garcia,"TensorFlow, Pytorch, NLP",10,M.Tech,AWS Certified,AI Researcher,Hire,58221,8,100.0,Male,North,2024-07-14,100,Hire,7,0.5454545454545454
+228,Sarah Christensen,"Linux, Networking, Ethical Hacking",7,B.Sc,,Cybersecurity Analyst,Hire,79874,6,86.36,Male,South,2024-07-15,100,Hire,7,0.5454545454545454
+720,Deanna Williams,"Pytorch, TensorFlow, Python, NLP",4,M.Tech,Google ML,AI Researcher,Hire,109802,3,85.0,Male,East,2024-07-15,85,Hire,7,0.5454545454545454
+849,Tonya Sanchez,"SQL, Java, React",1,M.Tech,AWS Certified,Software Engineer,Reject,48917,3,43.45,Female,North,2024-07-16,50,Reject,7,0.5454545454545454
+779,Matthew Smith,"Deep Learning, Machine Learning, Python",10,B.Tech,,Data Scientist,Hire,58090,4,93.45,Female,West,2024-07-16,100,Hire,7,0.5454545454545454
+583,Brian Dean,"C++, Java",5,PhD,Google ML,Software Engineer,Hire,76165,8,100.0,Male,East,2024-07-16,100,Hire,7,0.5454545454545454
+394,Victor Braun,"Python, Machine Learning, SQL",6,PhD,,Data Scientist,Reject,46741,1,68.0,Female,South,2024-07-17,80,Hire,7,0.5454545454545454
+778,Megan Juarez,"SQL, C++, Java",6,B.Sc,,Software Engineer,Hire,113366,4,81.36,Male,South,2024-07-17,95,Hire,7,0.5454545454545454
+746,Megan Peterson,"Java, C++, React",0,PhD,Deep Learning Specialization,Software Engineer,Reject,118475,2,35.0,Male,North,2024-07-17,35,Reject,7,0.5454545454545454
+156,Anthony Neal,"Cybersecurity, Ethical Hacking, Networking, Linux",6,M.Tech,,Cybersecurity Analyst,Hire,98876,2,78.0,Female,South,2024-07-18,90,Hire,7,0.5454545454545454
+517,Joseph Chapman,"SQL, React, Java, C++",9,MBA,Google ML,Software Engineer,Hire,95141,7,93.45,Female,West,2024-07-18,100,Hire,7,0.5454545454545454
+227,Jacob Long,"Python, Deep Learning, Machine Learning",2,B.Tech,Deep Learning Specialization,Data Scientist,Reject,106472,4,65.0,Male,West,2024-07-19,65,Hire,7,0.5454545454545454
+160,Margaret Holmes,"Cybersecurity, Linux",2,MBA,Deep Learning Specialization,Cybersecurity Analyst,Reject,118103,1,38.45,Female,West,2024-07-20,45,Reject,7,0.5454545454545454
+447,Susan Warren,"TensorFlow, Python, NLP",10,MBA,,AI Researcher,Hire,95290,0,100.0,Male,West,2024-07-20,100,Hire,7,0.5454545454545454
+903,Lisa White,"Deep Learning, Machine Learning, SQL, Python",6,PhD,Deep Learning Specialization,Data Scientist,Hire,48306,10,93.45,Female,North,2024-07-20,100,Hire,7,0.5454545454545454
+833,Antonio Hill,"Pytorch, Python",4,M.Tech,AWS Certified,AI Researcher,Reject,54228,1,58.45,Female,North,2024-07-20,65,Hire,7,0.5454545454545454
+792,Kendra Delacruz,"Deep Learning, Machine Learning, SQL, Python",1,PhD,,Data Scientist,Reject,108185,8,58.0,Female,South,2024-07-20,70,Hire,7,0.5454545454545454
+780,Martin Norris,"Java, React, C++",10,M.Tech,,Software Engineer,Hire,74425,5,100.0,Male,West,2024-07-22,100,Hire,7,0.5454545454545454
+829,Stephen Miller,"TensorFlow, NLP, Python",10,M.Tech,Google ML,AI Researcher,Hire,65446,9,93.45,Female,North,2024-07-22,100,Hire,7,0.5454545454545454
+414,Jonathan Lewis,"Pytorch, TensorFlow, NLP",1,MBA,AWS Certified,AI Researcher,Hire,64694,9,73.45,Female,North,2024-07-23,80,Hire,7,0.5454545454545454
+209,Derrick Mendoza,"Cybersecurity, Ethical Hacking, Networking, Linux",1,M.Tech,Deep Learning Specialization,Cybersecurity Analyst,Reject,102390,6,70.0,Male,North,2024-07-25,70,Hire,7,0.5454545454545454
+333,Kimberly Thompson,"TensorFlow, Pytorch",5,PhD,AWS Certified,AI Researcher,Hire,79405,4,83.45,Female,North,2024-07-25,90,Hire,7,0.5454545454545454
+622,Pam Reynolds,"Python, TensorFlow, NLP",10,M.Tech,,AI Researcher,Hire,118077,8,93.45,Female,East,2024-07-25,100,Hire,7,0.5454545454545454
+53,James Bailey,"SQL, Deep Learning, Machine Learning",1,MBA,,Data Scientist,Reject,54006,4,45.0,Male,East,2024-07-25,45,Reject,7,0.5454545454545454
+168,Katherine Cabrera,"Networking, Cybersecurity, Ethical Hacking",2,B.Sc,Google ML,Cybersecurity Analyst,Reject,63016,7,65.27,Female,North,2024-07-25,80,Hire,7,0.5454545454545454
+738,Matthew Kent,"Cybersecurity, Ethical Hacking",6,MBA,AWS Certified,Cybersecurity Analyst,Hire,56096,8,88.0,Female,South,2024-07-26,100,Hire,7,0.5454545454545454
+525,Christina Hester,"SQL, C++",7,B.Sc,AWS Certified,Software Engineer,Hire,47957,7,79.82,Female,South,2024-07-26,100,Hire,7,0.5454545454545454
+719,Jason Elliott,"SQL, Machine Learning",4,MBA,Google ML,Data Scientist,Hire,42621,5,78.45,Female,West,2024-07-26,85,Hire,7,0.5454545454545454
+129,Michael Ingram,"Linux, Networking, Ethical Hacking, Cybersecurity",8,B.Sc,AWS Certified,Cybersecurity Analyst,Hire,111242,5,91.82,Male,East,2024-07-26,100,Hire,7,0.5454545454545454
+13,David Diaz,"Cybersecurity, Networking",0,M.Tech,Deep Learning Specialization,Cybersecurity Analyst,Reject,42077,9,53.0,Female,South,2024-07-27,65,Hire,7,0.5454545454545454
+3,Corey Sanchez,"Ethical Hacking, Cybersecurity, Linux",1,MBA,Deep Learning Specialization,Cybersecurity Analyst,Hire,71766,7,70.0,Male,East,2024-07-27,70,Hire,7,0.5454545454545454
+744,Steve Smith,"Deep Learning, SQL, Python, Machine Learning",5,M.Tech,AWS Certified,Data Scientist,Hire,97148,1,85.0,Male,East,2024-07-28,85,Hire,7,0.5454545454545454
+74,Donald Duffy,"Java, SQL",5,MBA,AWS Certified,Software Engineer,Hire,40914,6,100.0,Male,East,2024-07-28,100,Hire,7,0.5454545454545454
+135,Paul Castro,"TensorFlow, NLP, Python, Pytorch",6,B.Sc,Deep Learning Specialization,AI Researcher,Hire,60828,3,85.27,Female,North,2024-07-28,100,Hire,7,0.5454545454545454
+489,Lindsay Christian,"C++, React, SQL, Java",1,M.Tech,Google ML,Software Engineer,Hire,49305,9,78.45,Female,East,2024-07-29,85,Hire,7,0.5454545454545454
+601,John White,"C++, React, SQL, Java",9,B.Tech,Google ML,Software Engineer,Hire,76854,9,93.45,Female,North,2024-07-29,100,Hire,7,0.5454545454545454
+727,Ryan Mason,"Machine Learning, Python, SQL",10,B.Sc,,Data Scientist,Hire,84036,5,91.82,Male,East,2024-07-30,100,Hire,7,0.5454545454545454
+22,Amber Davis,"Python, TensorFlow, Pytorch, NLP",6,B.Sc,Google ML,AI Researcher,Hire,106352,10,85.27,Female,North,2024-07-30,100,Hire,7,0.5454545454545454
+97,Dawn Tucker,"TensorFlow, NLP, Pytorch, Python",4,PhD,Deep Learning Specialization,AI Researcher,Hire,89633,2,73.45,Female,North,2024-07-31,80,Hire,7,0.5454545454545454
+255,Sara Collins,"React, C++, SQL, Java",7,MBA,Deep Learning Specialization,Software Engineer,Hire,90437,5,93.64,Male,South,2024-08-02,100,Hire,8,0.6363636363636364
+712,Meagan Spencer,"C++, SQL, Java",6,PhD,AWS Certified,Software Engineer,Hire,80373,8,93.64,Male,South,2024-08-02,100,Hire,8,0.6363636363636364
+695,Emily Meyer,"Cybersecurity, Ethical Hacking",2,MBA,Deep Learning Specialization,Cybersecurity Analyst,Reject,84569,7,67.36,Female,East,2024-08-03,75,Hire,8,0.6363636363636364
+487,Eric Hill,"Ethical Hacking, Linux",6,B.Tech,Deep Learning Specialization,Cybersecurity Analyst,Hire,83470,2,90.0,Male,East,2024-08-03,90,Hire,8,0.6363636363636364
+895,Timothy Thomas,"SQL, Java, C++",3,M.Tech,,Software Engineer,Hire,46781,6,67.36,Female,North,2024-08-03,75,Hire,8,0.6363636363636364
+331,James Murphy,"SQL, Java",7,M.Tech,AWS Certified,Software Engineer,Hire,115275,5,93.64,Male,South,2024-08-03,100,Hire,8,0.6363636363636364
+210,Thomas Thompson,"Python, NLP, TensorFlow",2,M.Tech,Google ML,AI Researcher,Reject,90388,4,65.0,Male,North,2024-08-03,65,Hire,8,0.6363636363636364
+306,Nathaniel Terry,"React, SQL, C++",1,MBA,,Software Engineer,Reject,88441,10,61.0,Female,South,2024-08-05,75,Hire,8,0.6363636363636364
+560,Thomas Hawkins,"Cybersecurity, Ethical Hacking",1,PhD,AWS Certified,Cybersecurity Analyst,Reject,65601,5,41.0,Female,South,2024-08-05,55,Reject,8,0.6363636363636364
+818,Cindy Armstrong,"TensorFlow, NLP, Pytorch, Python",1,PhD,AWS Certified,AI Researcher,Reject,83138,3,47.36,Female,North,2024-08-06,55,Reject,8,0.6363636363636364
+949,Alan Lewis,"Pytorch, TensorFlow, NLP, Python",10,B.Sc,Google ML,AI Researcher,Hire,50188,3,84.09,Male,South,2024-08-06,100,Hire,8,0.6363636363636364
+375,Thomas Lee,"Cybersecurity, Linux, Ethical Hacking",3,B.Sc,AWS Certified,Cybersecurity Analyst,Reject,75300,5,70.45,Male,North,2024-08-06,80,Hire,8,0.6363636363636364
+876,Brandi Hernandez,"Python, SQL, Machine Learning, Deep Learning",4,B.Tech,AWS Certified,Data Scientist,Hire,65571,5,81.0,Female,South,2024-08-07,95,Hire,8,0.6363636363636364
+295,Nathan Williams,"Pytorch, Python, NLP, TensorFlow",9,MBA,Deep Learning Specialization,AI Researcher,Hire,117784,3,100.0,Male,North,2024-08-07,100,Hire,8,0.6363636363636364
+176,Dillon Hoffman,"SQL, Machine Learning, Python, Deep Learning",9,B.Sc,Google ML,Data Scientist,Hire,57223,2,76.45,Female,South,2024-08-08,100,Hire,8,0.6363636363636364
+63,Kevin Miller,"Machine Learning, Deep Learning, Python",9,M.Tech,Google ML,Data Scientist,Hire,84443,3,86.0,Female,South,2024-08-08,100,Hire,8,0.6363636363636364
+247,Daniel Alvarado,"Cybersecurity, Ethical Hacking, Linux",7,MBA,AWS Certified,Cybersecurity Analyst,Hire,63157,4,93.64,Male,South,2024-08-09,100,Hire,8,0.6363636363636364
+777,Traci Austin,"Python, SQL, Deep Learning, Machine Learning",10,M.Tech,Deep Learning Specialization,Data Scientist,Hire,110158,8,92.36,Female,West,2024-08-10,100,Hire,8,0.6363636363636364
+158,Renee Odonnell DDS,"Pytorch, TensorFlow, Python",2,PhD,,AI Researcher,Reject,85955,1,33.64,Male,South,2024-08-11,40,Reject,8,0.6363636363636364
+32,Logan Mcclure,"Ethical Hacking, Networking, Linux",1,B.Sc,,Cybersecurity Analyst,Reject,58606,10,65.45,Male,West,2024-08-11,75,Hire,8,0.6363636363636364
+130,Shannon Alvarez,"Python, NLP, Pytorch",3,B.Sc,Deep Learning Specialization,AI Researcher,Reject,91770,0,37.82,Female,West,2024-08-12,55,Reject,8,0.6363636363636364
+115,Meagan King,"C++, Java",2,MBA,Deep Learning Specialization,Software Engineer,Reject,85561,2,43.64,Male,South,2024-08-13,50,Reject,8,0.6363636363636364
+57,Rachel Wheeler,"C++, Java, SQL, React",3,B.Sc,Google ML,Software Engineer,Reject,49367,3,51.45,Female,South,2024-08-14,75,Hire,8,0.6363636363636364
+898,Patricia Dunn,"TensorFlow, NLP, Python, Pytorch",8,M.Tech,Google ML,AI Researcher,Hire,100399,7,92.36,Female,West,2024-08-14,100,Hire,8,0.6363636363636364
+996,Brenda Williams,"Cybersecurity, Linux, Ethical Hacking",0,B.Sc,,Cybersecurity Analyst,Reject,114364,9,50.45,Male,East,2024-08-15,60,Reject,8,0.6363636363636364
+101,Sheryl Freeman,"Linux, Cybersecurity",1,M.Tech,Google ML,Cybersecurity Analyst,Reject,85755,3,31.0,Female,South,2024-08-15,45,Reject,8,0.6363636363636364
+1000,Chad Collins,"SQL, Machine Learning, Python, Deep Learning",7,M.Tech,Deep Learning Specialization,Data Scientist,Hire,119474,3,100.0,Male,East,2024-08-16,100,Hire,8,0.6363636363636364
+428,George Mills,"React, Java",5,PhD,,Software Engineer,Hire,74711,8,100.0,Male,North,2024-08-16,100,Hire,8,0.6363636363636364
+399,Danielle Davis,"Machine Learning, Python, Deep Learning",1,MBA,Deep Learning Specialization,Data Scientist,Reject,79404,4,48.64,Male,South,2024-08-17,55,Reject,8,0.6363636363636364
+711,Robert Simon,"Python, TensorFlow, NLP, Pytorch",4,B.Sc,,AI Researcher,Hire,104295,6,80.45,Male,East,2024-08-17,90,Hire,8,0.6363636363636364
+284,Sonia Mendoza,"Python, TensorFlow",3,B.Sc,,AI Researcher,Reject,82959,3,31.45,Female,South,2024-08-17,55,Reject,8,0.6363636363636364
+578,Timothy Wong,"React, C++, Java",8,MBA,AWS Certified,Software Engineer,Hire,65676,0,93.64,Male,South,2024-08-18,100,Hire,8,0.6363636363636364
+783,Miss Katherine Olson DDS,"SQL, C++",7,M.Tech,Deep Learning Specialization,Software Engineer,Hire,61986,5,92.36,Female,West,2024-08-19,100,Hire,8,0.6363636363636364
+350,Shannon Young,"Ethical Hacking, Linux",2,M.Tech,,Cybersecurity Analyst,Reject,115687,7,57.36,Female,North,2024-08-19,65,Hire,8,0.6363636363636364
+252,Erin Maynard,"Pytorch, NLP, TensorFlow, Python",7,M.Tech,AWS Certified,AI Researcher,Hire,51478,9,100.0,Male,North,2024-08-19,100,Hire,8,0.6363636363636364
+78,Michael Vasquez,"Cybersecurity, Ethical Hacking, Linux, Networking",7,PhD,,Cybersecurity Analyst,Hire,62406,1,95.0,Male,East,2024-08-19,95,Hire,8,0.6363636363636364
+516,Ryan Smith,"React, C++",9,B.Sc,,Software Engineer,Hire,102113,6,82.82,Female,East,2024-08-20,100,Hire,8,0.6363636363636364
+764,Thomas Moore,"SQL, Deep Learning",6,B.Tech,Deep Learning Specialization,Data Scientist,Hire,116832,1,85.0,Male,West,2024-08-20,85,Hire,8,0.6363636363636364
+437,David Collins,"Java, React, C++",0,PhD,Deep Learning Specialization,Software Engineer,Reject,47445,2,35.0,Male,North,2024-08-20,35,Reject,8,0.6363636363636364
+786,Jonathan Edwards,"Python, Pytorch, TensorFlow, NLP",9,M.Tech,,AI Researcher,Hire,67670,9,100.0,Male,West,2024-08-20,100,Hire,8,0.6363636363636364
+630,Craig Lewis,"TensorFlow, NLP, Python, Pytorch",3,B.Sc,,AI Researcher,Hire,95357,8,72.82,Female,North,2024-08-21,90,Hire,8,0.6363636363636364
+85,Lisa Navarro,"Java, SQL, C++",0,B.Sc,AWS Certified,Software Engineer,Reject,52290,2,25.45,Male,West,2024-08-21,35,Reject,8,0.6363636363636364
+550,Adrian Marshall,"TensorFlow, NLP, Python",3,PhD,AWS Certified,AI Researcher,Hire,71785,7,82.36,Female,East,2024-08-22,90,Hire,8,0.6363636363636364
+349,Ashley Gardner,"Machine Learning, Python",1,MBA,AWS Certified,Data Scientist,Reject,108606,3,38.64,Male,South,2024-08-22,45,Reject,8,0.6363636363636364
+272,Laura Garcia,"Ethical Hacking, Cybersecurity",0,B.Sc,,Cybersecurity Analyst,Reject,47079,8,40.45,Male,North,2024-08-23,50,Reject,8,0.6363636363636364
+999,Danielle Horn,"Linux, Networking, Cybersecurity, Ethical Hacking",8,PhD,AWS Certified,Cybersecurity Analyst,Hire,83146,10,93.64,Male,South,2024-08-23,100,Hire,8,0.6363636363636364
+409,Timothy Fitzgerald,"Networking, Linux",3,MBA,,Cybersecurity Analyst,Hire,97811,6,63.64,Male,South,2024-08-23,70,Hire,8,0.6363636363636364
+360,Nicole Randolph,"Networking, Ethical Hacking",0,B.Tech,,Cybersecurity Analyst,Reject,97659,4,30.0,Male,West,2024-08-23,30,Reject,8,0.6363636363636364
+385,Elijah Mcmillan,"React, C++",6,B.Tech,Google ML,Software Engineer,Hire,114890,7,92.36,Female,North,2024-08-23,100,Hire,8,0.6363636363636364
+51,Kenneth Skinner,"Python, NLP, TensorFlow, Pytorch",5,PhD,,AI Researcher,Hire,45488,9,92.36,Female,East,2024-08-24,100,Hire,8,0.6363636363636364
+582,Samantha Rodriguez,"React, Java",5,B.Sc,AWS Certified,Software Engineer,Reject,70378,8,76.45,Female,South,2024-08-24,100,Hire,8,0.6363636363636364
+975,Vanessa Hampton,"TensorFlow, Pytorch, NLP, Python",1,B.Tech,AWS Certified,AI Researcher,Reject,86353,2,50.0,Male,North,2024-08-25,50,Reject,8,0.6363636363636364
+899,Margaret Price,"Java, SQL",2,MBA,,Software Engineer,Hire,66087,9,75.0,Male,East,2024-08-25,75,Hire,8,0.6363636363636364
+821,Erin Kemp,"Cybersecurity, Ethical Hacking, Linux, Networking",1,B.Sc,Google ML,Cybersecurity Analyst,Reject,51229,2,40.45,Male,North,2024-08-25,50,Reject,8,0.6363636363636364
+704,Brian Adams,"Pytorch, TensorFlow",9,B.Sc,Google ML,AI Researcher,Hire,61090,7,90.45,Male,West,2024-08-25,100,Hire,8,0.6363636363636364
+623,Steven Compton,"Cybersecurity, Ethical Hacking, Networking, Linux",2,B.Sc,Google ML,Cybersecurity Analyst,Reject,72178,3,47.82,Female,East,2024-08-25,65,Hire,8,0.6363636363636364
+947,Theresa Hansen,"Cybersecurity, Networking, Linux, Ethical Hacking",1,B.Sc,,Cybersecurity Analyst,Reject,99954,8,54.09,Male,South,2024-08-27,70,Hire,8,0.6363636363636364
+605,Sara Jackson,"Python, Deep Learning, Machine Learning",5,M.Tech,,Data Scientist,Hire,94342,10,86.0,Female,South,2024-08-27,100,Hire,8,0.6363636363636364
+465,Steven White,"Ethical Hacking, Networking",10,M.Tech,AWS Certified,Cybersecurity Analyst,Hire,71504,6,100.0,Male,North,2024-08-27,100,Hire,8,0.6363636363636364
+251,Timothy Smith,"Python, NLP, TensorFlow, Pytorch",9,B.Tech,AWS Certified,AI Researcher,Hire,95912,10,92.36,Female,West,2024-08-29,100,Hire,8,0.6363636363636364
+393,Jack Hall,"C++, React, Java",9,B.Tech,Deep Learning Specialization,Software Engineer,Hire,76157,8,86.0,Female,South,2024-08-29,100,Hire,8,0.6363636363636364
+261,Steven Hull,"Python, Pytorch",7,B.Sc,Google ML,AI Researcher,Hire,71756,2,84.09,Male,South,2024-08-29,100,Hire,8,0.6363636363636364
+663,Gregory Alvarez,"Deep Learning, Python, SQL, Machine Learning",0,PhD,,Data Scientist,Reject,95742,2,22.36,Female,East,2024-08-30,30,Reject,8,0.6363636363636364
+505,Jon Moore,"SQL, C++, React",1,M.Tech,Deep Learning Specialization,Software Engineer,Reject,118312,4,47.36,Female,North,2024-08-30,55,Reject,8,0.6363636363636364
+990,Tracy Jennings,"Networking, Cybersecurity, Ethical Hacking, Linux",9,MBA,AWS Certified,Cybersecurity Analyst,Hire,45660,9,100.0,Male,West,2024-08-30,100,Hire,8,0.6363636363636364
+514,David Cruz,"Cybersecurity, Linux, Networking, Ethical Hacking",0,M.Tech,AWS Certified,Cybersecurity Analyst,Reject,77105,4,50.0,Male,East,2024-08-30,50,Reject,8,0.6363636363636364
+84,Shawn Richardson,"Python, NLP, TensorFlow",10,B.Tech,,AI Researcher,Hire,62710,2,86.0,Female,South,2024-08-30,100,Hire,8,0.6363636363636364
+191,Rachel Bridges,"Linux, Cybersecurity, Ethical Hacking",8,B.Sc,Deep Learning Specialization,Cybersecurity Analyst,Hire,59707,8,90.45,Male,East,2024-08-30,100,Hire,8,0.6363636363636364
+265,Kim Brown,"NLP, Python, Pytorch",1,MBA,AWS Certified,AI Researcher,Reject,97459,0,27.36,Female,North,2024-08-30,35,Reject,8,0.6363636363636364
+318,Heather Savage,"Machine Learning, Python, Deep Learning",2,B.Tech,Deep Learning Specialization,Data Scientist,Hire,55376,7,80.0,Male,East,2024-08-31,80,Hire,8,0.6363636363636364
+358,Mr. Juan Barron DDS,"SQL, C++, React, Java",4,MBA,Google ML,Software Engineer,Hire,59448,9,91.27,Female,East,2024-09-01,100,Hire,9,0.7272727272727273
+433,Michael Randall,"SQL, C++, React",7,M.Tech,AWS Certified,Software Engineer,Hire,49907,4,100.0,Male,West,2024-09-01,100,Hire,9,0.7272727272727273
+914,Laura Vasquez,"Deep Learning, SQL, Machine Learning",3,B.Tech,,Data Scientist,Reject,94832,3,60.0,Male,North,2024-09-03,60,Reject,9,0.7272727272727273
+825,Christopher Fisher,"Java, C++, React, SQL",6,B.Tech,Deep Learning Specialization,Software Engineer,Hire,58157,4,91.27,Female,East,2024-09-03,100,Hire,9,0.7272727272727273
+46,Ryan Peters,"SQL, Java",5,B.Sc,AWS Certified,Software Engineer,Hire,72756,4,79.09,Male,East,2024-09-04,90,Hire,9,0.7272727272727273
+91,David Santos,"NLP, TensorFlow",4,MBA,Google ML,AI Researcher,Hire,49331,7,95.0,Male,North,2024-09-04,95,Hire,9,0.7272727272727273
+816,Anthony Contreras,"Linux, Cybersecurity, Ethical Hacking",8,MBA,Deep Learning Specialization,Cybersecurity Analyst,Hire,114489,9,100.0,Male,West,2024-09-04,100,Hire,9,0.7272727272727273
+942,Mr. Matthew Brewer,"NLP, TensorFlow, Python",2,MBA,,AI Researcher,Reject,94281,2,45.0,Male,West,2024-09-04,45,Reject,9,0.7272727272727273
+814,Cody Nolan,"TensorFlow, Pytorch",6,M.Tech,Deep Learning Specialization,AI Researcher,Hire,53035,10,91.27,Female,North,2024-09-04,100,Hire,9,0.7272727272727273
+518,Renee Hayes,"Ethical Hacking, Linux",4,B.Sc,Deep Learning Specialization,Cybersecurity Analyst,Hire,56684,5,74.09,Male,East,2024-09-05,85,Hire,9,0.7272727272727273
+389,Pamela Dillon MD,"Pytorch, NLP, Python",10,MBA,Google ML,AI Researcher,Hire,85192,2,84.0,Female,South,2024-09-05,100,Hire,9,0.7272727272727273
+932,Debbie Wong,"Linux, Cybersecurity",9,B.Sc,,Cybersecurity Analyst,Hire,62823,7,89.09,Male,East,2024-09-05,100,Hire,9,0.7272727272727273
+61,Rebecca Wagner,"Python, Pytorch",0,B.Tech,Deep Learning Specialization,AI Researcher,Reject,71804,10,61.27,Female,North,2024-09-05,70,Hire,9,0.7272727272727273
+403,Carlos Dawson,"Networking, Linux, Ethical Hacking, Cybersecurity",10,B.Tech,Google ML,Cybersecurity Analyst,Hire,61659,10,100.0,Male,North,2024-09-06,100,Hire,9,0.7272727272727273
+446,Melissa Lowe,"Java, React",10,B.Sc,Deep Learning Specialization,Software Engineer,Hire,75477,6,89.09,Male,North,2024-09-06,100,Hire,9,0.7272727272727273
+553,Timothy Duncan,"Python, TensorFlow, Pytorch, NLP",5,PhD,Google ML,AI Researcher,Hire,104955,0,80.0,Male,West,2024-09-06,80,Hire,9,0.7272727272727273
+478,Beth Harper,"SQL, Python",8,MBA,Deep Learning Specialization,Data Scientist,Hire,75286,10,100.0,Male,East,2024-09-07,100,Hire,9,0.7272727272727273
+580,John Wilson,"Deep Learning, SQL",1,B.Tech,AWS Certified,Data Scientist,Reject,50848,4,41.27,Female,West,2024-09-08,50,Reject,9,0.7272727272727273
+266,Maria Green MD,"NLP, TensorFlow",7,MBA,Google ML,AI Researcher,Hire,99118,1,86.27,Female,West,2024-09-09,95,Hire,9,0.7272727272727273
+950,Elizabeth Fry,"Linux, Ethical Hacking, Networking",5,B.Sc,AWS Certified,Cybersecurity Analyst,Reject,45733,0,55.36,Female,North,2024-09-09,75,Hire,9,0.7272727272727273
+276,Amber Brown,"NLP, TensorFlow",7,PhD,Deep Learning Specialization,AI Researcher,Hire,48195,0,81.27,Female,West,2024-09-10,90,Hire,9,0.7272727272727273
+569,Zachary Ross,"Linux, Cybersecurity, Ethical Hacking",8,PhD,Deep Learning Specialization,Cybersecurity Analyst,Hire,71624,8,100.0,Male,North,2024-09-10,100,Hire,9,0.7272727272727273
+344,Stephanie Mosley,"Cybersecurity, Networking",3,MBA,,Cybersecurity Analyst,Hire,55213,9,85.0,Male,East,2024-09-11,85,Hire,9,0.7272727272727273
+599,Jennifer Yu,"NLP, Python, TensorFlow",7,B.Sc,,AI Researcher,Hire,94313,9,80.36,Female,North,2024-09-11,100,Hire,9,0.7272727272727273
+104,Emily Williamson,"Ethical Hacking, Networking, Linux",8,PhD,,Cybersecurity Analyst,Hire,97521,7,100.0,Male,North,2024-09-11,100,Hire,9,0.7272727272727273
+985,Nicholas Wheeler,"SQL, Deep Learning",0,PhD,Deep Learning Specialization,Data Scientist,Reject,118976,8,60.0,Male,East,2024-09-12,60,Reject,9,0.7272727272727273
+811,Lisa Martin,"Deep Learning, SQL, Machine Learning, Python",3,B.Sc,AWS Certified,Data Scientist,Hire,89915,9,89.09,Male,North,2024-09-12,100,Hire,9,0.7272727272727273
+808,Nathan Miller,"Python, Machine Learning, Deep Learning",9,M.Tech,AWS Certified,Data Scientist,Hire,64058,1,100.0,Male,West,2024-09-13,100,Hire,9,0.7272727272727273
+60,Sarah Kane,"Java, React",6,PhD,Google ML,Software Engineer,Hire,80278,4,84.0,Female,South,2024-09-13,100,Hire,9,0.7272727272727273
+908,Joshua Jensen DDS,"Python, Deep Learning, Machine Learning",0,B.Tech,AWS Certified,Data Scientist,Reject,72251,6,46.27,Female,East,2024-09-14,55,Reject,9,0.7272727272727273
+248,Ashley Moore,"Deep Learning, Machine Learning, SQL",5,B.Sc,Google ML,Data Scientist,Hire,41593,4,84.09,Male,North,2024-09-14,95,Hire,9,0.7272727272727273
+149,Laurie Cervantes,"TensorFlow, NLP, Pytorch",6,B.Tech,Deep Learning Specialization,AI Researcher,Hire,63269,0,69.0,Female,South,2024-09-15,85,Hire,9,0.7272727272727273
+237,Nancy Brown,"Ethical Hacking, Linux, Cybersecurity, Networking",1,B.Tech,Deep Learning Specialization,Cybersecurity Analyst,Hire,80647,8,80.0,Male,East,2024-09-15,80,Hire,9,0.7272727272727273
+690,Jennifer Shaw,"Python, TensorFlow",3,B.Sc,AWS Certified,AI Researcher,Reject,70067,3,54.09,Male,East,2024-09-15,65,Hire,9,0.7272727272727273
+49,David Nash,"React, SQL, Java",1,MBA,Deep Learning Specialization,Software Engineer,Hire,46437,9,80.0,Male,East,2024-09-15,80,Hire,9,0.7272727272727273
+762,Shane Thomas,"Machine Learning, Deep Learning, SQL",6,M.Tech,,Data Scientist,Hire,41610,7,92.73,Male,South,2024-09-16,100,Hire,9,0.7272727272727273
+92,Melissa Salinas,"Pytorch, TensorFlow, Python",4,MBA,Google ML,AI Researcher,Hire,67536,6,86.27,Female,West,2024-09-16,95,Hire,9,0.7272727272727273
+298,Jerome Schmitt,"Networking, Cybersecurity, Linux, Ethical Hacking",8,MBA,Google ML,Cybersecurity Analyst,Hire,104087,4,92.73,Male,South,2024-09-16,100,Hire,9,0.7272727272727273
+150,Shannon Johnson,"Python, Machine Learning",9,B.Sc,Google ML,Data Scientist,Hire,83152,2,80.36,Female,North,2024-09-16,100,Hire,9,0.7272727272727273
+753,Melissa Preston,"React, C++, SQL, Java",9,PhD,Deep Learning Specialization,Software Engineer,Hire,68203,9,100.0,Male,West,2024-09-17,100,Hire,9,0.7272727272727273
+87,Heather Bauer,"SQL, Deep Learning, Python, Machine Learning",6,M.Tech,Deep Learning Specialization,Data Scientist,Hire,72143,10,100.0,Male,West,2024-09-17,100,Hire,9,0.7272727272727273
+410,Raymond Perez,"Python, SQL",0,PhD,Deep Learning Specialization,Data Scientist,Reject,118756,9,56.27,Female,North,2024-09-17,65,Hire,9,0.7272727272727273
+674,Zachary Simpson,"Ethical Hacking, Linux, Networking, Cybersecurity",0,B.Tech,Google ML,Cybersecurity Analyst,Reject,76108,5,55.0,Male,North,2024-09-18,55,Reject,9,0.7272727272727273
+747,Susan Andrews,"NLP, TensorFlow",6,B.Tech,Google ML,AI Researcher,Hire,106122,10,100.0,Male,West,2024-09-18,100,Hire,9,0.7272727272727273
+123,Stephen Mcdonald,"Linux, Networking, Cybersecurity, Ethical Hacking",7,PhD,,Cybersecurity Analyst,Hire,91604,3,91.27,Female,West,2024-09-19,100,Hire,9,0.7272727272727273
+495,Dawn Price,"React, SQL, Java, C++",6,B.Tech,Deep Learning Specialization,Software Engineer,Hire,119018,0,82.73,Male,South,2024-09-19,90,Hire,9,0.7272727272727273
+359,Debra Franco,"SQL, Deep Learning, Machine Learning",6,M.Tech,,Data Scientist,Hire,58016,2,76.27,Female,East,2024-09-20,85,Hire,9,0.7272727272727273
+863,Theresa Villanueva,"Linux, Networking, Cybersecurity",9,MBA,Deep Learning Specialization,Cybersecurity Analyst,Hire,73851,6,91.27,Female,East,2024-09-20,100,Hire,9,0.7272727272727273
+201,Ashley Elliott,"Cybersecurity, Ethical Hacking, Linux, Networking",8,MBA,Google ML,Cybersecurity Analyst,Hire,102247,8,100.0,Male,North,2024-09-20,100,Hire,9,0.7272727272727273
+23,William Clark,"Machine Learning, Deep Learning, SQL",4,MBA,AWS Certified,Data Scientist,Hire,107045,8,92.73,Male,South,2024-09-21,100,Hire,9,0.7272727272727273
+219,John James,"Linux, Networking, Cybersecurity, Ethical Hacking",1,B.Sc,,Cybersecurity Analyst,Reject,40222,10,60.36,Female,West,2024-09-21,80,Hire,9,0.7272727272727273
+278,Dwayne Taylor,"React, C++, SQL, Java",4,B.Tech,Deep Learning Specialization,Software Engineer,Hire,90345,7,100.0,Male,East,2024-09-22,100,Hire,9,0.7272727272727273
+492,Kevin Moreno,"C++, React, Java",10,B.Sc,Google ML,Software Engineer,Hire,117566,8,89.09,Male,North,2024-09-22,100,Hire,9,0.7272727272727273
+127,Sophia Bradley,"Machine Learning, Python, Deep Learning, SQL",5,M.Tech,Deep Learning Specialization,Data Scientist,Hire,95222,5,91.27,Female,North,2024-09-22,100,Hire,9,0.7272727272727273
+917,Amy Carter,"TensorFlow, Python, NLP, Pytorch",0,M.Tech,,AI Researcher,Reject,113643,4,31.27,Female,North,2024-09-22,40,Reject,9,0.7272727272727273
+537,Carlos Ochoa,"Java, React, C++, SQL",8,B.Tech,Google ML,Software Engineer,Hire,63268,7,91.27,Female,East,2024-09-22,100,Hire,9,0.7272727272727273
+503,Eric Pena,"SQL, Deep Learning, Python, Machine Learning",7,B.Tech,,Data Scientist,Hire,54552,2,100.0,Male,North,2024-09-22,100,Hire,9,0.7272727272727273
+679,Cheryl Cruz,"React, SQL, C++",6,M.Tech,Google ML,Software Engineer,Hire,100827,10,100.0,Male,East,2024-09-23,100,Hire,9,0.7272727272727273
+292,Amanda Watson,"Cybersecurity, Networking, Linux",2,B.Sc,AWS Certified,Cybersecurity Analyst,Reject,104195,3,49.09,Male,East,2024-09-23,60,Reject,9,0.7272727272727273
+124,Haley Gonzalez,"SQL, Java",1,PhD,AWS Certified,Software Engineer,Reject,74663,9,66.27,Female,North,2024-09-23,75,Hire,9,0.7272727272727273
+491,Sheri Dickerson,"Python, Pytorch, NLP",0,PhD,Google ML,AI Researcher,Reject,88256,9,61.27,Female,West,2024-09-23,70,Hire,9,0.7272727272727273
+873,Lorraine Hammond,"Linux, Cybersecurity",8,MBA,AWS Certified,Cybersecurity Analyst,Hire,60790,7,91.27,Female,East,2024-09-24,100,Hire,9,0.7272727272727273
+624,Luke Johnson,"Pytorch, NLP",5,M.Tech,AWS Certified,AI Researcher,Hire,64489,4,74.0,Female,South,2024-09-24,90,Hire,9,0.7272727272727273
+621,Patricia Sherman,"TensorFlow, NLP, Python, Pytorch",4,M.Tech,AWS Certified,AI Researcher,Hire,42305,10,91.27,Female,West,2024-09-24,100,Hire,9,0.7272727272727273
+143,Thomas Davis,"SQL, Machine Learning, Deep Learning, Python",5,B.Tech,,Data Scientist,Hire,89620,3,76.27,Female,West,2024-09-24,85,Hire,9,0.7272727272727273
+501,Christine Beck,"NLP, TensorFlow, Python, Pytorch",9,PhD,AWS Certified,AI Researcher,Hire,112005,10,92.73,Male,South,2024-09-24,100,Hire,9,0.7272727272727273
+948,Jeffery Hicks,"Python, Deep Learning, Machine Learning, SQL",2,B.Tech,Deep Learning Specialization,Data Scientist,Reject,42356,3,49.0,Female,South,2024-09-25,65,Hire,9,0.7272727272727273
+768,Ashley Peck,"React, SQL, Java, C++",5,B.Sc,Deep Learning Specialization,Software Engineer,Hire,75828,4,80.36,Female,West,2024-09-26,100,Hire,9,0.7272727272727273
+838,Cheryl Green,"React, C++",7,PhD,,Software Engineer,Hire,107965,10,91.27,Female,East,2024-09-26,100,Hire,9,0.7272727272727273
+234,Tonya Ellison,"SQL, Java, C++, React",9,M.Tech,,Software Engineer,Hire,76224,5,91.27,Female,West,2024-09-26,100,Hire,9,0.7272727272727273
+171,Scott Gray,"Networking, Ethical Hacking, Cybersecurity",8,MBA,,Cybersecurity Analyst,Hire,44474,1,91.27,Female,East,2024-09-27,100,Hire,9,0.7272727272727273
+555,Frank Hale,"Machine Learning, Python, Deep Learning, SQL",1,B.Sc,Google ML,Data Scientist,Reject,55166,4,49.09,Male,East,2024-09-28,60,Reject,9,0.7272727272727273
+649,Emily Young,"Machine Learning, Python",3,B.Tech,Deep Learning Specialization,Data Scientist,Reject,79722,2,51.27,Female,East,2024-09-28,60,Reject,9,0.7272727272727273
+564,Sue Young,"React, Java, C++",6,B.Sc,AWS Certified,Software Engineer,Hire,103874,5,80.36,Female,North,2024-09-28,100,Hire,9,0.7272727272727273
+379,Zachary Lynch,"SQL, Python",8,B.Sc,Deep Learning Specialization,Data Scientist,Hire,118157,10,80.36,Female,East,2024-09-29,100,Hire,9,0.7272727272727273
+167,Joel Hansen,"Pytorch, NLP, Python",3,M.Tech,AWS Certified,AI Researcher,Reject,76100,6,69.0,Female,South,2024-09-29,85,Hire,9,0.7272727272727273
+912,Ann Long,"NLP, Pytorch, TensorFlow",6,M.Tech,Deep Learning Specialization,AI Researcher,Hire,64149,0,76.27,Female,East,2024-09-29,85,Hire,9,0.7272727272727273
+500,Kyle Cole,"Java, SQL, C++, React",3,B.Tech,Deep Learning Specialization,Software Engineer,Reject,67414,0,52.73,Male,South,2024-09-29,60,Reject,9,0.7272727272727273
+977,Louis Spencer,"Python, NLP",3,B.Sc,,AI Researcher,Reject,95270,7,64.09,Male,North,2024-09-29,75,Hire,9,0.7272727272727273
+4,Elizabeth Carney,"Python, Pytorch, TensorFlow",7,B.Tech,AWS Certified,AI Researcher,Hire,46848,0,95.0,Male,East,2024-09-30,95,Hire,9,0.7272727272727273
+588,Samantha Jackson,"Linux, Networking, Ethical Hacking",3,B.Tech,AWS Certified,Cybersecurity Analyst,Reject,45475,3,70.0,Male,East,2024-10-01,70,Hire,10,0.8181818181818182
+300,Robin Mcgrath,"Python, Pytorch, TensorFlow",1,M.Tech,,AI Researcher,Hire,88349,10,66.82,Male,South,2024-10-01,75,Hire,10,0.8181818181818182
+164,Steven Johnson,"TensorFlow, NLP, Python",1,M.Tech,,AI Researcher,Reject,76442,2,25.18,Female,North,2024-10-01,35,Reject,10,0.8181818181818182
+963,Michael Hall,"Python, NLP, Pytorch, TensorFlow",5,B.Sc,Deep Learning Specialization,AI Researcher,Hire,48234,9,77.91,Female,North,2024-10-01,100,Hire,10,0.8181818181818182
+499,Jill Combs,"Java, React, SQL, C++",8,M.Tech,Google ML,Software Engineer,Hire,61601,7,82.0,Female,South,2024-10-01,100,Hire,10,0.8181818181818182
+584,Jonathan Baxter,"TensorFlow, Python",5,B.Sc,,AI Researcher,Reject,114286,6,67.91,Female,North,2024-10-01,90,Hire,10,0.8181818181818182
+881,Desiree White,"React, SQL",9,B.Tech,AWS Certified,Software Engineer,Hire,50001,6,90.18,Female,West,2024-10-01,100,Hire,10,0.8181818181818182
+152,Jacqueline Lee,"SQL, React, Java",6,PhD,AWS Certified,Software Engineer,Hire,99537,10,100.0,Male,West,2024-10-02,100,Hire,10,0.8181818181818182
+70,Jonathan Fowler,"SQL, Python, Machine Learning, Deep Learning",1,B.Tech,AWS Certified,Data Scientist,Reject,43647,1,45.0,Male,North,2024-10-02,45,Reject,10,0.8181818181818182
+907,Brandon Lucero,"Python, TensorFlow, NLP",6,B.Tech,,AI Researcher,Hire,56712,5,90.18,Female,North,2024-10-02,100,Hire,10,0.8181818181818182
+637,Charles Bennett,"Pytorch, TensorFlow, Python",6,B.Tech,,AI Researcher,Hire,65283,7,82.0,Female,South,2024-10-02,100,Hire,10,0.8181818181818182
+222,Mark Skinner,"Python, NLP",1,M.Tech,Google ML,AI Researcher,Reject,98317,1,17.0,Female,South,2024-10-02,35,Reject,10,0.8181818181818182
+205,Rachael Williams,"Java, C++",9,MBA,Google ML,Software Engineer,Hire,82341,3,100.0,Male,North,2024-10-02,100,Hire,10,0.8181818181818182
+473,Carolyn Willis,"TensorFlow, NLP, Python",0,MBA,Google ML,AI Researcher,Reject,40720,2,25.18,Female,West,2024-10-02,35,Reject,10,0.8181818181818182
+132,Rebecca Reynolds,"Java, C++, SQL",0,B.Sc,,Software Engineer,Reject,103202,3,17.73,Male,North,2024-10-03,30,Reject,10,0.8181818181818182
+195,Jason Carter,"Pytorch, Python, TensorFlow, NLP",9,B.Sc,AWS Certified,AI Researcher,Hire,114772,5,79.55,Male,South,2024-10-03,100,Hire,10,0.8181818181818182
+15,Tammy Pineda,"Pytorch, NLP",0,M.Tech,Deep Learning Specialization,AI Researcher,Reject,96555,5,45.0,Male,North,2024-10-04,45,Reject,10,0.8181818181818182
+136,Elizabeth Williamson,"Networking, Cybersecurity",7,B.Sc,,Cybersecurity Analyst,Reject,42894,0,59.55,Male,South,2024-10-04,80,Hire,10,0.8181818181818182
+958,Elizabeth Logan,"Cybersecurity, Networking",7,MBA,,Cybersecurity Analyst,Hire,109418,6,91.82,Male,South,2024-10-04,100,Hire,10,0.8181818181818182
+225,John Weiss,"Linux, Ethical Hacking, Cybersecurity",4,PhD,AWS Certified,Cybersecurity Analyst,Reject,96836,1,60.18,Female,East,2024-10-04,70,Hire,10,0.8181818181818182
+480,Daniel Montgomery,"SQL, Machine Learning",1,B.Sc,Deep Learning Specialization,Data Scientist,Reject,104811,1,22.73,Male,North,2024-10-04,35,Reject,10,0.8181818181818182
+458,Keith Hayes,"Linux, Networking",6,PhD,,Cybersecurity Analyst,Hire,85029,9,82.0,Female,South,2024-10-05,100,Hire,10,0.8181818181818182
+887,Steven Gonzalez,"Machine Learning, Deep Learning, SQL",3,PhD,AWS Certified,Data Scientist,Hire,48470,7,90.0,Male,West,2024-10-05,90,Hire,10,0.8181818181818182
+965,Jason Jackson,"Cybersecurity, Linux, Ethical Hacking",2,PhD,,Cybersecurity Analyst,Hire,51721,10,76.82,Male,South,2024-10-05,85,Hire,10,0.8181818181818182
+253,Sherry Mcgrath,"TensorFlow, Python, Pytorch",8,PhD,,AI Researcher,Hire,75976,1,90.18,Female,West,2024-10-07,100,Hire,10,0.8181818181818182
+884,Kristen West MD,"SQL, Machine Learning",9,PhD,AWS Certified,Data Scientist,Hire,119901,3,91.82,Male,South,2024-10-08,100,Hire,10,0.8181818181818182
+650,Kathleen Farrell,"Linux, Cybersecurity, Ethical Hacking",10,M.Tech,Deep Learning Specialization,Cybersecurity Analyst,Hire,56768,3,82.0,Female,South,2024-10-08,100,Hire,10,0.8181818181818182
+218,William Murphy,"TensorFlow, Python, NLP, Pytorch",8,MBA,AWS Certified,AI Researcher,Hire,70446,8,100.0,Male,East,2024-10-08,100,Hire,10,0.8181818181818182
+269,Paul Lozano,"SQL, Machine Learning, Deep Learning, Python",8,M.Tech,Google ML,Data Scientist,Hire,109019,8,100.0,Male,West,2024-10-08,100,Hire,10,0.8181818181818182
+988,Anna Perez,"Pytorch, TensorFlow, NLP",2,M.Tech,Google ML,AI Researcher,Reject,76264,4,65.0,Male,West,2024-10-09,65,Hire,10,0.8181818181818182
+245,Michael Phelps,"NLP, Pytorch",2,B.Sc,Deep Learning Specialization,AI Researcher,Reject,113947,8,49.73,Female,South,2024-10-09,80,Hire,10,0.8181818181818182
+822,Ronald Tucker,"Ethical Hacking, Networking, Linux, Cybersecurity",0,B.Tech,,Cybersecurity Analyst,Reject,93079,2,21.82,Male,South,2024-10-09,30,Reject,10,0.8181818181818182
+484,Ann Morgan,"Networking, Cybersecurity, Linux",5,M.Tech,Google ML,Cybersecurity Analyst,Hire,113331,8,90.18,Female,North,2024-10-10,100,Hire,10,0.8181818181818182
+522,Heather Booker,"NLP, Pytorch, TensorFlow",9,B.Sc,,AI Researcher,Hire,108379,10,87.73,Male,West,2024-10-10,100,Hire,10,0.8181818181818182
+715,Jacob Ferrell,"C++, SQL, Java",0,M.Tech,AWS Certified,Software Engineer,Reject,41382,0,15.18,Female,North,2024-10-10,25,Reject,10,0.8181818181818182
+835,Mike Hayes,"Ethical Hacking, Cybersecurity, Networking, Linux",5,B.Tech,AWS Certified,Cybersecurity Analyst,Hire,104149,9,82.0,Female,South,2024-10-13,100,Hire,10,0.8181818181818182
+100,Sandra Perkins,"SQL, Java, React",6,B.Sc,Google ML,Software Engineer,Hire,67745,3,69.73,Female,South,2024-10-14,100,Hire,10,0.8181818181818182
+642,Kevin English,"Networking, Cybersecurity",1,PhD,,Cybersecurity Analyst,Reject,100697,9,55.18,Female,East,2024-10-14,65,Hire,10,0.8181818181818182
+510,Cody Harris,"Ethical Hacking, Linux",7,PhD,,Cybersecurity Analyst,Reject,47840,0,70.18,Female,North,2024-10-14,80,Hire,10,0.8181818181818182
+548,Rhonda Mendoza,"Machine Learning, Deep Learning, SQL",7,M.Tech,Deep Learning Specialization,Data Scientist,Hire,78218,10,100.0,Male,East,2024-10-15,100,Hire,10,0.8181818181818182
+189,Evelyn Porter,"SQL, Python, Machine Learning, Deep Learning",3,M.Tech,Google ML,Data Scientist,Hire,65930,5,75.18,Female,West,2024-10-15,85,Hire,10,0.8181818181818182
+864,Dennis Gamble,"SQL, Python, Machine Learning, Deep Learning",3,B.Sc,,Data Scientist,Reject,94642,8,59.73,Female,South,2024-10-15,90,Hire,10,0.8181818181818182
+698,Kristy Horton,"Linux, Ethical Hacking",4,B.Tech,,Cybersecurity Analyst,Hire,110442,7,85.0,Male,West,2024-10-15,85,Hire,10,0.8181818181818182
+528,Cheryl Morton,"Ethical Hacking, Networking, Linux",0,B.Tech,Google ML,Cybersecurity Analyst,Reject,99469,9,60.18,Female,North,2024-10-16,70,Hire,10,0.8181818181818182
+430,Karen Wright,"SQL, Python, Machine Learning",10,PhD,AWS Certified,Data Scientist,Hire,55716,0,100.0,Male,North,2024-10-17,100,Hire,10,0.8181818181818182
+332,Brett Mills,"Python, Deep Learning, SQL, Machine Learning",1,B.Tech,AWS Certified,Data Scientist,Hire,61616,9,85.0,Male,North,2024-10-17,85,Hire,10,0.8181818181818182
+6,Samantha Santos,"Cybersecurity, Networking, Linux, Ethical Hacking",10,B.Tech,Google ML,Cybersecurity Analyst,Hire,47957,5,100.0,Male,West,2024-10-19,100,Hire,10,0.8181818181818182
+987,Carolyn Little,"SQL, Deep Learning, Machine Learning",1,MBA,,Data Scientist,Reject,44099,8,47.0,Female,South,2024-10-19,65,Hire,10,0.8181818181818182
+696,Marcus Garrett,"Cybersecurity, Linux, Ethical Hacking, Networking",3,MBA,Deep Learning Specialization,Cybersecurity Analyst,Hire,118062,8,82.0,Female,South,2024-10-20,100,Hire,10,0.8181818181818182
+939,William Johnston,"SQL, C++, Java, React",3,M.Tech,Google ML,Software Engineer,Reject,44121,0,60.0,Male,West,2024-10-20,60,Reject,10,0.8181818181818182
+364,Paula Harrison,"TensorFlow, Python, NLP, Pytorch",1,B.Sc,AWS Certified,AI Researcher,Reject,40186,1,32.73,Male,North,2024-10-21,45,Reject,10,0.8181818181818182
+700,Ricky Alvarez,"Java, SQL",2,M.Tech,AWS Certified,Software Engineer,Hire,83473,10,90.0,Male,East,2024-10-21,90,Hire,10,0.8181818181818182
+559,Zachary Parker,"Cybersecurity, Linux, Networking, Ethical Hacking",0,MBA,,Cybersecurity Analyst,Hire,92175,10,70.0,Male,East,2024-10-21,70,Hire,10,0.8181818181818182
+312,Benjamin Rivera,"SQL, Machine Learning, Python, Deep Learning",6,B.Sc,Google ML,Data Scientist,Hire,99502,8,87.73,Male,North,2024-10-21,100,Hire,10,0.8181818181818182
+12,Ralph Barrera,"Cybersecurity, Ethical Hacking, Networking",0,MBA,Google ML,Cybersecurity Analyst,Reject,62708,5,50.0,Male,North,2024-10-21,50,Reject,10,0.8181818181818182
+992,Jacob Davis,"Networking, Ethical Hacking, Linux, Cybersecurity",3,PhD,Google ML,Cybersecurity Analyst,Hire,115708,9,90.18,Female,East,2024-10-22,100,Hire,10,0.8181818181818182
+464,Travis Thompson,"C++, Java",0,M.Tech,Deep Learning Specialization,Software Engineer,Reject,109551,3,25.18,Female,East,2024-10-22,35,Reject,10,0.8181818181818182
+435,Brenda Haney,"Networking, Cybersecurity, Linux, Ethical Hacking",5,B.Sc,,Cybersecurity Analyst,Hire,93770,7,87.73,Male,North,2024-10-22,100,Hire,10,0.8181818181818182
+122,Robert Carey,"Python, TensorFlow, Pytorch, NLP",4,B.Sc,AWS Certified,AI Researcher,Reject,47581,2,57.91,Female,East,2024-10-22,80,Hire,10,0.8181818181818182
+615,Kevin Robinson,"Pytorch, Python, TensorFlow",4,MBA,,AI Researcher,Reject,84358,2,65.0,Male,West,2024-10-23,65,Hire,10,0.8181818181818182
+471,Dana Gibson,"Python, TensorFlow, Pytorch, NLP",8,PhD,AWS Certified,AI Researcher,Hire,44783,10,90.18,Female,North,2024-10-23,100,Hire,10,0.8181818181818182
+431,John Owens,"Pytorch, NLP",4,B.Tech,Google ML,AI Researcher,Hire,52692,10,100.0,Male,East,2024-10-24,100,Hire,10,0.8181818181818182
+226,Sean Livingston,"Cybersecurity, Networking",1,B.Tech,Google ML,Cybersecurity Analyst,Reject,94563,6,60.0,Male,West,2024-10-25,60,Reject,10,0.8181818181818182
+424,Cristian Hernandez,"C++, React, Java, SQL",7,B.Tech,AWS Certified,Software Engineer,Hire,59061,6,82.0,Female,South,2024-10-25,100,Hire,10,0.8181818181818182
+930,David Levy,"Pytorch, TensorFlow, NLP, Python",1,M.Tech,,AI Researcher,Reject,63713,0,30.0,Male,North,2024-10-25,30,Reject,10,0.8181818181818182
+93,Cody Pace,"TensorFlow, NLP, Pytorch",5,B.Sc,AWS Certified,AI Researcher,Reject,88653,0,54.55,Male,South,2024-10-25,75,Hire,10,0.8181818181818182
+924,Kerry Sanders,"Python, Machine Learning, Deep Learning, SQL",1,PhD,Google ML,Data Scientist,Reject,113545,6,60.18,Female,North,2024-10-25,70,Hire,10,0.8181818181818182
+538,Jill Williams,"Pytorch, TensorFlow, NLP",4,B.Sc,,AI Researcher,Reject,59560,5,57.91,Female,East,2024-10-26,80,Hire,10,0.8181818181818182
+302,Denise Collins,"React, Java, SQL, C++",5,PhD,Deep Learning Specialization,Software Engineer,Hire,94954,10,100.0,Male,North,2024-10-26,100,Hire,10,0.8181818181818182
+44,Denise Ramirez,"Machine Learning, Python",1,MBA,Deep Learning Specialization,Data Scientist,Reject,50397,8,70.0,Male,North,2024-10-26,70,Hire,10,0.8181818181818182
+270,Jerry Allen,"Cybersecurity, Linux, Networking, Ethical Hacking",9,PhD,Deep Learning Specialization,Cybersecurity Analyst,Hire,94447,4,90.18,Female,North,2024-10-26,100,Hire,10,0.8181818181818182
+609,Nathan Davis,"NLP, TensorFlow, Python, Pytorch",8,MBA,,AI Researcher,Hire,50831,3,91.82,Male,South,2024-10-26,100,Hire,10,0.8181818181818182
+566,Kaitlin Roman,"SQL, Deep Learning",5,B.Sc,Google ML,Data Scientist,Hire,55964,5,82.73,Male,West,2024-10-26,95,Hire,10,0.8181818181818182
+342,Shannon Page,"Deep Learning, SQL, Python, Machine Learning",8,MBA,AWS Certified,Data Scientist,Hire,100345,0,82.0,Female,South,2024-10-27,100,Hire,10,0.8181818181818182
+781,Paul Torres,"Python, NLP, Pytorch, TensorFlow",6,PhD,Deep Learning Specialization,AI Researcher,Hire,65650,3,100.0,Male,West,2024-10-27,100,Hire,10,0.8181818181818182
+861,Karen Acosta,"Pytorch, Python",8,B.Tech,AWS Certified,AI Researcher,Hire,94680,10,90.18,Female,East,2024-10-27,100,Hire,10,0.8181818181818182
+400,Jacob Peterson,"Pytorch, NLP, Python, TensorFlow",5,B.Tech,,AI Researcher,Hire,56104,6,90.18,Female,North,2024-10-27,100,Hire,10,0.8181818181818182
+99,Shannon Patel,"Python, Deep Learning",6,PhD,Google ML,Data Scientist,Hire,63260,8,100.0,Male,North,2024-10-28,100,Hire,10,0.8181818181818182
+852,Amanda Shepherd,"Python, Pytorch, NLP, TensorFlow",1,B.Sc,Google ML,AI Researcher,Reject,101851,2,27.91,Female,West,2024-10-28,50,Reject,10,0.8181818181818182
+277,Dr. Antonio Martinez,"Deep Learning, Machine Learning, Python",3,MBA,AWS Certified,Data Scientist,Reject,71310,1,60.0,Male,North,2024-10-28,60,Reject,10,0.8181818181818182
+946,Kyle Orozco,"SQL, Java, React",4,PhD,AWS Certified,Software Engineer,Hire,79539,5,81.82,Male,South,2024-10-29,90,Hire,10,0.8181818181818182
+88,Derek Smith,"Python, Pytorch",7,B.Sc,,AI Researcher,Reject,98548,7,69.73,Female,South,2024-10-29,100,Hire,10,0.8181818181818182
+647,Crystal Ford,"SQL, Java",0,B.Sc,AWS Certified,Software Engineer,Reject,65854,6,37.73,Male,East,2024-10-29,50,Reject,10,0.8181818181818182
+161,Michael Le,"SQL, Machine Learning",3,PhD,Deep Learning Specialization,Data Scientist,Hire,112466,9,77.0,Female,South,2024-10-29,95,Hire,10,0.8181818181818182
+425,David Smith,"SQL, C++",3,B.Tech,Deep Learning Specialization,Software Engineer,Reject,41891,4,60.18,Female,East,2024-10-30,70,Hire,10,0.8181818181818182
+151,Karen Peters,"Ethical Hacking, Networking, Linux",3,B.Tech,Google ML,Cybersecurity Analyst,Hire,118508,7,81.82,Male,South,2024-10-31,90,Hire,10,0.8181818181818182
+631,Kevin Cross,"Cybersecurity, Networking",4,PhD,,Cybersecurity Analyst,Reject,98557,2,42.0,Female,South,2024-10-31,60,Reject,10,0.8181818181818182
+2,Wesley Roman,"Deep Learning, Machine Learning, Python, SQL",10,MBA,Google ML,Data Scientist,Hire,113002,1,100.0,Male,North,2024-10-31,100,Hire,10,0.8181818181818182
+73,Scott Kidd,"Python, SQL, Machine Learning, Deep Learning",0,M.Tech,Deep Learning Specialization,Data Scientist,Reject,69800,6,50.18,Female,North,2024-10-31,60,Reject,10,0.8181818181818182
+640,Mr. Rick Gonzalez,"SQL, Machine Learning",5,B.Sc,Deep Learning Specialization,Data Scientist,Hire,42998,6,87.73,Male,West,2024-10-31,100,Hire,10,0.8181818181818182
+485,Laurie Wilson,"C++, Java, React, SQL",10,MBA,Deep Learning Specialization,Software Engineer,Hire,103925,9,100.0,Male,North,2024-11-01,100,Hire,11,0.9090909090909091
+287,Emily Sanchez,"C++, React, SQL, Java",2,MBA,,Software Engineer,Reject,96229,1,45.0,Male,North,2024-11-01,45,Reject,11,0.9090909090909091
+956,Michael Johnson,"Deep Learning, Python, SQL, Machine Learning",3,B.Sc,AWS Certified,Data Scientist,Hire,113134,5,71.36,Male,North,2024-11-02,85,Hire,11,0.9090909090909091
+309,Stephen Lopez,"Deep Learning, SQL",6,B.Tech,AWS Certified,Data Scientist,Reject,106433,0,60.0,Female,South,2024-11-02,80,Hire,11,0.9090909090909091
+241,Barbara Bernard,"Linux, Ethical Hacking",10,MBA,Deep Learning Specialization,Cybersecurity Analyst,Hire,50784,0,100.0,Male,East,2024-11-02,100,Hire,11,0.9090909090909091
+799,Elizabeth Smith,"SQL, Java, C++",4,B.Tech,Deep Learning Specialization,Software Engineer,Hire,113251,8,89.09,Female,North,2024-11-03,100,Hire,11,0.9090909090909091
+571,Michael Smith,"TensorFlow, Python, NLP, Pytorch",9,MBA,,AI Researcher,Hire,87232,0,100.0,Male,West,2024-11-03,100,Hire,11,0.9090909090909091
+380,Mr. Keith Smith,"SQL, Python, Deep Learning, Machine Learning",2,B.Tech,Google ML,Data Scientist,Hire,69741,10,80.0,Female,South,2024-11-03,100,Hire,11,0.9090909090909091
+412,Kent Davis,"Cybersecurity, Networking",4,PhD,,Cybersecurity Analyst,Reject,87051,0,50.0,Male,West,2024-11-03,50,Reject,11,0.9090909090909091
+56,Danielle Drake,"Cybersecurity, Networking, Ethical Hacking",1,B.Sc,Google ML,Cybersecurity Analyst,Reject,56827,4,32.27,Male,South,2024-11-04,55,Reject,11,0.9090909090909091
+763,Mr. Johnathan Garcia,"SQL, Java, React",2,B.Tech,,Software Engineer,Reject,82150,4,45.91,Male,South,2024-11-04,55,Reject,11,0.9090909090909091
+142,Ashley Peters,"Cybersecurity, Ethical Hacking, Linux",9,B.Tech,Deep Learning Specialization,Cybersecurity Analyst,Hire,59885,2,80.0,Female,South,2024-11-04,100,Hire,11,0.9090909090909091
+902,John Wilson,"Pytorch, NLP, Python, TensorFlow",7,M.Tech,AWS Certified,AI Researcher,Hire,112353,10,100.0,Male,East,2024-11-04,100,Hire,11,0.9090909090909091
+885,Joe Martinez,"TensorFlow, Pytorch, NLP, Python",4,B.Sc,AWS Certified,AI Researcher,Hire,103738,10,75.45,Female,East,2024-11-05,100,Hire,11,0.9090909090909091
+820,Adam Tapia,"Networking, Linux, Ethical Hacking",4,PhD,,Cybersecurity Analyst,Reject,107425,2,45.0,Female,South,2024-11-05,65,Hire,11,0.9090909090909091
+159,Christopher White,"Ethical Hacking, Linux",6,B.Sc,AWS Certified,Cybersecurity Analyst,Hire,113676,9,75.45,Female,North,2024-11-05,100,Hire,11,0.9090909090909091
+294,Jeremy Shaw,"Java, C++, React, SQL",4,B.Sc,,Software Engineer,Hire,98181,8,77.27,Male,South,2024-11-05,100,Hire,11,0.9090909090909091
+114,Paula Mills,"Pytorch, TensorFlow",0,B.Sc,Deep Learning Specialization,AI Researcher,Reject,98413,3,1.36,Female,South,2024-11-05,35,Reject,11,0.9090909090909091
+732,Eugene Rodriguez,"Networking, Linux",2,B.Sc,Google ML,Cybersecurity Analyst,Reject,73879,2,25.45,Female,West,2024-11-06,50,Reject,11,0.9090909090909091
+597,Samantha Smith,"Python, Machine Learning",8,B.Tech,Deep Learning Specialization,Data Scientist,Hire,95958,2,80.0,Female,South,2024-11-06,100,Hire,11,0.9090909090909091
+120,Joseph Carroll,"React, C++, Java, SQL",5,MBA,Deep Learning Specialization,Software Engineer,Hire,68881,8,90.91,Male,South,2024-11-06,100,Hire,11,0.9090909090909091
+843,Jasmine Duffy,"Python, SQL, Deep Learning",3,MBA,AWS Certified,Data Scientist,Hire,55341,10,89.09,Female,West,2024-11-07,100,Hire,11,0.9090909090909091
+235,Robert Guerrero,"Cybersecurity, Linux, Networking",0,MBA,Deep Learning Specialization,Cybersecurity Analyst,Reject,49774,7,60.0,Male,East,2024-11-07,60,Reject,11,0.9090909090909091
+665,Debra Martinez,"Python, NLP, Pytorch, TensorFlow",8,B.Tech,AWS Certified,AI Researcher,Hire,71605,3,100.0,Male,North,2024-11-08,100,Hire,11,0.9090909090909091
+827,Kyle Anderson,"TensorFlow, Python",9,PhD,AWS Certified,AI Researcher,Hire,65183,1,100.0,Male,North,2024-11-08,100,Hire,11,0.9090909090909091
+239,Tiffany Austin,"Python, TensorFlow, NLP, Pytorch",8,PhD,AWS Certified,AI Researcher,Hire,104942,5,89.09,Female,East,2024-11-08,100,Hire,11,0.9090909090909091
+590,Brenda Stein,"Linux, Ethical Hacking",3,M.Tech,AWS Certified,Cybersecurity Analyst,Reject,45271,2,49.09,Female,West,2024-11-09,60,Reject,11,0.9090909090909091
+330,Bryan Clayton,"Networking, Cybersecurity, Ethical Hacking, Linux",0,PhD,AWS Certified,Cybersecurity Analyst,Reject,62201,5,55.0,Male,North,2024-11-09,55,Reject,11,0.9090909090909091
+964,Mary Vasquez,"TensorFlow, NLP",6,PhD,AWS Certified,AI Researcher,Hire,64951,8,80.0,Female,South,2024-11-10,100,Hire,11,0.9090909090909091
+995,Brian Hawkins,"React, Java",4,PhD,Google ML,Software Engineer,Hire,51742,6,79.09,Female,West,2024-11-12,90,Hire,11,0.9090909090909091
+179,Andrea Clark,"Pytorch, TensorFlow",3,MBA,,AI Researcher,Reject,81415,7,75.0,Male,East,2024-11-12,75,Hire,11,0.9090909090909091
+477,Carrie Wright,"Deep Learning, Machine Learning, SQL",1,B.Tech,,Data Scientist,Reject,58515,6,55.0,Male,East,2024-11-13,55,Reject,11,0.9090909090909091
+31,Abigail Watts,"Python, SQL",4,PhD,,Data Scientist,Hire,84679,10,89.09,Female,West,2024-11-13,100,Hire,11,0.9090909090909091
+540,Felicia Wright,"TensorFlow, Pytorch, NLP, Python",6,PhD,Google ML,AI Researcher,Hire,64338,10,89.09,Female,East,2024-11-13,100,Hire,11,0.9090909090909091
+870,Cassandra Crawford,"TensorFlow, NLP, Pytorch",6,PhD,AWS Certified,AI Researcher,Hire,41199,9,80.0,Female,South,2024-11-14,100,Hire,11,0.9090909090909091
+280,Kristen Santana,"Deep Learning, Machine Learning",0,PhD,Google ML,Data Scientist,Reject,73914,1,25.0,Male,North,2024-11-14,25,Reject,11,0.9090909090909091
+850,Lori Lopez DDS,"Machine Learning, Python, SQL",2,B.Tech,,Data Scientist,Reject,44219,4,35.0,Female,South,2024-11-14,55,Reject,11,0.9090909090909091
+858,Autumn Obrien,"Networking, Cybersecurity, Linux",9,B.Tech,Google ML,Cybersecurity Analyst,Hire,69810,0,100.0,Male,East,2024-11-14,100,Hire,11,0.9090909090909091
+19,Jonathon Pineda,"SQL, Python, Deep Learning",3,MBA,,Data Scientist,Hire,112439,10,95.0,Male,East,2024-11-14,95,Hire,11,0.9090909090909091
+836,Larry Moreno,"Java, SQL, C++",8,PhD,,Software Engineer,Hire,59474,3,89.09,Female,North,2024-11-14,100,Hire,11,0.9090909090909091
+147,Dawn Brown,"SQL, Python, Deep Learning, Machine Learning",10,PhD,,Data Scientist,Hire,119703,1,100.0,Male,West,2024-11-14,100,Hire,11,0.9090909090909091
+474,Mary Taylor,"SQL, Machine Learning, Deep Learning",9,B.Tech,,Data Scientist,Hire,114686,0,100.0,Male,North,2024-11-15,100,Hire,11,0.9090909090909091
+86,Renee Patterson MD,"Java, React, C++",8,M.Tech,,Software Engineer,Hire,87272,2,90.91,Male,South,2024-11-16,100,Hire,11,0.9090909090909091
+117,Mr. David Boyle,"Networking, Cybersecurity, Linux, Ethical Hacking",10,B.Tech,,Cybersecurity Analyst,Hire,101100,10,89.09,Female,North,2024-11-16,100,Hire,11,0.9090909090909091
+587,Gary Glenn,"Python, SQL, Machine Learning",9,MBA,Deep Learning Specialization,Data Scientist,Hire,112067,2,100.0,Male,North,2024-11-16,100,Hire,11,0.9090909090909091
+810,Shannon Perkins,"Linux, Ethical Hacking",8,MBA,AWS Certified,Cybersecurity Analyst,Hire,96662,9,90.91,Male,South,2024-11-16,100,Hire,11,0.9090909090909091
+169,Shawn Schmidt,"Java, C++, React, SQL",9,B.Sc,Deep Learning Specialization,Software Engineer,Hire,68144,2,75.45,Female,East,2024-11-17,100,Hire,11,0.9090909090909091
+213,Wyatt Anderson,"C++, SQL",2,MBA,Google ML,Software Engineer,Reject,94346,1,25.0,Female,South,2024-11-17,45,Reject,11,0.9090909090909091
+760,Janice Mann,"Deep Learning, SQL",1,MBA,Google ML,Data Scientist,Reject,71365,6,50.91,Male,South,2024-11-17,60,Reject,11,0.9090909090909091
+614,Caroline Ford,"Java, C++, SQL, React",7,B.Sc,Google ML,Software Engineer,Reject,115954,9,75.45,Female,West,2024-11-17,100,Hire,11,0.9090909090909091
+377,Breanna Barrett,"C++, React",8,B.Sc,Deep Learning Specialization,Software Engineer,Hire,71077,7,75.45,Female,West,2024-11-17,100,Hire,11,0.9090909090909091
+64,Joanna Foster,"C++, React, Java, SQL",9,M.Tech,,Software Engineer,Hire,99057,8,89.09,Female,West,2024-11-18,100,Hire,11,0.9090909090909091
+733,Vicki Murphy,"SQL, Machine Learning, Deep Learning, Python",5,PhD,AWS Certified,Data Scientist,Hire,91828,10,89.09,Female,East,2024-11-18,100,Hire,11,0.9090909090909091
+731,Sarah Jones,"Linux, Networking, Cybersecurity",3,M.Tech,Deep Learning Specialization,Cybersecurity Analyst,Reject,105232,1,60.0,Male,North,2024-11-18,60,Reject,11,0.9090909090909091
+840,Rebecca Walker,"Machine Learning, Python, SQL",2,MBA,Deep Learning Specialization,Data Scientist,Hire,84205,4,65.0,Male,North,2024-11-19,65,Hire,11,0.9090909090909091
+632,Nicholas Williams,"Linux, Ethical Hacking, Cybersecurity",8,PhD,Deep Learning Specialization,Cybersecurity Analyst,Hire,102480,5,80.0,Female,South,2024-11-19,100,Hire,11,0.9090909090909091
+801,Scott Kaiser,"TensorFlow, NLP, Pytorch, Python",8,M.Tech,Google ML,AI Researcher,Hire,53090,6,100.0,Male,West,2024-11-19,100,Hire,11,0.9090909090909091
+656,Sandra Brown,"C++, SQL, React, Java",6,PhD,AWS Certified,Software Engineer,Hire,43584,9,89.09,Female,West,2024-11-20,100,Hire,11,0.9090909090909091
+772,Matthew Price,"TensorFlow, Pytorch, Python",9,PhD,Google ML,AI Researcher,Hire,75101,2,89.09,Female,East,2024-11-20,100,Hire,11,0.9090909090909091
+735,Preston Martin,"Networking, Ethical Hacking",1,PhD,Google ML,Cybersecurity Analyst,Reject,117535,8,70.0,Male,East,2024-11-21,70,Hire,11,0.9090909090909091
+807,Lori Oliver,"Python, Deep Learning, Machine Learning, SQL",8,B.Tech,,Data Scientist,Hire,41965,2,90.91,Male,South,2024-11-21,100,Hire,11,0.9090909090909091
+859,Eric Ramirez,"Machine Learning, SQL, Deep Learning",10,PhD,,Data Scientist,Hire,54054,0,100.0,Male,West,2024-11-21,100,Hire,11,0.9090909090909091
+718,Melissa Patterson,"Networking, Ethical Hacking, Linux, Cybersecurity",4,PhD,,Cybersecurity Analyst,Reject,52790,2,50.0,Female,South,2024-11-22,70,Hire,11,0.9090909090909091
+759,Eric Jimenez,"NLP, TensorFlow, Pytorch, Python",6,B.Tech,Google ML,AI Researcher,Hire,75755,0,80.91,Male,South,2024-11-22,90,Hire,11,0.9090909090909091
+343,Dylan Keller,"Python, NLP, TensorFlow",7,B.Sc,Google ML,AI Researcher,Hire,62487,8,75.45,Female,West,2024-11-23,100,Hire,11,0.9090909090909091
+673,Shane Burch,"C++, React",9,MBA,,Software Engineer,Hire,113428,2,90.91,Male,South,2024-11-23,100,Hire,11,0.9090909090909091
+865,Joseph Gallagher,"Networking, Cybersecurity, Ethical Hacking",8,B.Tech,,Cybersecurity Analyst,Hire,94140,4,100.0,Male,North,2024-11-23,100,Hire,11,0.9090909090909091
+203,Danny Torres,"Ethical Hacking, Cybersecurity, Networking",8,B.Tech,,Cybersecurity Analyst,Hire,66329,0,84.09,Female,North,2024-11-24,95,Hire,11,0.9090909090909091
+641,Melanie Jones,"Ethical Hacking, Linux, Networking, Cybersecurity",3,PhD,,Cybersecurity Analyst,Reject,106073,4,59.09,Female,North,2024-11-24,70,Hire,11,0.9090909090909091
+398,Allison Hoffman,"Ethical Hacking, Linux",1,PhD,,Cybersecurity Analyst,Reject,95656,9,54.09,Female,North,2024-11-25,65,Hire,11,0.9090909090909091
+519,Karen Weiss,"SQL, Java, C++",2,B.Sc,AWS Certified,Software Engineer,Reject,90151,1,25.45,Female,East,2024-11-26,50,Reject,11,0.9090909090909091
+680,Joseph Jackson,"Machine Learning, Python, Deep Learning, SQL",8,B.Sc,AWS Certified,Data Scientist,Reject,57448,0,75.45,Female,North,2024-11-27,100,Hire,11,0.9090909090909091
+193,Keith Ayers,"TensorFlow, NLP, Python",3,MBA,Deep Learning Specialization,AI Researcher,Hire,80393,10,89.09,Female,East,2024-11-27,100,Hire,11,0.9090909090909091
+466,Jessica Trevino,"TensorFlow, Pytorch, Python, NLP",4,MBA,AWS Certified,AI Researcher,Hire,61757,2,80.0,Male,East,2024-11-28,80,Hire,11,0.9090909090909091
+188,Mary Wilson,"NLP, TensorFlow, Python",0,MBA,Deep Learning Specialization,AI Researcher,Reject,65417,3,40.0,Male,North,2024-11-29,40,Reject,11,0.9090909090909091
+869,Peter Wilson,"Java, React, SQL, C++",6,M.Tech,Google ML,Software Engineer,Hire,66936,5,100.0,Male,East,2024-11-29,100,Hire,11,0.9090909090909091
+618,Heather Brown,"SQL, React, C++, Java",8,M.Tech,Google ML,Software Engineer,Hire,102924,7,89.09,Female,East,2024-11-29,100,Hire,11,0.9090909090909091
+224,Jon Poole,"Java, SQL",8,M.Tech,Deep Learning Specialization,Software Engineer,Hire,96786,4,100.0,Male,East,2024-11-30,100,Hire,11,0.9090909090909091
+304,Carlos Goodwin,"Python, NLP",8,B.Sc,Google ML,AI Researcher,Hire,89808,10,86.36,Male,West,2024-11-30,100,Hire,11,0.9090909090909091
+724,Christopher Campbell,"Ethical Hacking, Cybersecurity",9,MBA,,Cybersecurity Analyst,Hire,44150,6,89.09,Female,North,2024-11-30,100,Hire,11,0.9090909090909091
+767,Angelica Copeland,"Ethical Hacking, Cybersecurity",0,MBA,AWS Certified,Cybersecurity Analyst,Reject,68407,4,40.0,Male,West,2024-12-02,40,Reject,12,1.0
+953,Mary Thomas,"SQL, Machine Learning, Python, Deep Learning",6,B.Sc,Deep Learning Specialization,Data Scientist,Hire,53286,5,75.0,Male,South,2024-12-03,100,Hire,12,1.0
+591,David Marks,"SQL, React, Java",2,MBA,Google ML,Software Engineer,Reject,62666,1,38.0,Female,North,2024-12-03,50,Reject,12,1.0
+552,Kirsten Smith,"React, C++, Java, SQL",5,B.Sc,,Software Engineer,Hire,89191,3,70.0,Male,East,2024-12-05,85,Hire,12,1.0
+652,Kelly Berg,"Pytorch, TensorFlow",3,B.Tech,AWS Certified,AI Researcher,Hire,58215,9,73.0,Female,South,2024-12-05,95,Hire,12,1.0
+562,Rachel Cherry,"TensorFlow, Python",10,PhD,AWS Certified,AI Researcher,Hire,98659,6,88.0,Female,North,2024-12-07,100,Hire,12,1.0
+68,David Mitchell,"Pytorch, Python, TensorFlow, NLP",9,M.Tech,Google ML,AI Researcher,Hire,47919,4,90.0,Male,South,2024-12-07,100,Hire,12,1.0
+891,Jason Case,"Cybersecurity, Networking",7,M.Tech,Google ML,Cybersecurity Analyst,Hire,117696,4,88.0,Female,North,2024-12-07,100,Hire,12,1.0
+476,Christina Oneal,"Python, Machine Learning",10,MBA,Google ML,Data Scientist,Hire,89482,5,88.0,Female,North,2024-12-08,100,Hire,12,1.0
+140,Jamie Robertson,"Ethical Hacking, Cybersecurity, Networking, Linux",3,MBA,Google ML,Cybersecurity Analyst,Reject,93303,1,53.0,Female,West,2024-12-10,65,Hire,12,1.0
+639,Dr. Brandon Dickson DDS,"TensorFlow, NLP",7,M.Tech,Deep Learning Specialization,AI Researcher,Hire,45655,6,88.0,Female,East,2024-12-10,100,Hire,12,1.0
+204,Tiffany Koch,"NLP, Python, TensorFlow",1,PhD,Deep Learning Specialization,AI Researcher,Reject,42249,7,70.0,Male,North,2024-12-10,70,Hire,12,1.0
+666,Mrs. Monica Thomas MD,"C++, Java, SQL, React",10,PhD,,Software Engineer,Hire,79684,8,100.0,Male,West,2024-12-10,100,Hire,12,1.0
+796,Stephen Mills,"React, Java, C++, SQL",3,PhD,Google ML,Software Engineer,Reject,63537,2,70.0,Male,East,2024-12-11,70,Hire,12,1.0
+186,Anthony Benson,"Java, C++, React, SQL",5,MBA,Deep Learning Specialization,Software Engineer,Hire,64162,7,100.0,Male,North,2024-12-11,100,Hire,12,1.0
+524,Glenn Kelley,"Machine Learning, Deep Learning, SQL",0,B.Sc,AWS Certified,Data Scientist,Reject,63564,6,28.0,Female,East,2024-12-12,55,Reject,12,1.0
+180,Erin Maynard,"Networking, Cybersecurity, Ethical Hacking",8,MBA,,Cybersecurity Analyst,Hire,65748,4,100.0,Male,North,2024-12-13,100,Hire,12,1.0
+291,Olivia Montgomery,"TensorFlow, Python",2,PhD,Deep Learning Specialization,AI Researcher,Hire,73596,9,75.0,Male,South,2024-12-13,85,Hire,12,1.0
+427,Robert Cameron,"Cybersecurity, Linux, Ethical Hacking",7,MBA,Deep Learning Specialization,Cybersecurity Analyst,Hire,81422,10,88.0,Female,North,2024-12-13,100,Hire,12,1.0
+945,Kristin Hernandez,"Ethical Hacking, Cybersecurity, Networking",3,B.Sc,Deep Learning Specialization,Cybersecurity Analyst,Reject,50972,1,33.0,Female,East,2024-12-13,60,Reject,12,1.0
+305,Tina Howard,"SQL, Python, Machine Learning",6,B.Sc,AWS Certified,Data Scientist,Hire,52824,9,73.0,Female,West,2024-12-14,100,Hire,12,1.0
+629,Jeffrey Johnson,"SQL, Deep Learning",3,B.Tech,AWS Certified,Data Scientist,Reject,99679,5,65.0,Male,South,2024-12-14,75,Hire,12,1.0
+317,Richard Padilla,"Cybersecurity, Networking, Ethical Hacking, Linux",2,B.Sc,,Cybersecurity Analyst,Reject,59121,4,35.0,Male,South,2024-12-15,60,Reject,12,1.0
+839,Yolanda Vasquez,"Ethical Hacking, Networking, Cybersecurity, Linux",8,B.Sc,,Cybersecurity Analyst,Hire,99384,1,85.0,Male,West,2024-12-15,100,Hire,12,1.0
+817,Andrea Stone,"Java, React, SQL",4,PhD,Deep Learning Specialization,Software Engineer,Hire,49673,7,88.0,Female,North,2024-12-16,100,Hire,12,1.0
+651,Anna Burch,"Python, Pytorch, NLP, TensorFlow",4,PhD,Deep Learning Specialization,AI Researcher,Hire,50369,8,100.0,Male,East,2024-12-17,100,Hire,12,1.0
+574,Billy Baker,"Python, TensorFlow, Pytorch",1,B.Sc,Deep Learning Specialization,AI Researcher,Reject,85905,7,43.0,Female,West,2024-12-17,70,Hire,12,1.0
+556,James Brooks Jr.,"React, SQL, Java, C++",1,PhD,,Software Engineer,Reject,50422,1,13.0,Female,South,2024-12-17,35,Reject,12,1.0
+126,Taylor Cunningham,"SQL, Python",9,B.Sc,Deep Learning Specialization,Data Scientist,Hire,66133,2,73.0,Female,East,2024-12-18,100,Hire,12,1.0
+66,Cynthia Simmons,"Java, React, C++",1,PhD,,Software Engineer,Reject,62647,3,28.0,Female,North,2024-12-18,40,Reject,12,1.0
+740,Amanda Shea,"Deep Learning, SQL, Machine Learning",6,PhD,,Data Scientist,Reject,79100,2,73.0,Female,East,2024-12-18,85,Hire,12,1.0
+155,Brandon Ruiz,"Ethical Hacking, Linux, Cybersecurity",5,MBA,Deep Learning Specialization,Cybersecurity Analyst,Hire,53855,8,100.0,Male,North,2024-12-19,100,Hire,12,1.0
+408,Gregory Beard,"TensorFlow, NLP, Python",4,MBA,AWS Certified,AI Researcher,Hire,72225,6,83.0,Female,North,2024-12-19,95,Hire,12,1.0
+677,David Bradley,"SQL, Machine Learning, Deep Learning",4,B.Sc,,Data Scientist,Reject,75186,1,45.0,Male,East,2024-12-19,60,Reject,12,1.0
+954,Jennifer Juarez,"Networking, Cybersecurity, Ethical Hacking, Linux",4,M.Tech,Google ML,Cybersecurity Analyst,Hire,91996,8,88.0,Female,East,2024-12-19,100,Hire,12,1.0
+565,Robyn Griffin,"Networking, Linux",10,PhD,,Cybersecurity Analyst,Hire,82245,2,90.0,Male,South,2024-12-19,100,Hire,12,1.0
+43,Justin Ross,"NLP, TensorFlow, Python",3,M.Tech,,AI Researcher,Hire,66403,10,83.0,Female,East,2024-12-20,95,Hire,12,1.0
+628,Kathy Meyer,"Python, TensorFlow, Pytorch",0,M.Tech,,AI Researcher,Reject,75275,1,0.0,Female,South,2024-12-20,20,Reject,12,1.0
+233,Jennifer Lane,"Deep Learning, Python",3,MBA,AWS Certified,Data Scientist,Reject,110523,4,58.0,Female,North,2024-12-20,70,Hire,12,1.0
+991,Jennifer Martinez,"React, C++, Java, SQL",5,M.Tech,Google ML,Software Engineer,Hire,106646,4,78.0,Female,South,2024-12-20,100,Hire,12,1.0
+890,Mrs. Heather Williams MD,"Python, Machine Learning, Deep Learning, SQL",7,M.Tech,Google ML,Data Scientist,Hire,112572,5,88.0,Female,East,2024-12-21,100,Hire,12,1.0
+365,Breanna Moore,"React, Java, SQL",4,M.Tech,Deep Learning Specialization,Software Engineer,Hire,82848,5,90.0,Male,West,2024-12-21,90,Hire,12,1.0
+976,Erin Wells,"Cybersecurity, Linux, Ethical Hacking, Networking",7,B.Tech,AWS Certified,Cybersecurity Analyst,Hire,95709,8,100.0,Male,North,2024-12-22,100,Hire,12,1.0
+872,Karina Stone,"Java, C++, React, SQL",8,PhD,Google ML,Software Engineer,Hire,77705,0,100.0,Male,East,2024-12-25,100,Hire,12,1.0
+607,Adam Hopkins,"Pytorch, TensorFlow, NLP",4,B.Tech,,AI Researcher,Reject,90906,3,70.0,Male,North,2024-12-25,70,Hire,12,1.0
+938,Jacob Morrow,"Pytorch, TensorFlow",5,PhD,AWS Certified,AI Researcher,Hire,43681,4,80.0,Male,South,2024-12-27,90,Hire,12,1.0
+59,Ruth Oconnell,"TensorFlow, Pytorch",2,B.Sc,,AI Researcher,Reject,62312,1,8.0,Female,East,2024-12-29,35,Reject,12,1.0
+440,William Barnes,"C++, SQL",6,MBA,AWS Certified,Software Engineer,Hire,83118,3,73.0,Female,South,2024-12-30,95,Hire,12,1.0
+866,Ashley Luna,"TensorFlow, Python, NLP",6,PhD,Deep Learning Specialization,AI Researcher,Hire,112672,2,83.0,Female,North,2024-12-30,95,Hire,12,1.0
+774,Steve Olson,"Python, Pytorch, TensorFlow",0,MBA,Deep Learning Specialization,AI Researcher,Reject,54236,6,43.0,Female,East,2024-12-31,55,Reject,12,1.0
